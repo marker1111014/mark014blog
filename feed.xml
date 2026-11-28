@@ -7,14 +7,38 @@
 可能是網路上的免費資源
 也可能只是單純的感悟、發牢騷</description>
   <language>zh-Hant</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:00:23 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 12:53:29 +0000</lastBuildDate>
   <atom:link href="https://blog.markfile.dpdns.org/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>paperless-ngx</title>
+    <link>https://blog.markfile.dpdns.org/?post=1086</link>
+    <guid isPermaLink="false">mark014blog-1086</guid>
+    <pubDate>Sat, 28 Nov 2026 09:03:05 +0000</pubDate>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/qwcFjsjS-r0NnKrPtJSp3c4m5aPxgEsMovAlKmW76n__O_dSoArJS7uztdwee0MCokehZVyJFGo-9H2rfe1miQkFqF6cI4G5SJ8yoRZ8dYe_mEVcFChavgTT-px2oovTD1IcgdrvwxxvXC3Pu4T0xAqheAOxZSmsShlNN6Yxckxdl8P3G2-X88VgnsiaWkWEVUsIAWT9MKh12404_9I9Wum0nlF-tsmCW86sP7PIMAde19e9yX300gLCGpJAELWZNXdFWx2zDZOBsmx_H5mEKkNaqciNJXSyuwyOLxlfig7xrNkPW4_f3zpyfGeRJuyqvNSmUBGRdMZEl3DKE5kQCQ.jpg" alt="photo"></p>
+<div>paperless-ngx<br>將紙質文件無紙化<br><br>配置好這服務後，它會OCR文件裡的內容<br>之後記憶模糊時只打關鍵字就能搜到<br><br><a href="https://github.com/paperless-ngx/paperless-ngx" target="_blank" rel="noopener noreferrer">https://github.com/paperless-ngx/paperless-ngx</a></div>]]></description>
+  </item>
+  <item>
+    <title>LINE這通訊軟體在下載聊天室裡的檔案後</title>
+    <link>https://blog.markfile.dpdns.org/?post=1085</link>
+    <guid isPermaLink="false">mark014blog-1085</guid>
+    <pubDate>Sat, 28 Nov 2026 05:22:08 +0000</pubDate>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/v1aqHp_eQdVy73P52pAN3CJTPsDAmdp5GtvLUlzOfSxn-RxYaj5lNdR4u-yS__O2lFpxIEUs5HRyu0dklb0jadSqsI4bb4BsT9wq5i9QnGaArLsIzlu-2mDCX5Bk6aw-ldw2zhBRLLcg9HlKYHlR_rbb6EbqaDYZ8IQVU0j6cWOzHSUwyLkAle_mItDwyEBdKf_SGlYTmVCD58pYO10PwoHFoRUWm4Btwt8Jq0Hh-9xkhQszBsg1rRYzRU6g90J7fucyZDIoIf4fzOU8Dl03FPHtFSy__O1VfCaK7MpCv0jBIQ0ny1cNXb2_r8-pl9SdyZZDS7Lrf_33UgmaAIWtNQ.jpg" alt="photo"></p>
+<div>LINE這通訊軟體在下載聊天室裡的檔案後<br>只能點開來看，沒法查看檔案的儲存位置 (實際上可以，但很難找)<br>乾脆 vibe 個 app，能直接把檔案存在能訪問的位置<br>不用進什麼 <a href="http://Android%EF%BC%BCdata%EF%BC%BCjp.naver.line.android/" target="_blank" rel="noopener noreferrer">Android＼data＼jp.naver.line.android</a><br>對要存的檔案點方享，然後選這 app 就行<br><br><a href="https://github.com/marker1111014/LINE-vault" target="_blank" rel="noopener noreferrer">https://github.com/marker1111014/LINE-vault</a></div>]]></description>
+  </item>
+  <item>
+    <title>碰上龜毛又死板的畜生老師真是倒了八輩子的楣</title>
+    <link>https://blog.markfile.dpdns.org/?post=1084</link>
+    <guid isPermaLink="false">mark014blog-1084</guid>
+    <pubDate>Sat, 28 Nov 2026 04:06:44 +0000</pubDate>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/CcdmiMLCCQZZR82nDTfeEatJVNEbZXsb3NLr2cnECdbnbYwkbUa-9GuPPPSdRiaTVou42-F_xZ_KnELKkCzZbnSAi-vYFTXEL0rkyKorsNdlRRm94OGJoLnAaf0Xg9eSxBrhD8uhSc8rjMsoaVFd9NswFiHtvBma8vqtjj4Lr7rYiwPXyYB7MJHa7Vc_vHm8nXf7PzhDSjq8CG937kdzDg6msA3WQdV2JzIdlqgwGjZmxAlBtt3WMA7jLNm9aQKBS3Rm6tqDHXy9hswyBWQ6SEFz-uYfWBGcAud1dOkBrXkAKj1MUl3fGujD8uVLoCyE9XXN0cEJDpQOIq7-QGoAlQ.jpg" alt="photo"></p>
+<div>碰上龜毛又死板的畜生老師真是倒了八輩子的楣<br>畜生有能吃的有能看的<br>這種長得像人的倒是一點用都沒有</div>]]></description>
+  </item>
   <item>
     <title>打算直接讓AI幫我管理伺服器了</title>
     <link>https://blog.markfile.dpdns.org/?post=1083</link>
     <guid isPermaLink="false">mark014blog-1083</guid>
     <pubDate>Fri, 27 Nov 2026 09:13:12 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/HKnN_tOiTwjDTL5YeF16BqVgAb3gx99YUBlywE6e26gxvOVnE8u1J_fmUmtA20_dCbyi8HWKutetnT7-aDew6ahybbtyuUUnCMp0MJfjZ8zzz5DSdBuBWnD1qQz8sqkSCAqAY5t_po_T-tHJdUxx9itk-Ubg6bAWnKjMktlQlImKZUue92r-68-eknzYaiI4WXpvWF3hmsiYPlOpCvab4KwUiUirLpWBgWwrIJMl3bMjrqrvT8VHvs3FKyh26szG5qkE88ton4x3ZpMhDQn0ql6Nycvj-BHIEyyJPPWghXVP2ga1F8uOJ2gnzg0h_Awi65_9XASlA51QnwMl0567pQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/n25VENkpZ_zvBX06dYkPwBDnqEbbdEyC3T33qRCn09KzAWKwgBjvXTUo-RiYBowIjSCmY3-8FYcBOeuqYP1gzOPZiZbp1Pumf0i8qvdHiHWUUEtch9wRrITmCWOKKgtUx8dkKjJFlHAstqAFbLqWC6cDQPT-_0WXIQtMeenxwVp5-a4uo8oBttmlbOU9-hNyjBRGB083-3sdkKK7aIEt6KHoE2wu5SQzoUtbU69ez67qMvZr5oVCIEJbePtUX5CAmcBkM35rweyYCxWgkuBNvuPnDnaS53Ee1XX4npsaNItXTg_RommXyR1uwv3NXAYC4EVwnjNjOscocVEvaG8pwg.jpg" alt="photo"></p>
 <div>打算直接讓AI幫我管理伺服器了</div>]]></description>
   </item>
   <item>
@@ -22,8 +46,8 @@
     <link>https://blog.markfile.dpdns.org/?post=1081</link>
     <guid isPermaLink="false">mark014blog-1081</guid>
     <pubDate>Fri, 27 Nov 2026 08:30:53 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/BIgpZviGMNRq2YJ3opyF-40xi0lTrIJh6L5FHn4w3C-nal0vQjiP889fVQBaKXCNDYWuaq1ZvtylzH3EzeDcYO7HsGmgVh9pTlEiJhZA9gm8rqCJbfXLgAeS3WzZwDvYvAFkbYCnvwdGS4wjsPZhCMbl600TUcZRbS_Qfy7grajcZrzL57wt8lrJCxt7a9SedqKYuxFTEIs8ZyPCCiToYEw7VHsjTLExAwBdS7pCZsFlyvYLTzEvhV7xsmgc_vg8mIYvuDf2xMvlmlVR0y_ixIlJb8RWqB6MU_ycqEFYnPmZ1Ck48ArYrhUvAdyNwbNodPmH36SqnQnKBG6-pcFJrw.jpg" alt="photo"></p>
-<p><img src="https://cdn5.telesco.pe/file/n823lpgIVUcNPL3jHu-PIzuFsCvIToYnug9C7mOPi24BNwCffEEivno-YIXop_CIeiCBRFDicMfb2UqWjfebCGSyG7obvSMGfh4Y7EFjZJ2Vi0-K4xlXK2BMkvo8BI348F2gzSbeSgjvWW4PrvfBjfQv1zNMZcIfwfZU_YyVHQeLO7SV95KBrtjJPpjqibblKFQs-tWS8lBJ8CP3vMVzC5u7J9_cOIfGEKrF-2qOPoIVwicSfHL2bC1XsVhprLdhtCx-yX4tN_wxRAehmw9KHAJNu_EMkAd-lLpLYf1DVhDCDCwTrV0ABtip9K7gNe5QFd8fLGhAfP-voLT_bZnkow.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/UIxFt1UVi2iyPKfxGbzbujYlQN4MbEDsVGmn-7nnY6cSdg4BkMFqLeLXNDpnVwTr0oAR7yKdJfpDrHBr7NZKwz5ra7-xX7nI6sOoelINEcUKi2iknPqJrjn9jreom8dP2FXzlXIwoo9lhVwY1YybUcTXH1mTqOvPWxY4vVBhRXtJl-j7HzMyC9bTQWaeDRquNli36uywr2wi2Z0FjZ9tMn1gU9aGLTorqm2BS1E6puPhmOyeyBBaIiAKJBeE2uBMx4HIM2YwB6ZuZ94YyDYcs1g8v3BFuXP9XcL79g2fG3Uz2C1QtwQo8i3gAsCw5NLrGzq81lf6KL6xmQkZW8pHxg.jpg" alt="photo"></p>
+<p><img src="https://cdn5.telesco.pe/file/Qmlr_ZXWNkuTGJPAz5sZoVt0eyPcooYoSaxvbowIhv5XK4sJl7t6jXe0drwvUKvtMJMGZxxJJegdWwIeMw4yKHFwH2i2wq_VQwr1fJITxIldyAVX6G2lY9Sae1Mdlmtr5wyRLp5_mcHbya63Yg3FOuaiRU2F7DjG0W82hUF8gJs83KbQlJxicIwSmihrg7eJNHE2OPX1_UujQ4tewu5o-dniikWVKYjf8JK7MB3kbPeL-DXOoL1DZ-UldPKya7n364q55gKzQEbkrGO5fVU-DASXtGBSmWcvMUctg1Do3_-N7_k5DWVfqZVOvxtGNbpGl3wWaDrMDuxlSX1dzETF_A.jpg" alt="photo"></p>
 <div>用海報牆介面索引並播放 Telegram 頻道/群組內的影視資源<br><br>具體的用法是：<br>先建一個頻道/群組，然後將電影檔案存進去<br>在 TMPlayer 裡選擇該頻道/群組<br>這樣就能用精美的UI能選取電影了<br>如果沒自動抓取到該電影的海報也可以手動調整下<br><br>電影資源可以直接進 <a href="https://t.me/+Bu4wTbzf_Zs1ZjM1" target="_blank" rel="noopener noreferrer">btzhi電影發布頻道</a> 裡用機器人轉存<br>隨意搜了一下，大概 2024 年後的熱門電影都有<br><br><a href="https://tmplayer.org/" target="_blank" rel="noopener noreferrer">https://tmplayer.org</a></div>]]></description>
   </item>
   <item>
@@ -31,7 +55,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1080</link>
     <guid isPermaLink="false">mark014blog-1080</guid>
     <pubDate>Fri, 27 Nov 2026 08:07:18 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/uEmUSPSf_JCvx0VKPT8OkV4yoQSiUcHKDpfD_m0M01-nkfIleFkSE5TCVV9XZe4RDWJGdVh6LxTOV7_O6R352uJqjq3Xd-dLvZ-oSdNZFO2Xd_SfHKjQE57U4jUqSvs02Lh95mdVDGrOTVrPQMnHpi3sKtp9ZY5I8PUzNjpXTO0lrmFW7fRgVSf2cIDrfiVngEdQ4FKHcA2DuAddjP3GsFBx8cLGNvnRX8aH0key9JNJuKTWxZ2LRbMtu-1Gtbx5oYV6J0SAagCOyNMPJDNK75YmZ8iffLXtlM2sqqDj-iZvGVWkGv4nuAYHZFLdRB6h7fCFROAkIAdlpMJacQf0iQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/l7a2q6bYsVxcVzy4nNorj083zstfPUJ5L1A-uMXfxf2jUMRNgaCKGdzJlgIP1meEjqzVTv_1MHQa91C56IWVvdLLCAks0AyLWW5dh7UGxG4OG9zSoOT-FXG8X57ZPBnh9gCCqg4kV__cG7gt7i-M2Pp2z80mhogvaoMOYN9HpkLDlzvQtwcbIeKMaNiyBedIByAf8QqjumU_QUGZBUq3dL2-aQECiRKzuK7jiIcdIKluoL0PSvuyPHS_zMQ2BpHs3E_ZdsYZ4nGWli_NtNPql4-5mHnDGZsirlOwixk4IUDxloOTudsJ7svtsuhn8IndIM8VkszaUoLh24IjUVpbQA.jpg" alt="photo"></p>
 <div>已經有一大堆主機遊戲被反編譯了 (喜<br><br><a href="https://stage1st.com/2b/thread-2292779-1-1.html" target="_blank" rel="noopener noreferrer">https://stage1st.com/2b/thread-2292779-1-1.html</a></div>]]></description>
   </item>
   <item>
@@ -39,7 +63,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1079</link>
     <guid isPermaLink="false">mark014blog-1079</guid>
     <pubDate>Fri, 27 Nov 2026 04:14:26 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/BCU_sQn5wWYyI31ZTFlZ4EOHTlJA7eEQZ2dhX54dCGN5fZ_9qPIDxpQQn8DBkmXjvkPXWgmYKf49PzdKanoxDhnbseL04rolDfYW6bLPWUFOkeqklGXbm3L6wCK3cSU6F-BNu0XmBo3BDg4qX_3ho2wYNFtsx_sUHit-3X7wDvAFJzwxJqzB2DQlYpOM30Wombec7ESmtgGqH5o6H3oRd9y15YUXXpNheXhVUidL1RnINZTWvCJOP3-CcX_-wAggY-xN8iCOxO8dOI3tYeZab069Sgbg7vLJVOz8FtZ6D6Y-xHU_a9hhy-0WnGvvVyyL6D7dd9zF2t0hj2iWeroo0A.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/tw2odnsSPmXUokWrOcFVxVUOWBgNqD8cDYcJGy2G6FcIGKf-fgZO_EWpnfrlpnzAtrVUebht43OB9X6ZVgo5n1h-iVEPcoT_eq6Zrja5igjbz_3QwYmQoyjU_rPoUrI5LBPoFu8xY3XsQ8o9jsKwTTmgOPfsfbgs1lNHEz-IL3t0m5z6AvtmxYvQr-27dW5JtkHp9MtPLe2V5hjZ7CsYWA7vBhQvdijlXcehh3XVMztrSAwo8mtCM7OwFKvbD8z52WJGlXGU3nrMpCcJoxGD5TbezpgSPTmN3HGuNs5JLCG99cb3JE-ZRCA5G9QxAPknAUIFo2GRAdfcxLQd_PYBjQ.jpg" alt="photo"></p>
 <div><a href="https://awads.cc/index.php/archives/39/" target="_blank" rel="noopener noreferrer">和 Claude 一起汉化了 Dead Estate —— 秋风塬上</a> 🍁<br><br>和 Claude😁 一起奋战两天，消耗了大概80USD（等值额度），做出了可能是最好的简/正体 Dead Estate（死亡庄园）游戏补丁，除汉化外，还提供超多丰富的内容。<br><br>在此，作一个分享，希望各位喜欢❤️</div>]]></description>
   </item>
   <item>
@@ -62,7 +86,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1076</link>
     <guid isPermaLink="false">mark014blog-1076</guid>
     <pubDate>Thu, 26 Nov 2026 14:24:58 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/S0oJ6zGvFkwGwET9BgYGl88JgoGV9xjuLGmlww9TC9LZLsSrykTBb9-yFE__3S42x8I5hJaUNysm_RQLSUpnucNI5wokw3xPekoPtojTdB01yEt3wfFEjqGjbdsyd9PQM2ZKpq1bkPPuaOmqrKbGMyM0F51Ae3-RayB53G9lkQ-yfF3WEQzZEN3uCVYw_v3gClV1N6jZvt1IMpB8axQBlhL5J2LoEMrrvVzBi5rWwxP8XqcGmw_tpJsU-q9uPP-2eFNjzjHso7BLmUIoG9l5kASuHibcBG1tADnR6UKdegEwzjaoe5LQG8wynQ5-3kzSk23_P0NwRqAp-kZIjAngzA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/M1tLEqjpV3Zd6bGYOF-rDfF-p6yueHUzBFhd9qGOwywHwMK_GNB09XobHrWkNVnvfjwGcYnPUQFjSuRup4ERsrWT_Fo39olshM5xG3VG_ryDbmLTc6QPOfnhjFi-ZsiCVWjdXc5MFMquBwYSTtixU3KyflE7H5AOisEzff_DkRRbXtZY_yxtjcoqomZaHh-1qVjdlYIXPH1RQTdGnm4Wl18b5Bek65ql4nlJAcgB5wqzGqBa3gYi2OWQsv80tFLwXpqNU9XXSA2ZheuE5Yppfn1b6PR2dmImVSlO83tXavAj-pUIQqdGZizOJKdbM6a2ofbOwIXI2wdjv8nh-odLAg.jpg" alt="photo"></p>
 <div>中文字幕下載站<br><br>挺好用的，搜了四部電影 (2002 ~ 2024) 都有找到<br>還見到從沒接觸過的 .sup 格式的字幕檔<br>裡面的每行字幕其實都是圖片<br><br><a href="https://r3sub.com/" target="_blank" rel="noopener noreferrer">https://r3sub.com/</a></div>]]></description>
   </item>
   <item>
@@ -70,7 +94,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1075</link>
     <guid isPermaLink="false">mark014blog-1075</guid>
     <pubDate>Thu, 26 Nov 2026 13:25:43 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/TuXDMMJp9NCtRrRERYIt6VR6FO5SKWvwnqMvtgRjCsYnsLmq_tRNpqN4Rx7_XBLhb6gMvwuhKxIVZH7R7B_JYups5pXkUlMN2oS4MJVnOowuHQNdDvF0PPdwi0oIyfd3O-KLwOBLbIIPmilX7_8n4D7rf6PsLF3wW9xxxY7UwCw_FHGHepZSKccegjBDga3hT0iV589LyVqhr5mr_IqaYUO9b8YChiuHG6FBWqd0dWlzDW_xTUomApuymKbvi0GmTUjumDZzfGBQeg31KJLdtAlj1ZjYIL_n2Lp6ZtRaSoJ8RfqwTVqOWB5fTRf-RsjV1WAz-OMfjRtgmKXmidxJEQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/fTw2rW3ESgIU1azHr6XX-9IM6kp-G7eyT9XEZ82zMmULW4LcxzPIO5zS7AI97guM5wxuhI8RqRDP66NX9qstFbaszJNxKGMVXoKe-apooip9FyjGtq1xiW_KeQBxoSY-yRzaUireRNmvPljAh51Cd3kIYFtnGA8vfrhqnHbrgnO_0EZ0v9kploj8jVrnHo7T2mwJOFkjos24dBeU1G2fLASivCycc9UwUoMKO-nyK0hc-teeTNd7mewNqSfbAMKaX7aYOGUs5MBpLIYmBD-cwu7paqnYI4zi_UCf_u91VnREVe-ZdhimSbPufndExEHT285zm2FekaSE94GzVOUjyw.jpg" alt="photo"></p>
 <div>Muse AI 有插件可以裝<br>這樣就能讓它訪問些平常會被擋下來的網站<br>像是旋轉拍賣、露天市集，蝦皮好像還是不行<br>雖然得開著電腦，但也還是能解放雙手<br><br><a href="https://chromewebstore.google.com/detail/muse-from-meta/jnakhhjmpmoohbjgfccbccfoifnmbdjd" target="_blank" rel="noopener noreferrer">https://chromewebstore.google.com/detail/muse-from-meta/jnakhhjmpmoohbjgfccbccfoifnmbdjd</a></div>]]></description>
   </item>
   <item>
@@ -78,7 +102,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1074</link>
     <guid isPermaLink="false">mark014blog-1074</guid>
     <pubDate>Thu, 26 Nov 2026 13:22:46 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/cUrU35_sViukl1bqkGYFcwpKqSJB4yKv7BXbxkj5GseHsFTp7wO4zKYmVzBXUKeK5sj4PxjkkhePNFZ-mH47gNllWaFYIgrPCHi7zm8GgYJTvyYAti1KkE8koXvLtSIQXaVhXR3duRPaLCjl2zgMkwYAiJHSRRFGeilfdarPLlvCGTM8Ai6dtHfbVZtKMHfr3ulojmgHktWjNNaPcM7TwqNeYlm5QnfLlFWIWwZBBOzc0BdnvrvU3bh0Pt7N8kvGpZ9IgyXw-6cuCA8qeG1FeeCMkJJ32CYzSKwLTQxAS3oFugZRSqDSQ5OH9WOaqlgREPbcVfYuEp5omX6MyZqbDw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/e0N_oogTtxlHIF9uz17d2RuFmHfJ7AlTRu2lsasjOUmRY2ZsKtFAkHaD5h0DQQHlHcsZfO1nibml8IXqrla972C10blu_p-qe_CNr-uo_igyJlY_ZQYW2tNNXqCPaj1Yc4mYQKmtI1Jq38Fj-KMPUqDapCOMmcZISxPLEwKJ_BDSFXFmnP4fY0-nP5zkq2Fk6h_S_21UtNB7UB9SqbaxOJ5sCUShQ0tHMJnusCSAAuhAxc3kR8YfaqtGkWmBpDdBXV_nilWYJ-sgA4f2e1_oX0qVMkdYdZPEvhaUIQvQZZ2wp4rd0xH38gCQkqnFLEdUaBFJmdQ6RzL2EL3-z6gZYQ.jpg" alt="photo"></p>
 <div>T480 的內在<br>這筆電是真的好拆，就擰鬆6個螺絲 (ˊ不用拿下來)<br>用塑膠片把邊邊都弄撬，就能拿下來了<br>但在做這些之前要先進 bios 停用內建電池供電<br>左邊中間那黑色薄片是 WWAN 插槽<br>接下來打算買個 B + M key 的 SSD 插上<br>然後灌個 Arch Linux 系統作日用</div>]]></description>
   </item>
   <item>
@@ -86,7 +110,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1073</link>
     <guid isPermaLink="false">mark014blog-1073</guid>
     <pubDate>Wed, 25 Nov 2026 11:50:46 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/HF2hXvWdoTeywSb4ITwxquyJitMAD5KPdIWiVOljZHMymWAEjIvNxfE6bLJpYCdv8g1EwYMPda2Z0_9lr8eauqoYgQBebMN6OfCNJ9aMLfQq9yIthDyoitFP_TjfDK9pNaPo1-5suFTrRMuKi_R24gSpXkppYRAg-TJtWcDiOJewy0XlkK9KaU5SIJnmYHhNCUO-U6SpvmqtVJBAmMFcSKSXR8RiOpznueT0dDOOIA4mUvLBnhFtIuIaduBcTvyf6qR9ZiWiXkW8E2beRWRS4XfczIMGqXCfBH4YaQh0pA5oVxJsKKYXHFvzduZS6pAcaBLlQHO_FD0VYz_g4CRiqQ.jpg" alt="photo"></p>]]></description>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/PQpkLHMLmWTW9xRbOHGGoPS30k3IT8oy5oCw6M1YAwqKHDiMaAL4d9_VUXVr7r0UI9bu-gST3305lN_fPwZc9EhslLYwx5zQJc3a5jl1ABHiCgPDQzFHWE6poF4lRBWCky9LU9VfTmLjJ02-0NAYNuWPb9cXjHJVcWqJAwxS6dtgwdTOAboGln5NM3BcRp1DzY8hKBP7IQI7QdSfUcjSAuTtAeWOP4c_a2AllYqKfg6iFzGDX9ggcXZ3E9JZppLymr1vo4uspFyly6SbJoN7XEOpEMZg93QjolIRNMTrK8NFwt0ba3FwWP718fIU4p4ltyN-pCf0WG8mmrCE90xTIA.jpg" alt="photo"></p>]]></description>
   </item>
   <item>
     <title>真安卓電腦</title>
@@ -105,7 +129,7 @@ But there&#x27;s…</blockquote>]]></description>
     <link>https://blog.markfile.dpdns.org/?post=1071</link>
     <guid isPermaLink="false">mark014blog-1071</guid>
     <pubDate>Wed, 25 Nov 2026 02:59:03 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Pg7K3Z0pFeuBU307STiWXGe_ld_GDGXdt-Phe1DqodtD_3SWqnxnCaqzLgGBurE7vPg7-0fM8ztIjG2QC17x6tNGEk7sqXBPJuOFcxNOXdSPZDlh3jwAmLlFggMoSqNJeisBM3cc_oU1TtMDUTuabNGtP4bUuY4rCL4t-QPBcg2ocbOaEFDvkiEFujrgDhZRlAmhwg0RIzqU5FiiKpfM04AN3KB6xWwuZUO99Krrrt_PPsPxbq73qI9wOwVYEwfrasszj3hmHDb2N1crvkH0xBdCnW_R57Q8XoQn5-ZEQ6tLSHFV4VOliqf9I3VjsUB5JxeLDMoLUNKut8CTzjrnvA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/pUP2b9uoDtW5OvlCH5BXmGl0kgiBLvn4OD2o-v5aZXU6xk_jv1JYI7JIxwIlymf1ynCz-wF_zeScV6yJvIFtraKnHg5C1_Yqy1SuuftEyBJsBgQCIiBMxOGNbsmMnDGOoLe8Vv-llRVJ_LuJIaG44VnKJcbdms0kIzZ74VsGUyI6rH1YjhDUOydxjzpEhkwgsodAly7in_FmarSIhpakvpJAMbMQ16Y81sQVQanDW7mT-VOGYmKoPOSgx-ZTDSmbqBxUtmYFR1f5rESzweP6l-R_F8L9ruoX9DzZG5N3dH5etNFa2gp1R2H-fK3S-OgibsX9Ogc4sh1b2eZN4nb08g.jpg" alt="photo"></p>
 <div>創投資本家暨Redd創投資本家暨Reddit共同創始人亞歷克西斯．瓦尼安（Alexis Ohanian）指出，<br>我們通常“不會發現某個東西有缺陷，直到有人向我們指出更好的方法”。<br>然而，我們沒發現日常流程有問題的另一個原因，在於那根本談不上是缺陷。<br>從外在來看，不便之處像是缺陷，實際上卻流露非常有人情味的一面。<br><br>—人生4千個禮拜<br><br>出於好奇查了下原話的意思<br>瓦安尼更多是站在商業利益的立場說出了這句話<br>讓大眾知道這家公司是能解決痛點、造福人類的<br>而作者則是用這句話來說明缺陷其實是能用來表達心意的<br><br>同樣一句話，能解讀成兩種截然不同的意思，真有意思</div>]]></description>
   </item>
   <item>
@@ -129,7 +153,7 @@ MERCH: https://dzuma.shop/
     <link>https://blog.markfile.dpdns.org/?post=1068</link>
     <guid isPermaLink="false">mark014blog-1068</guid>
     <pubDate>Tue, 24 Nov 2026 11:50:21 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/J6Gl-o1vVdzYdGNPHzJ90XZS4OOvePtCIlh0Q-DiTKIakAJ6g_lfTD42vMC4zn3o7_4K7NJ7vpuRlzje4VapOcJmj9ptdBHsveuZeLZgZATdHC5VzGX0W6Y3v3P75CBJ6Da0NIIu9NrJHi1zkig__p7x6DVzL24w3mS8UFgOTDMXEAqRF2gQzKefGFUba3z3oVaRlq06cOMOfqBtJp13ywJL3DcUgmaHQnBxvb5RntGIkj8akchFjrStVz5lhlavLwspZbEVS5m5uBfFYdIBKctLB49bBUbYmU-GG_2FiLpzOtkw0E8y9zACMTkL11jJ9AJeAWpREE_6kl885sbBcQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/MDjh2hzBR1LqXo5_GRzqoLq9lFyDJFCaVu9PXGHGHujADdo7XV9B_j6MvC942fG47XvMKgzTVXm_4Ojjoh5T4nCaKBFgBtBh2TYv3PPAxu28OsvltrmUQPHgBgjWQcUnBnx--8x-V95HKGHMtqHInprfth_YVzO2RR_sv-Cc45EbTeQEtDGWYbjlxsMSjrH5thyCWIyjDQcomtHpb6Xz6sWRGWPxkTGRb_JxGvUgu1yXkZiuMNcsTBT-1chY5gNQOCL_LZtpzLx9QW7mNSLLqbE2wslU8Z3LtiATjT5RTSApf7_u5AHd4hZI8sNaX9df2sW79oltzQuJEQ-DuhJnTA.jpg" alt="photo"></p>
 <div><b>Cat Gatekeeper</b><br><br>以猫占用屏幕的形式阻挡人看电脑屏幕<br><br>作者本意：防止花费过多时间在社交媒体上<br><br>支持：浏览器扩展（Chrome和Firefox）和电脑程序（App Store和Microsoft Store）<br><br><a href="https://cat-gatekeeper.app/" target="_blank" rel="noopener noreferrer">访问官网</a><br><br><button type="button" class="inline-tag" data-tag="网站">#网站</button> <button type="button" class="inline-tag" data-tag="CatGatekepper">#CatGatekepper</button> <button type="button" class="inline-tag" data-tag="浏览器扩展">#浏览器扩展</button></div>]]></description>
   </item>
   <item>
@@ -137,14 +161,14 @@ MERCH: https://dzuma.shop/
     <link>https://blog.markfile.dpdns.org/?post=1067</link>
     <guid isPermaLink="false">mark014blog-1067</guid>
     <pubDate>Tue, 24 Nov 2026 11:08:02 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/cjFfsy6Ktke9os-WXKdG0jJ2C5ylxkEeaptiwxbcCgHhiPZobZu27x0UiC3cs15-yoRkolbYp3XmgWTR39HoNwAJFRk2MRA7oensNighdEn2joY3iFi0MDOYa8Xaqai0ddY5IUim_6sWHMjWjsbNug5_h1MuhdlG-Cd_AReZ8xtcH95U5nIYTxdrsNYF5f-QMhNEgP7hZ4quZDihbnIDHRgfh8jxQulka3R0WlHjw7qVmJcoZBHH-XGNcpPmkprBVcXMrgrxjY57dbm2LAbLghT9LKrigciiw0tPgfKJgqTvIeZOS9D06HtcxQgBbQwTMYbX0qnAlAx84vvBqABYvQ.jpg" alt="photo"></p>]]></description>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Gmu5knswS0eQo1aGrZXan0sgH7YaaUahaUyHRzcBnJ5x0NlZ4iBo8-D6X7p-B3eT6Jfo8sr67dVNpnm-SeSZsb2e4SjYzhJI8ZRe47Hj1due59gJdIKbCGX7tcNskc5PNim949sQUsfygZs6KQKRZLwCdXUpL71ZoFx2y_g4KhT8vLlRoliJxEEgJ2sEHV7z9ssg--Mzpnq9ycO4pD_88l53spENoMW3cbjJVvsp_532ZLJMNfMMbV_-r3iRIFCdC-gxK5fs-IVa7UQ79voDA93sIZm5vItOYEeMg1RZoOn10a8-KuSBNYZkgeYyoGGiwxmH3z8Igi2o-HqidqVFtQ.jpg" alt="photo"></p>]]></description>
   </item>
   <item>
     <title>換新CPU了：i5-9400f</title>
     <link>https://blog.markfile.dpdns.org/?post=1066</link>
     <guid isPermaLink="false">mark014blog-1066</guid>
     <pubDate>Tue, 24 Nov 2026 11:05:33 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Zlrh436d19PSmvS9qt4ZWbPjrmtPj-vdS5rxSTWLJzDz6p0AUqKQAYnxvhe5zxKrM2Yoi3wqMWxK1V9lRDwWFJHfAjsarXFtgnb2s1kikIjorZpqxnhyblnclfS8QA1ri5i0VFAo6GrVbVj5Jiy60LOPbSA0BDhsaoCggSCcR0emL2XkRYYF03aE_1Zr0Pey-yMKqpmxL5cli_EpwXtGhhR3YKWXcOL079WKeatIlv7he6c4PjEvXva-YmAvhPVL1Fgf5-K19ZKdgCTAgOVZL57wnvFwLazLk3-PzlSbU8FVATi9r1Ud2HRo8SGtSlQrffsWPze8pcCmue56OxzIng.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/XWltS-SoWtRUgpvs1nhHl_f_JMqnWEfOiopW-A0I5cwk4FtZ9gue-J7QsB8u_3uDTLfr6ufR4FxfEx54GNj0ZmzHuHiTNpMbURAYsL4GmF2I3zxXL44hammS1rV-CtAZOxxqTCbaUmHN6SJex4jCoFF_iv5_k8x6-IxGvygDhUpt5Xwz7OnFQ74-QMYsiZLNaR_f4jI15trLvtN5y3XSBArsmS2x1Y3HIKpvq2PY6KZBHIM-E_o1ouowQGDtCQIyHMRrvipcfMHRfMIXbLpG6Vd9qlGytyoGcDMZPx5SjSU4apStuXhxzoHqF_oeE5zGPREajX-69SreZGOsPDiU0A.jpg" alt="photo"></p>
 <div>換新CPU了：i5-9400f<br>更多的核心、更多的執行緒<br>9100f 可以退休了<br>總花費 1068 (含散熱膏)<br><br>太久沒動電腦都忘記怎麼拆裝風扇了</div>]]></description>
   </item>
   <item>
@@ -189,7 +213,7 @@ MERCH: https://dzuma.shop/
     <link>https://blog.markfile.dpdns.org/?post=1060</link>
     <guid isPermaLink="false">mark014blog-1060</guid>
     <pubDate>Mon, 23 Nov 2026 08:52:46 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/kESj7cqVdVJ5LoonsvBZH8GWYFqlEOphhMFCpd27LTyBRf7ixpZO2y4IiJ_GZB3nRD86Xo7M2ZDL8txsLyntu2yo9m3Q1XCjD40PGi3CMM3qWjpoa4vkW7vhWXX5omx2zC8KBM7TEbSICBQ7Dh8k8csbvAUGGgeG6ydgUIYq0LYe6ZH272qWc4LDa51EZbJmuqp7jgUtrPS_hXY0dh15epDpdgmuviGuZx4jIji3_RNfI4S5R-pRQbFhOlaaqViO_MR1fhSfEZGdnMQR5z2n9DwBBQoZ9dAlFa-PzRMfivShm31wvpxa62gD6uv13nidfVVHK5tabVkitTdJez5hKQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/AQpXtgT54D8WHQoXecE9mZzf08AAi2mo0WeXg-Rf2-izaF-hRNGizH-TI4X5q0WFKFiMfGn1Ogji9doZ3wihUk8TfsJe0h6wEFCx_buOn_3WXF2dMSSwHX8SozOBkNJuvd4ITlaRWSPVmG-mSyDZUlgQamsD0fjTjC29TJGcZrtZZEzu6TamkqX0yCgTbPvL0bY37_8YbpEERjbByDqGzL0KXkLTCxtmYUVnMS5sPUKOcug4MgAfWuGiEyQgB5vqNxynlGL1JnzwVzQtgJ9t5MRRd8lUuw_iumLgXJVhiXzCgsT4OROY2AvK3IcJww14qoDhhlnOrU1bpUSr_GzH1A.jpg" alt="photo"></p>
 <div>酷，很復古<br><br><a href="https://readhacker.news/s/7abc2" target="_blank" rel="noopener noreferrer">https://readhacker.news/s/7abc2</a></div>]]></description>
   </item>
   <item>
@@ -197,7 +221,7 @@ MERCH: https://dzuma.shop/
     <link>https://blog.markfile.dpdns.org/?post=1059</link>
     <guid isPermaLink="false">mark014blog-1059</guid>
     <pubDate>Mon, 23 Nov 2026 08:46:09 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/O6iiYreva8oHE_f_4McN443NNkp64AcEgSfYVNP0yTL9mWQetgs9_irh410U7LXIU9nWFwYcXnw7PVCyLaWKx4DzmeLeD4HPKmmvVbQK-DEArtf_1-LtxSasDeUVh3iJXMr9SIDITuaGjLen4OYXlVHqtQMd00eY9TudLnhPIWEKeaq9VsY4Hpv2eqfH6rRqogYITW9oOXwGkwZqzoq3ArMNZIOFiTl7H0p_6LFefq-8yleUKTcxPXsQtTG9xmHoIRwd3DzPNzTinr7WM8oDoVUuWhbw38K-8aOKVyVupbPcjg6k91mL8DHqVddC4YHwVAyap0W2P4qcmFq40xRcWA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/r_wtK4Sss0MwGe3agEhcAtUKB4kzC6Qma94ZL0zPvW1kIJdEO5wuZrIYhXMW7JGl-eTFgYYybpW6i3daNsVZW75Sj8OSwIwSHrUaj0IykyuvGXCTvNXPPiH6UerTrhyA7-i3-aUOk3NYrfYCVBpdcz4yI0m1BvKiYI-CleWg6p45vfDjE-_G3OqivI-6qTQ-Sg9o4HzXwes2UM8gBXrdqNapDhndvppN_H2o7NGhSljoHdF9j9_mWdLgyRqSCpkS3SBasOnu_HOy-cJRsAekTveW6ShuX88MIo0_d45hwlGhm7kUlgVkX2guLA3cY7wx_qM_hhFS0QcvMbWJkKAYRQ.jpg" alt="photo"></p>
 <div>T3 Code 这个 GitHub 仓库文案笑死我了</div>]]></description>
   </item>
   <item>
@@ -234,7 +258,7 @@ MERCH: https://dzuma.shop/
     <link>https://blog.markfile.dpdns.org/?post=1053</link>
     <guid isPermaLink="false">mark014blog-1053</guid>
     <pubDate>Sun, 22 Nov 2026 09:29:28 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/OgPPG8FtaPivnUuWgzS_QSr6ziF_EWM17x3RXsSJY9M7sQuKViY8ugVy-0QFzdlF6DQpKjtq6eThgjZqDqqi8RM__YSmZnwebO6J72TFCzBRzKz2zj0YAJ3wO8K1U6Xs-0-yVawtQ3D6NQz2c2gCsRgs6kT3G1uW5FrvaGAPybandViLQgtP7RYAhO-MFzCWgegjsfnznbtvK5uh0dupyBLYnEUHBq6BuMn7Lb_jy45XVucXYFHfd3Bj6R3OGlOpAVNKGwykIFviYap-5INQxWa9sol4072-w4rR0_liobTxDg9_N8WGOmgPgTcfVOuLE2HTlxx7hunJvRiTKvV-gw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/EHJrilJus4CLXhqfq90kRSq0Y56zgczka-0aJpo3_gkdyUxDIROhTZRobj6FeCOtnNIfwg8yNHCJxOZmYgPKLmqZbe4-s3aGUHGCNGur6qvlyHvEziS30duGsQomf1EFK7JoZsfdTAmfs9nSLb8gAkj1vYOkWSPniv3c6a6vnIGiU-beIpFCuNl1mfNzPrU2TaHJKNRqGKaFZhLMcsnNSJjBqTlxqa8qbp4jiPh6fn_B9Whfj6hc_DsMup26_w4hrNz8-3UI-PHs6swcmdTk4b7Z0mPVL5P4_M1VVd52egAdaSTgjPAc7bIzDeLCpae5o1nnZDmumAcKolnTytzzPQ.jpg" alt="photo"></p>
 <div>Linux的分區步驟好多啊<br>一大堆沒法秒懂的專有名詞<br><br><a href="https://github.com/harunaadoga/rhcsa-ex200-exam-labs/blob/main/solutions/04-local-storage/tasks.md" target="_blank" rel="noopener noreferrer">https://github.com/harunaadoga/rhcsa-ex200-exam-labs/blob/main/solutions/04-local-storage/tasks.md</a></div>]]></description>
   </item>
   <item>
@@ -305,28 +329,6 @@ MERCH: https://dzuma.shop/
     <pubDate>Tue, 17 Nov 2026 09:33:47 +0000</pubDate>
     <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/mswKUeTDiGHx9t5f3P9YyO4KDjr9dGnVx6y-i-sTHpZRBta2LKcIs76VnEIeH3teOpYIPIpMCl4RYixsHrcp98ZifuX03SKiKDG9Hbh7Rkv0j4ntUOC9X4XzRd8yZv6H08sy-Hb8deDgoXflOJrbgxoQF2JTsSJq_MrsQ2zgUxYKJPPnUEND6RsD7ROZ3dYIrpYzrf69cVbMpqSkpLvWECNaUCQKrJtMmBlUTIy4elGA5ivCmq44vL7mOyVE9INfXUnXKfnmYT8StuvainQ2eo3d-X7quRxE9pdqWJT9VtadA3bvJJQqoyf4vNgLygQa75mXq3VfWZcraV8zihKVqw.jpg" alt="photo"></p>
 <div>什麼時候能把Line給淘汰掉啊</div>]]></description>
-  </item>
-  <item>
-    <title>補了舊番：魔法禁書目錄</title>
-    <link>https://blog.markfile.dpdns.org/?post=1043</link>
-    <guid isPermaLink="false">mark014blog-1043</guid>
-    <pubDate>Tue, 17 Nov 2026 05:57:43 +0000</pubDate>
-    <description><![CDATA[<div>補了舊番：魔法禁書目錄<br>目前看到第二季第13集<br><br>男主話也太多，正論一堆<br>而且一定要站著講完<br>就不能邊打邊講嗎<br><br>Index 後面就瘋狂咬人<br>這兩人給我的觀感都很差<br>魔法側的劇情也是都有夠突然跟倉促<br>反派登場<br>跟男主相處沒多久的人物受傷<br>男主生氣念一堆台詞給反派聽<br>男主也受傷，換顆聰明的腦袋<br>衝上去一拳給對方打趴<br><br>發福利就是讓男主開門看女的換衣服<br>不是，一兩次就算了<br>沒幾集甚至一集裡發生多次這種事件也太膩了吧<br>公式劇情，真是公公又式式啊<br><br>科學側的劇情還有意思點<br>起碼打得激烈、有一堆超能力</div>]]></description>
-  </item>
-  <item>
-    <title>为什么现在的年轻人大多数都“活着也行，死了也无所谓”的状态？ | 原文</title>
-    <link>https://blog.markfile.dpdns.org/?post=1042</link>
-    <guid isPermaLink="false">mark014blog-1042</guid>
-    <pubDate>Tue, 17 Nov 2026 05:26:44 +0000</pubDate>
-    <description><![CDATA[<div><a href="https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8E%B0%E5%9C%A8%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%A4%A7%E5%A4%9A%E6%95%B0%E9%83%BD%E6%B4%BB%E7%9D%80%E4%B9%9F%E8%A1%8C%E6%AD%BB%E4%BA%86%E4%B9%9F%E6%97%A0%E6%89%80%E8%B0%93%E7%9A%84%E7%8A%B6%E6%80%81-11-16-2" target="_blank" rel="noopener noreferrer">为什么现在的年轻人大多数都“活着也行，死了也无所谓”的状态？</a> | <a href="https://www.zhihu.com/question/2101388232353118124/answer/2104371321895498117" target="_blank" rel="noopener noreferrer">原文</a></div>
-<blockquote><a href="https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8E%B0%E5%9C%A8%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%A4%A7%E5%A4%9A%E6%95%B0%E9%83%BD%E6%B4%BB%E7%9D%80%E4%B9%9F%E8%A1%8C%E6%AD%BB%E4%BA%86%E4%B9%9F%E6%97%A0%E6%89%80%E8%B0%93%E7%9A%84%E7%8A%B6%E6%80%81-11-16-2">为什么现在的年轻人大多数都“活着也行，死了也无所谓”的状态？</a><br>回答正文 沉迷于稳定性的人是没有未来的 人最稀缺和最应该培养的就是跑路的能力。 很多人追求的“稳定”，其实是小农社会统治者的规训结果。 在传统农业社会的统治者眼里，流动意味着威胁，所以他们发明了最有利于自己政权统治的方式就是户籍制度和宗族管理，并且将流动性强、见识广、信息通畅，脑子活跃不好忽悠、有社会阅历的行业都归为“下九流”“贱籍”。 包括现在人人尊敬的医生，在古代也属于下九流的行业。 因为这些流动行业没有固定产业，走南闯北，可以到处生存，人一旦多走多看，听过见过不一样的人事物，就很难被单一的意识形态洗脑。…</blockquote>]]></description>
-  </item>
-  <item>
-    <title>Heithon:</title>
-    <link>https://blog.markfile.dpdns.org/?post=1041</link>
-    <guid isPermaLink="false">mark014blog-1041</guid>
-    <pubDate>Mon, 16 Nov 2026 16:20:43 +0000</pubDate>
-    <description><![CDATA[<div><a href="https://twitter.com/UFO2002616" target="_blank" rel="noopener noreferrer">Heithon</a>:<br>Gemini发布的模型越来越多了，我帮 Google 想了一个天才般的解决方案<br>  <br>以下是我设计的全新方案，Google 免费拿去用，不用谢！ <br><br><a href="https://twitter.com/UFO2002616/status/2122321834331005104" target="_blank" rel="noopener noreferrer">https://twitter.com/UFO2002616/status/2122321834331005104</a></div>]]></description>
   </item>
 </channel>
 </rss>

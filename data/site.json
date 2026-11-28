@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/Ri9LEh5pY-CvS1WgM9PyInCZJPRYSoAPNjKiZpwMNp8FmAii4BcYzCBzb97OU12OgrK4uCr5bGPohYDFbKHx-4aVlYevLMNpJypVdUQkMUkQ09DDK61BuMIUH3w4Wx8SrYbfKoBfL0AV-PpFyZhPbJTAn_l5lEM-rD0xgA4gjzMretdc2tuRrzPSyYlS7F946QlGnJiewQFAySE4iLqEEb0TfkQAs1ZE_Q98lH9pXLfTVGdes0KhoBtB_rJXmc8xJbVc7mXg-mpHekD4OLHcDOGwgIAHimyvz9nZm0bmRfpcDDrBu74JvGq1o52WNFXDctAlMDLQLDXuRQl8KT4B6g.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/KKXPyPqGkj1qcSyMwOwg4uEW8n9ZvLpsl4TpWlG-sm2HD4fyI1oGSGpEtCwyJ74kIzfJUBzRN3rc61Wgv9OhVhH1bLpI12Cm180ZcrEAcSJx-mQ6Uc7da5zk8g8n7iyGc6_j68ceXpcAO3WOKylIzEhtwM4CU2qMOerHHd9_F9Nyz22GMDYO0dnkjRokaWCPoldGX_1aUrgHCNlK2hxUfNWV458h_ITvh0Jx9D2kRpeZBz1AOZX-34xIKirx67AbnD_YZor_MVS6lfPR26eLKMyZFv_sqNqUphmnhxo8ttJi688V2LpBqHgQUQW54qQGg1QJFgkiaDFIFCYjPsOdHQ.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "79",
-    "photos": "489",
+    "photos": "492",
     "videos": "10",
     "files": "4",
-    "links": "701"
+    "links": "703"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-11-28T12:00:23.201651+08:00",
+  "last_synced_at": "2026-11-28T20:53:29.233854+08:00",
   "stats": {
-    "total_posts": 964,
-    "total_photos": 488,
+    "total_posts": 967,
+    "total_photos": 491,
     "total_videos": 12,
-    "total_with_links": 630,
+    "total_with_links": 632,
     "total_forwarded": 300,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-11-27"
+    "latest_date": "2026-11-28"
   },
   "months": [
     {
       "month": "2026-11",
-      "count": 68
+      "count": 71
     },
     {
       "month": "2026-10",
