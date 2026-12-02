@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/d8gg9AT7fQIPtryUPPAVIc5db9osvp57LESxYVhKePRY2nT95g4LPtuuOGxcYB5DguiAbNby3CLLYGSSwL2Jg5L8f97WSz8DCngSOC1i1S6LxsJIzMiHypyKoFbPSogKOrnz5XWypsXnPI7aYc5iqFfgH2c-w8zokOjWB19UP114FmQi3Tyx--j84wXJaP5QO4RPEiZheiTo586hK7Qz5wZNRn9z3KGy1xEqB5Xnq1DvxuQg0OFrp_yjjauBPExdPBNmHLVdYZDp7OSL_B7YKUECRTgAmWQI5-qWNnkHsy04JWee1VK8TlFS0g3arSZ89B9SdkwoSOH96FKP8rghHA.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/VV6w6_6s_mXVyAsexjViuAeUi1cE-eKmdC83g-fy4ZCWCFjP9GyBo65uRk49mmVQP_Vws4pqKeH3DPfBMcBKGWag6cr6KPB7XyCMu3X7z7Y1GfUt6rs3ic84MVXLTrRANucKkgtM4wiXcseGXRdlVXWzADwSD7tIYVi5tJzBntizV8cDAhOmUoWj1ol2pwv2l_iA_Co32kKLLv5VA7L2r_ARAHLvFD0urABVjrGdkI8PIJ3_YIV5s3r85wG9k5k6NdCee5kjBkEDNHDnDfTuEEJeSMY7ayt6EQQJoMgQHOSTGgVxomVQS1Zv6jSE9ju7cyCu5GTCt3J-M_OKVCFBTw.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
-    "subscribers": "79",
-    "photos": "499",
+    "subscribers": "78",
+    "photos": "502",
     "videos": "10",
     "files": "4",
-    "links": "714"
+    "links": "716"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-01T19:43:53.889652+08:00",
+  "last_synced_at": "2026-12-02T17:31:55.651465+08:00",
   "stats": {
-    "total_posts": 982,
-    "total_photos": 497,
+    "total_posts": 985,
+    "total_photos": 498,
     "total_videos": 12,
-    "total_with_links": 642,
-    "total_forwarded": 305,
+    "total_with_links": 644,
+    "total_forwarded": 307,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-12-01"
+    "latest_date": "2026-12-02"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 6
+      "count": 9
     },
     {
       "month": "2026-11",
@@ -208,6 +208,10 @@
       "count": 2
     },
     {
+      "tag": "ANY19V3R",
+      "count": 1
+    },
+    {
       "tag": "Amazon",
       "count": 1
     },
@@ -217,6 +221,10 @@
     },
     {
       "tag": "CatGatekepper",
+      "count": 1
+    },
+    {
+      "tag": "FVBTHA8X",
       "count": 1
     },
     {
@@ -257,14 +265,6 @@
     },
     {
       "tag": "arduino",
-      "count": 1
-    },
-    {
-      "tag": "blog",
-      "count": 1
-    },
-    {
-      "tag": "cloudflare",
       "count": 1
     }
   ]
