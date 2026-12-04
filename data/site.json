@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/GqBB7G52PQTo2qpX85scy9bpDAHvP1gnoFG5lbEqxcu3oIB37A0CemHwiyLv49Ohn7ITL1zQCWngbq_qlytpcQIJ1EmeqRIwzoOEhin3yaxcq0kZlXlYb61OlaIAcCr0pcIO80SK3UByNacAlRs-cZqeehOx8fNnr8oH_5jBJdnjZrEnp5aKqacT8O44ClP_SCwCZ40FrqktFWeIpI-WC6pTk9SWFwsfQppjf4eb0bd35RZuAsoBZyh-UDkRnqoQumbc_c8dwgbryayPaMevj3V8__TAxAD5cjSKZPYWEoVvJC0mot4bm1wSIqIxAsU_PDsibenNIjTywJ19OTnWhg.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/gbhE9A9VYObtMIHKih0h3CVKCbnlxz7lalo1qVlR32e8h-9K-nIHgn1Z2oJ4PrJ1Out0PDhGWBk9ZmYNVpIZa4jbgBeWfP00cIMx39p0zJooeHobLflC6mATpK2khwVtJZyeeQwdvDuJVrzf6V1618hEJ6g3DCdMegyo-lvLckTnrjie1WIMwZqcbizRD287Px2lphIO8CoQejOTVrXSCJ3znIGv4P8eWjFkDb-rQ_d1rtS7Wk4TXGBKAzfdE_5S-zm8Ax5KCrvlJk95V3CgTVfmiJ75CVCfipQ-u8bmThfUeI4PfyHYz_OQzKHPwpFqZ2WbxMpC3hY7wzCelo344A.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "78",
-    "photos": "502",
+    "photos": "503",
     "videos": "11",
     "files": "4",
-    "links": "717"
+    "links": "718"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-04T15:50:10.262585+08:00",
+  "last_synced_at": "2026-12-05T00:31:47.291879+08:00",
   "stats": {
-    "total_posts": 987,
+    "total_posts": 988,
     "total_photos": 498,
     "total_videos": 13,
-    "total_with_links": 645,
-    "total_forwarded": 309,
+    "total_with_links": 646,
+    "total_forwarded": 310,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-12-03"
+    "latest_date": "2026-12-04"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 11
+      "count": 12
     },
     {
       "month": "2026-11",
@@ -224,6 +224,10 @@
       "count": 1
     },
     {
+      "tag": "DPCBA4NP",
+      "count": 1
+    },
+    {
       "tag": "FVBTHA8X",
       "count": 1
     },
@@ -261,10 +265,6 @@
     },
     {
       "tag": "allow",
-      "count": 1
-    },
-    {
-      "tag": "arduino",
       "count": 1
     }
   ]
