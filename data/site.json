@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/P5QMWsxBZmXcZzB1QYum-1b6pqxrGtnAurcDL_-7D7c3pSvkQst2J-2iezQ7vRr5hVrpyeXvLMEIj2bx5Ey0VmfUeuxso3vMoRitL13uX4-481uBJow1LSM7v_mdplcDR_uLcaRQS1imHSs69NJoNx9RGFzjIqwwqRQ_YDJFE8QK5vrgFBjzg8ZdeXTcfU7thYR6dgFotK1V9FLCPg9VBHGJwyRhNCPFXwst9ZShK4iYJ7MM7H7zdJEWNneif3nHZvQxzTTNzv8OApt5e40UqVFqFP7LXobjEGixcbVr7KO0KacRlLCpBo3GT5dLC0xqJYphe4jjUJEy-ayuQ1vJtg.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/u4i2OWQO8Esq2A1gkiJEEbvKM3nqkVIcYs_SatHLI6YOy1_np7X2I0d6ZObBPr51Q_L1IYHiNToh98M6GBbhSyy77AyTkoLAfG-L1HmsMhm96GqZMYbUETcPQ5ZiOtAeBbYAuuh_m8SmxOwLms45zduOHohICCo75_PBk7S8OEYR3YRvdNo41_XfWwfpGiew_38UqPPfnU5aLnNbDcxkPj-1DSWdLVGRfWC3ygGqaVnGgdR319l762gG2P3_accwEOFYn2NO5brKLI81itnuWKIN5n9r7pKVTTuVO4HAr_rpLoSgoLtzt9JC1tH0OJy-kregfL9HUAYlzkk0rhb4ZA.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "78",
-    "photos": "506",
+    "photos": "507",
     "videos": "11",
     "files": "4",
-    "links": "721"
+    "links": "722"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-05T12:42:58.971832+08:00",
+  "last_synced_at": "2026-12-05T21:53:07.449416+08:00",
   "stats": {
-    "total_posts": 993,
+    "total_posts": 994,
     "total_photos": 500,
     "total_videos": 13,
-    "total_with_links": 649,
-    "total_forwarded": 312,
+    "total_with_links": 650,
+    "total_forwarded": 313,
     "earliest_date": "2025-05-03",
     "latest_date": "2026-12-05"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 17
+      "count": 18
     },
     {
       "month": "2026-11",
@@ -232,6 +232,10 @@
       "count": 1
     },
     {
+      "tag": "F1Q8YPG9",
+      "count": 1
+    },
+    {
       "tag": "FVBTHA8X",
       "count": 1
     },
@@ -261,10 +265,6 @@
     },
     {
       "tag": "X",
-      "count": 1
-    },
-    {
-      "tag": "aigen",
       "count": 1
     }
   ]
