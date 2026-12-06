@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/B6aVbq3j8z95xf4ScCtI1rJq-Eg8BDzwtYq6wfNWSE3aen0qFwovAlxD94MKHX6yl-kDyzpn8RsZrLmqSZuf6XSYi_CBZxx_9McV7j3_xSXb4cwynXi2PaXCWhSP1u-mxizT7y3-6Nt-DFnfv8hBjAqIwj7xhCzDe51FfP62Y78BJqo0HqrVNvPR4WEGG5VmmwZ3EIXP1OoN2jcdQJiNY41SvpWBYzqcrhuvWns1vOEULd8atiVM5wrLMgcd1QwbavWC6cmIkR2t4tFyVTZO-09pMRTO5DJ21bz6hydm3cyU0PsfAy2uAIXnT5pieFiXcqJ56pLBufttzG5v7MIR_Q.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/pR871HZd8wohX27eZITWgaaA3b32SZWChFYBSUMKYrJOchYAsY6cEMPK30UMCLPclCLUXJuDAKux_H5kFaDnIBQ99HViGHuTdis1WM7ihdcp6OPzGdZHXySNEw3o05KIVuNWSFBxslnh6_kGM5L22Zelg4zNF6bV710IMZ21wyxgVrEU8sUb7hDxaFtxPhrsTkZT2AN4bOzUliiU3xblN1Z4Rg5gVrlA0goxdRhuv2sT_w_G5ugf9aJnQnT4I4iysOub7iq8MlwWp_WOwHqyByzJc1e_QWOkOyCQ1WkwFOGmBGYRDxV0azlDkwNNSTH8bGC3pIqTT16cx78KfdMDjA.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "79",
-    "photos": "508",
+    "photos": "510",
     "videos": "11",
     "files": "4",
-    "links": "723"
+    "links": "724"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-06T10:55:33.789141+08:00",
+  "last_synced_at": "2026-12-06T19:44:11.251539+08:00",
   "stats": {
-    "total_posts": 995,
-    "total_photos": 501,
+    "total_posts": 997,
+    "total_photos": 502,
     "total_videos": 13,
-    "total_with_links": 651,
-    "total_forwarded": 314,
+    "total_with_links": 652,
+    "total_forwarded": 315,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-12-05"
+    "latest_date": "2026-12-06"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 19
+      "count": 21
     },
     {
       "month": "2026-11",
@@ -256,15 +256,15 @@
       "count": 1
     },
     {
+      "tag": "M4QX53FR",
+      "count": 1
+    },
+    {
       "tag": "Prompt",
       "count": 1
     },
     {
       "tag": "Tampermonkey",
-      "count": 1
-    },
-    {
-      "tag": "X",
       "count": 1
     }
   ]
