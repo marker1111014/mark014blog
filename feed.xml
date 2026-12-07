@@ -7,14 +7,14 @@
 可能是網路上的免費資源
 也可能只是單純的感悟、發牢騷</description>
   <language>zh-Hant</language>
-  <lastBuildDate>Sun, 06 Dec 2026 19:32:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 01:28:26 +0000</lastBuildDate>
   <atom:link href="https://blog.markfile.dpdns.org/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title># SponsorSkipperNet</title>
     <link>https://blog.markfile.dpdns.org/?post=1119</link>
     <guid isPermaLink="false">mark014blog-1119</guid>
     <pubDate>Sun, 06 Dec 2026 15:05:22 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/h1WoQXKBOMFJF6sfBn9zfxXRP4v3d64nfXgsKzxYrk8E5bFGCHsTVrz4R37t3j11OGzbKFc18h1NFnZiJ-OEmFYJO3mQji7xF5OyoMk8DYQA2_cRNRAFu4ew0hCBzKj1JvDWgIbIuCCON24BTmoPBYkVOkCRUP-xsbYcqaVDyXArIRDtVjTpwzOsI7yGYhuR-2CQSRJHg7Zv-dCHqkgiXX91hCpQom5ISrK0PtPxnxurpNR9XpvLHYenCbD4_wP4N41cY2xIN1TQDpGto1Zx3JVn6I1i6t2eFt9bJE8qTOXaaag-v3stJgvRAtYADTsqpVNFoz9B0Rlnw65ax4iPyQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/mNE6PJ0PpIcDrZFmsf57Ymzn1yaoLfRBsne6xexmcjwT57FV5Xbn4k5VK7rkRAp_3RM-gVEj5qj4G7OInmCKND-Ip94-zYZL6SQsjnDBkZFhQlkKDArTMwgiJHwIpkbZQbjZdhapdEiAzX-ZGvBrAZm5ty3wQe2n1RwiqqYc5gLGVT6gfyBX8HzLE8FFEuCAHrmxamsO0kvldgY7Els2ZVk0pd7qEd0S5P9jCYTYk5rOl-qoQ3BBOLHtGeZeEmKhRDXywaZcWXKrvG8VSEU2fyg33Tnh83-AH-qi_iqMfqO7fjXoZ_3gYuo2q4wvY8C5w4f-HCdLQhIOWTHWjuictA.jpg" alt="photo"></p>
 <div><b># SponsorSkipperNet</b><br><br>SponsorSkipperNet 是一个 Chrome 插件 &amp; 一个基于 SenseVoice Encoder 在数千小时的，中英文混合的社区标注数据上训练的时间片段定位模型<br><br>它可以从音频中定位以下五种类型的片段，并在视频时间轴中标记：片头，片尾，口播广告，自我推广，互动提醒<br><br>模型目前有两个版本，v1 与 v1-full。其中 v1-full 是原始模型，v1 是从 v1-full 中蒸馏出的轻量级版本<br><br><b>Chrome 插件主要面向 Youtube 开发</b>，但是得益于我们使用模型来识别片段，我们只需要有视频的音频就可以正常工作，于是插件并没有绑定某个网站，而是做了一套启发式扫描音频和视频进度条的东西，这样一来，对于大部分使用 &lt;video&gt; &lt;audio&gt; 播放音视频的流媒体网站都能正常使用了～<br><br><b>当然，对于某些较为严格的大陆流媒体网站（例如优酷，BiliBili），即使也许确实碰巧能够正常使用，大家也千万不要去使用，以避免碰到相关法律问题和账号风控问题🥹</b><br><br>出于合规考虑，对于网站开发者，如果确实不想有人在自己的网站上使用此插件，可以声明一个全局变量（具体见项目内相关描述），来让插件拒绝在你的网站上被启用，或在启用前显示风险提示<br><br><a href="https://github.com/std-microblock/SponsorSkipperNet" target="_blank" rel="noopener noreferrer">https://github.com/std-microblock/SponsorSkipperNet</a></div>]]></description>
   </item>
   <item>
@@ -22,7 +22,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1118</link>
     <guid isPermaLink="false">mark014blog-1118</guid>
     <pubDate>Sun, 06 Dec 2026 14:23:37 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Tv__Lbq0vQ_ppj-0XbvsuaLauDiau0PAywtF6ILTUP1f6zW_jwitxkJ3UQm8Akl-vnkzec-08K4pEgAvXGUAS5VC7pPjxvrrZa_1mAWfYmvaPQO5KLtsplLB3--L-P8zyDLYJikV-pTak_yJTAKY4o765_Ocoej-qmeijAKLCYOqPL3yCTmRMrGabFz-j5r8BvKsen7K7CUudR51uqq_aGpDxFr6VDCRvrTDNPCdVv5vN9wPtD8rv6zAbnF45hVWgykhqP5HrYFPQymNBj0anjW_02mm2y8dXE_5di7p5BEGaJHAxLOOgPvOWOnJM-BaxDeLQ4a10unDKGic-RRu3Q.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/p3_cguZf45JrFPv4d70rdfVWdZ0MN7-FKz3z8Ue_idK_c78CDNIMFtXIZnre4Wa3GS4H91H4TbQPlmEB25d026lMhHTAlkPv1PIetFvaZPAaYJxTXV-kdYirQ1_e40Xs7lWh9SykOJj0zACpyIMm3y9ULKHiNcnnQWNRubt5Jm1yaFhkbZ1GDoxW01EsrL20fuOebUO7NErjhW7rQ_eG9Uq41hqTDvcqIEhHJpLZ9JB1I3ViAKZnY-4j4TMHpuGJFgho4ueXYDzhw0_U41JzGCl9NqRkZ2iEjyqPy-LNiDwljyKH6FE99J_-D1VNRs8Xd1tXK_jrUAZZMe82FO3tbA.jpg" alt="photo"></p>
 <div>Florence<br><br>還不錯，體感30分鐘內就能玩完<br>故事沒什麼非常讓人驚喜的點<br>但能明顯感覺到那精心設計過的遊玩方式<br><br><a href="https://store.steampowered.com/app/1102130/Florence/?l=tchinese" target="_blank" rel="noopener noreferrer">https://store.steampowered.com/app/1102130/Florence/?l=tchinese</a></div>]]></description>
   </item>
   <item>
@@ -45,7 +45,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1115</link>
     <guid isPermaLink="false">mark014blog-1115</guid>
     <pubDate>Sun, 06 Dec 2026 03:26:20 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/uwP5Fgs4KYMCTnPTqp2_3zwXwJ3ZTdzdqP_vEM5LtDzbOG1Bzc9jCq8zP9G_b10qXhez-yA__S1kJ2uBk4EQfhIPEP3Tct3rUv_zkZUzEHWojsWUtnr9tM1gwF_g37e0hSikG6x6PB4xjGyI8VRdEt-wXZvYfgnyodYT24Afs_xK5ids-zl4T7U6U2iM0CuUh2xaCRklFsWqzy2LsCHnFTnulBZr8j6LvpxVujLukQaU_nE9kahw1bR1TeUjpJHmbcWBm9s1AxO5aFx9ArvlYYjUR_SBzGQMAb6pQLvHadUZbmEnjznfzZF0_-aG7xegl4A1_LsLS9_-wPr6FlkdSQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/ZTCIlOnWGLbROa2rSlBb_D933Q9bRuJRZCr0lw2nYuVnvC2-PW5Aj3uXZ2yO_bOjJ3pMhFlPAH_-NiZVuVKVoR2HZ3XCW0aKdUhUlAVTObO9JOtVqZfe0A1viCdkG6ia0G2-7qaWLlprSHQMvLoRBIYEsGR1nfd6NsTTU4D9VspmQdqjLS24JDk1AiVM8HgsDKlmFdQvr6TZ-K9uPlUCURaq-f9sXCOZFmMhk_rq18eUtC8YdyOlsGDLXrq6gCFv3-PElqhlzWZjC5i4CKxviNxI7-rt84KiIBx8O2igdi2UHucYPKT9BSGwGW6tOSj-JVV603hgcYE55DjS4pQHfw.jpg" alt="photo"></p>
 <div>用氣炸鍋炸的青椒跟香菇<br>這樣就不用到外面買了，又貴量又少<br>也沒多少步驟，甚至不需要用到刀<br>青椒蒂頭按下去就能拿出來<br>用水往裡沖讓種子掉出來<br>香菇把菇傘跟菇柄撕分開<br>都裹一遍油，放進預熱好的氣炸鍋<br>185度C、7分鐘就能吃了</div>]]></description>
   </item>
   <item>
@@ -53,7 +53,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1114</link>
     <guid isPermaLink="false">mark014blog-1114</guid>
     <pubDate>Sat, 05 Dec 2026 14:01:09 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/RcqoMom1T24RMX7XGn51cfF0d9l5aUDEzna7D0II2v7YrF_fSlpamP-9LGOxfSurRllYU0L5DJvfOBRYTovqU_Q007CI52gd2N9HRH8fjkcTm74OdL6rWRX8C6i2KSY9-7GcLVQKZrV49iZ7Pgq4lFKvBnu14dd-mxzIlBb-62wOcUySvXMIQqwtsbo7bluYBkLjheQHT49EFSLH4UMoaqPgWHb6ttngzPX8L5rCHGqA0hie2qouF_NtyFsKgd7nfzSa_vPMpJsICgODAbgxqiPBPQfliO7G-Me4d3AViFj8m3veJVCx4H4TxhbOco86GzYujNM1fq9Cpg8lHCViYg.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/oIlPq9R6d8tvYbF80hhGwtdht6cEebpZh5LaFPjwCmDohaLXPVPE6J-bk69G4GNUwHXo3hkAVHWtuZaT_fq5SE_fG-vG5tx_xNqz3mgBI3o2k_rTn0eu5KY7B-2lHYWZbsNxFUcQI54T6fsr3ag4Zqt3MJWnSIksk1IBz_q8oYRxWf-8OpiQ-m1E2K-2WsoFyNU3iPLZiQz4Ke8VOy6_CXyK0vC1pAzZdeYzi5BdYvzDgnTkvcrwZfk8KaZ2NTNVoVoT6qAyue4TXduSdgRFNr-kBLK7uH6jVr_S-U9yGgWwM_jQ8Uqrm-EGfCsJoWX57vao74NBlK2BVuZ8Fxw45Q.jpg" alt="photo"></p>
 <div><a href="https://x.com/dustinbrett/status/2128633714238455883" target="_blank" rel="noopener noreferrer">https://x.com/dustinbrett/status/2128633714238455883</a></div>]]></description>
   </item>
   <item>
@@ -68,7 +68,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1112</link>
     <guid isPermaLink="false">mark014blog-1112</guid>
     <pubDate>Sat, 05 Dec 2026 01:33:55 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/IbaC6fcMvNxZzjkeccI8F26wIrJn-WFBtXao8LbVCruQmcIF-d-po0tAq_uiHz8PEaWxmF19HE2oNTz8IGO4ZtW64dmWpzLXh-cLfYaRqGTRkbTt-RIg7x0mvfhLULOtADTIDSqd-ri_7hFD-df6ijDU_mRuCzXbRyftumitIkCM2pgNaIm4xOT850pJ7HxhJpDrQpZ4J_7nlCrsnRS5CryTZvwGX6HvpYdMhvAmtxlkY5kX9aPTpADY_Mv2qsHTVYS1k1NMnvCj92fLHQ46Fr0hMQWV3UTGkjmOAnPoGzSwQl6Zas3NtFaXekXfFdLXZ3DSqd1G9nGWZuA87x76vQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/htZWYx9e8g9BEs7H-ItTVWT6qb-CFwmFcJl60gvpJMwVH4sOKiPLLfHS8UQ-hNmWaJhZu_CqnleJxuCekoIE-WoC_gI4SsyOAVwbx0pVufWSwxD0O8l7fOfin5HP468sM0_W9bSF9jqLsSzKUmMWDM-gMFNX1CBnC90WoFvr4rxP9ZdMl-bNZ2zDRVrJTzmpxJcOO-Gcek3ZnIWORC5hZZ1UVU7SJmzEeKjzP8R7opGUDrMN3VQJ9wFZxo9TILJ7Ym5UzXQV8Nu_1phBBCC_x_MJ5murMKIXJyQ4frZd90GK-bMLPZIAtI8DjyiWB59qTVawVw2YvNgLOXTcpiAdCA.jpg" alt="photo"></p>
 <div>額度要逃走了<br><br>更：<br>Claude模型的額度消耗量也太高<br>沒了幾句就0%了</div>]]></description>
   </item>
   <item>
@@ -88,7 +88,7 @@ Instead of buying an…</blockquote>]]></description>
     <link>https://blog.markfile.dpdns.org/?post=1110</link>
     <guid isPermaLink="false">mark014blog-1110</guid>
     <pubDate>Fri, 04 Dec 2026 23:48:43 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/p4uPPrLbek0I_5DnezZ_LwWra--tYAl6HdvprsXX8PXHwGsC0bqoBgdpysij0O2n-GSAeZu3tiobPhJlnaWI8hBIR3TjS1DyH3kzRyQ24PaUR16-bgHkvf-6xDv0v2r5ti_uUwFrwHSrsbHLGI6vTxhYsO5wuiVMsG9Nfa-5mMRdDq_atB4oprqWYkwyqBl5ELYoo5YIVmp4nz5vUWNcEHeRcE_VWoWYTcVqzYvr03I9DXfmXPwWI5E_oI5tJyU0Oz4Anu3j20slZRzeC2QOtwKANxK4xRUw-yINJwFWBzGOUkGHSzh-LjXR0g-G7RBWgM_YDSOezB8ESQWZ5mMqdA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/YDKOp0yohfz_DSjF7EvMT6sexyN_3qbt8LcI05EVLr6fTDYQUwP6cud34nqBWbYv73u6FUewbkBCv7HEarm-9PeoGuBPXV_7Ex2QPyD1ohk6taKMBleFoSy8_wHxJKxYCjvdkONOHTcZRZxIQK6fAGFMRm9dSgdlJUP23B4Y0dKcXyXsH4X829863s-JVrCH4yNUoD0KPGX0PVqVtFntYlXjMWSEgrWKgsVSW-R3u0-_1C62OzkS_nPMMY2qZOvZ7apiNkT65jOv6N_WFzSQD-Qqgqe9cfsgZ580mZGEa7TAb88fJFzXmjmxLbSm-40QymlQxmoVavf2quNNsx8dzQ.jpg" alt="photo"></p>
 <div>B站廣告自動跳過插件項目宣布停止維護<br><br><a href="https://github.com/hanydd/BilibiliSponsorBlock" target="_blank" rel="noopener noreferrer">https://github.com/hanydd/BilibiliSponsorBlock</a></div>]]></description>
   </item>
   <item>
@@ -145,7 +145,7 @@ Instead of buying an…</blockquote>]]></description>
     <link>https://blog.markfile.dpdns.org/?post=1102</link>
     <guid isPermaLink="false">mark014blog-1102</guid>
     <pubDate>Tue, 01 Dec 2026 16:25:19 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/fLrKY0irpEcG2OK7q-G726ejpksDZgRbVIF09b6JmoAl2HmvpPvPczGH4qlieU1YfILw_3sLjTXuhkLgmraMzx9tm00DLf9EYedp5IqkSFzloPgybUcZFu-8hHuKtQpX8dc4KHgCrCGNuyk9x8pTe61m5BpnT0HgAsv_sgdNkCMXk6cZMw_yeIYs5eMYQtNI_9kdDEXj2KIKdxkj8vORwZde1Awx_PzGn96nlzL2DsIAJupXfsS8jOVcGFj0J8L0i6QuSdimHby5BH0fy4gYJnFt06EzwpyH2w1iqpSbicjNEQYzdArOid43i7zYIgQ20AfKAUtjBvQm0EHcjaT3sA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/E5Ue1ZBCM_h8xQmCaq954wZ-Lwmk26pW8xpIAjI9BxiNnik80M_PvfD1i4FIhnvJgcqXAAOkjmJBvmR1oPEqJVEhtXLSdppxdPw5ilDGM9mfKcpsCgVcxyN2eKIEpW2R9BYkJtnAW1arFJAqGYtBPvwfnkTt3b5R4xfFdue8K8bpbIRZp8OlRaEPmEN_KITcgtinTltjyWnA5lIgPi11SvKfETqQ1gkix_ZH8jhezMncG3EkIYhQix6HY8glCLvPLysklBR7EkLloYEZlpkOXECmbLNvYgJrGchT5FjzsfMxVOCMPr-AmnwgoXQqP06YyvyGOgk3-h6DW4rZDRXSzQ.jpg" alt="photo"></p>
 <div>Groq 免費方案調降了 API 的速率限制<br>RPM : 30 &gt; 10<br>RPD : 1000 &gt; 100<br><br>縮水程度挺嚴重的<br>我影片字幕跟課程內容總結目前都是靠這家<br>不知道到還有沒有其他比較良心的</div>]]></description>
   </item>
   <item>
@@ -196,7 +196,7 @@ Chapters:
     <link>https://blog.markfile.dpdns.org/?post=1097</link>
     <guid isPermaLink="false">mark014blog-1097</guid>
     <pubDate>Tue, 01 Dec 2026 03:29:29 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/nFge6v-h4WNKo5cGv7QQDurhKSm--0ffXCMnXyFKKGEMMy-ywWclkPlY7b54KcyzrBvwnGMJnXlA8ti9kxuPl7VrQ0rz9bLPAWvqLZDDVxhkbSyAZYv3DWpLI4yzT7Rkr_bsjjdzJZkhzcQDVllOrxcDJbk0FINFVtJ5fhr4sMyniPAZtg_iwfARLM47x5J8qvCUmtSf2SM64AeGGgSh5DvXXmhpwAcaXxJOIYP64DtNknsPWq6Sxq4P07_ilXfTpcB_h8oxg6YZOfBnKgJ0Isp01HDeGQzhWMagOyKIrILdk22sYYno_d8BVOj9RYnaHzf3Xhxcw4sT4xbHqoY2Bg.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/tENuCeToQbn3W8hlTtuZ6iVnJ520mAZothLlJVk6gge5hZUEPipWCo2Q3U9di9sE__fKsijhmSsA3MrhNwKgbbuOsHotCOCF33_R7x7Oy8Dpm3K5KzMZfxjuh55UvZ-NO4I6QE1AQ_d_ugfQVU-WbXEMz5y6OACL3vir9CZCfy28l8Mp6gwKLCLw6WeH0SECtsEkweIzclUcH_5Oh9Y51nr7wapBwsO9v0gcedMnAru0yx0k2K1mqXZimuB86plBUTUU28nTg8LwuR0M9YEQx6z1P8R9ywisZbYEnmn5IS6L4w9cngkWuKyd8zwvQWedMFMV0kJ5OVZbb6qKdFus1w.jpg" alt="photo"></p>
 <div>Linux 上的現代化 email 客戶端<br><br>有點像我在 Windows 上一直在用的 twobird<br><br><a href="https://aerion.3df.io/" target="_blank" rel="noopener noreferrer">https://aerion.3df.io/</a></div>]]></description>
   </item>
   <item>
@@ -244,7 +244,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1091</link>
     <guid isPermaLink="false">mark014blog-1091</guid>
     <pubDate>Mon, 30 Nov 2026 00:39:10 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/IOEVWHdqcqDu6_PkOWihs6oIdshbFzzJUTMqtiX85PTs_8drDKhQXiELL7nYWm-cPrsgax_bRuIzyQ0ZCFH0DxdKWRlIdh0OUe5ObrAwdMGFIJPQSSiqJnOwxurKkUi0EKoqcERW_9MAXzvVrJgfj2A2OMZkvsTGG5PgYJRwqbPSB5bSj4qgb3GU1uOHNxL2dh2fEaERvjqMtOLxfqDvuH3WnMf-oa7XKgTbwtKwXapnp_KZxFq6Roc4NS7dU8HL8RShpomvrJESLS2kgrHzmaH4OzkIPx176CunydcxmAC3EkPl0FFzfjAgLO2koBscof6djlOLpHtOzZyXJ9QZ_A.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/T6TeO-ie0rc6mbPk0pmi04P7S8XHiL_rQkBz9E9i4bC49q0bA-gWPmaDuQd9jQ5EjbOlD40OPeHR5fxf76bgFWNY6RB8QZK-Fe17Z3fpQYbvcBb4TnBDXQW0n4kr9Vyaz9RQw_ht5VXB4t2yueffzDH6N_QHSMQ8smsOzLgwA0YkVQHTCFpPvqN18lukL6z6xs91V28uG2oCKp_SqZeM9gkRrkYJQwbU9HJn80eZFeD8T3rWhkd6NIwL-sr6njwNjMVCPYCtcBfJzIiItWEOijCezwyxjfcBVvsPV50BqiviuqS94pCnnljOAIUeT2RCufQcICiuBWnfrFx06FZ6CA.jpg" alt="photo"></p>
 <div>欸 Anime1 怎麼死了</div>]]></description>
   </item>
   <item>
@@ -252,14 +252,14 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1090</link>
     <guid isPermaLink="false">mark014blog-1090</guid>
     <pubDate>Sun, 29 Nov 2026 08:02:12 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/qtbNo5I91DZobCzIinBb8c4CdGr_tmLYnKCwCIY_QiexpduUlyayvsemCOWfcIVUgdWKnn_TAMo9tsAYAIoOBnfgeuuPtCJarifDkmuzNvH4HoXW-CIvNG9l6vpW9d6b1DsHZazmX27pJusJxlwrh7BLH3pVmlicPcgJ2i1HHaSft8RYyluZv-hcggaznPXYqi7xmeDGhBbLGZtvevoMGel3qHIDSh9eTQvhJ9bGkcMbIYdj6TyhOcsn504NvDcmxPX6udEZjj3q9AHLPhIs0bSxoWZlnX2TE0j3_6dDwHn-M0XY5CymS-i_KSjkuU1IRJVeSd3zyh-pTJ249VeKSg.jpg" alt="photo"></p>]]></description>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/W9xHtODcRjmcsshMqNxg7bapZf8J4ryAlgGc0Jl5vZLNC9tuzVoznvUOwjRnUFENSd-8RQywI6zBjxFSG2aQnX_EzqCnslet3O9Cb-JvNvywmBzx8Q65V8vrhD2b8B4tsJqZHN0xt1VicTgCW6egHENit5mrauc_u2ecVJnGy2iGxlpjF8lLn-vnTRmocDLg1ARhl2f4tZkO7FksrYyBfFjiKyz0dAuxCyV8YxYPjgl39O4DHLHml2LzKwr_9kKkvQHkQ8UWwd6AtBAdHEm8aD45FHZB3aMQkQBAKH01jF4cyQ6YNoXuxL8nPKmGr8hGiZBFmtnt6r3sv39neYwcWg.jpg" alt="photo"></p>]]></description>
   </item>
   <item>
     <title>人生四千個禮拜，很棒的一本書</title>
     <link>https://blog.markfile.dpdns.org/?post=1089</link>
     <guid isPermaLink="false">mark014blog-1089</guid>
     <pubDate>Sun, 29 Nov 2026 07:59:37 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/j1-71U-tkq7R9gpCXXUAF6xEtEOWxWu0aP7uIBfRgWRPU2Mg9sMtczF8dhu1Wd1BMzZu5tVYcRIpzfs_MoDc8RWOU02Xlr0g7DYBhIW-_Y_nqO47UYlMWpdfx-WafkyPFNZ3A2b1uT883DOzYpZEWlZsczQs6JATDCU5_xOoDg08Ae9jRQyaz5FN1tXI-hSUWZx-82r3IfgmUhirxRa1P873Ys2B0IApc5oaUICY81QRJb39aJ6EfEko6Fh95lzKR9XbhspNzgu6ESa-9hxsTu0b40qmGqdntBDT2-BW-sNEqg3RggyZ6fah5AASvLvhKV8338e_LYZBjMbcNJ0hWA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/l0gXhka0P0tXW6Vfh_ViKbIAlwI2pi5n9Eh1sUgfW5gG9wCa-MWZE6qAEDTN1awd9InWCSKQRHQwB2TagA3n7Wtcj2eKZCQlheu7srefMa9x-x9rLIhStQFk_nAn5aSWLaDo4IXNV_PhQAfM1_C-yUvQszuedG7q-t8TC9lhuTwkx3xMlGkbaSHXrTFC931Uci5uLHZLRMwHIW1Yra0OwmZ0aBD-bnrN6JBoYXR6SXQc2CCxIQ8Oa-bdaiitSbqA8mg67lCr_sG1G752-uQ2QxcHGyQL_5AkjtyMQoQBXkI0qP24nOevwDhk_V_vbKMcThzIPKYTUYslB75_QbjDZQ.jpg" alt="photo"></p>
 <div>人生四千個禮拜，很棒的一本書<br><br>近年來我都不是很喜歡看到有關自我成長的話題<br>因為大部份不是很假就是要人掏錢買貴到爆的課程<br>這本書全篇都在要讀者接受自己的局限性<br>放下希望反而能開始專注當下</div>]]></description>
   </item>
   <item>
@@ -267,7 +267,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1088</link>
     <guid isPermaLink="false">mark014blog-1088</guid>
     <pubDate>Sun, 29 Nov 2026 04:24:07 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/vV81kGzPv3OU5My03iOkOayDHjE90Rgz65zR2Wr9i--bEOwofFOYcT5uiUNP1ivz96y0jVVCM1-9DZrBO7XsVUfUaobe4fFQJhilreoheqj_lBxkIiYZQ4RKHih_CUXWj27rYAHUmLJwJ1c-vXkSKJnZMH1kuSMkKEwKnooq0KXHzpAJXLrQ0bH6d9qP8DmOekwr2g9nAsKvG1G64XrjS0kmPCBQxh0CPrBt_jfX_-qHa81p3gh-KU1RUutW3i2vMrgx0yY_kQgGZIK4vhuwaJ0GqskXZHWPSs8weqdkBy2Cxjqn6l3XWqt6koD1cpu-H_ab8-2UAqzS8wKk01TQaw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/vCOKD1wO8Kb-M-DWKGmBZ7l7lpYPhXtGp15AZQYI-Azq-pdUQokyehwu5GcLtbe8WWSbMvY7H832oNOTTKjIKQnR0AbGb7_Ec2RPhKSMG0sJQBks_2R3RpFshDf18Qd0lqS_0gXTBgUYK-w0bDSDzEN7DBUPkAKYuIkszvwpYoKspOv5lWyxxLXYQIs5vDLt1Wr9LQjoj_805BsQvvGY9DBVIqxvsxLW7_VPZ3uyzr3s6KTmlbTruBb6iefhzRS9K5xKiLDnB7jllAd2ZEFeKx6rDFK0KQQuXnpUqoA0s1gAi7pYVmUjFidwnFeXXxA4G5mPbG7VQdOyYXKbX0VsmQ.jpg" alt="photo"></p>
 <div>在終端機中瀏覽網頁<br><br>本來還在想這功能有什麼用<br>看來官網已經幫我先想好了<br><br>主要是和 AI agent 有關<br>像是一邊用 AI 一邊看網頁<br>或是讓 cli 型態的 agent 能夠操控網頁、查看元素<br>以及讓 agent 生成 HTML / Markdown 直接開在終端機<br><br>還能透過 SSH 查看遠端機器上的網頁、服務<br><br><a href="https://terminal-browser.com/" target="_blank" rel="noopener noreferrer">https://terminal-browser.com/</a></div>]]></description>
   </item>
   <item>
@@ -275,7 +275,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1087</link>
     <guid isPermaLink="false">mark014blog-1087</guid>
     <pubDate>Sat, 28 Nov 2026 16:31:19 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Veu8dn52nsZDKy7RfaMnSiN24Y0vN9d8rdWBu-F_qMOnnW_oGbc4lVbGMj_iPxHAXfMnpsJ-7OFhqayvjU2aP4v_npjLvPaGj9a-iMsVaj2L1-YTQeuU4u3WHLYD7UgZRGFKZtt4QJ5OYMDMm-8LpK8UCC5a7tm3uD5I1X0T1KGKwsbsGgcNn5vg_a2bH_tP-vNpRyVjPv8FdVhnwGny14_wmaeevbFbDYuwUja0xmpUkeXyy2n8nn8FscLvpKBkHu6tmNeoYqhTjCkdpPaDQjZ6voRQOgoj3q5BWC4zvDj7IBgFENaPaO6TGSuw9i0ygq2o08baTHdE3JeanGZGcQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/LRkT0GnfHD8lbiiQe2Xum6JMQUM5mPO5L4FC1q852BkcjeMMJkRPfghAxa2CaKz74fCMZMKL4iL_md4OLbwhTTr17Z6ELCiVtdfhixEU4G_XbeC6hPyRT1OjGRmgS7hxd4QtBQbGe9GoG51_p1uNNsAKt3lSnGsy8bY0mtC7_QNEOgs3Sro-zuFvybPuKxBewYeMnFkDODS24U6AXCEcY6okQpBPaTgGCVKT-fLXAnZkVGpP95StJJ0GE10kBc6NvYJTNI9-3SifwB7LBuTQSfsfQyLklLT4JLfKOp7wMXRwUvWip1aFFjvdnMC6RW9BMMKNd_YBimnFT344Evh9LA.jpg" alt="photo"></p>
 <div>天才</div>]]></description>
   </item>
   <item>
@@ -283,7 +283,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1086</link>
     <guid isPermaLink="false">mark014blog-1086</guid>
     <pubDate>Sat, 28 Nov 2026 09:03:05 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/XYUvzMdzsTMGKJWSPaSGQCsxezRX1fVjlT_9sDLlbYWOfVSfgmN_hMcwj6PaFqw7a9R_FX1vUtpcuVDanX8DU0u1WVu3_n6VvQnqJEg9o2umcqgxUdaUIq56PrVz_fGJ7KYuoSM_rPrZS7EzGfHqC5Pghm7EuQAKFFSiNBc1qyye8BK8oY0T9oF8efPfsYEtlU4agT-l6buHChDvEU76kjvyotorFAb90dBpNDRL5zV13xPCKwZF4HP3eGq3SEB5ZuejNTNTTOfEqZ2ZLI7d8AljuR6yLaJnAtO6nnMSl-kkqu0XWss9InnG05xrFhf36E2xKuvfO-KYsgPLyUytcA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/pkfvdjZfol7vG9d7QP5bEVNUmVln6gn1HKv6PDKt7P41jhFw6vOtQ5m8SFtLyPpH50CS-2oDh9GboqxPL8rOniLkxxhUcmYLSgyeWFb4X234hBC1FRntS9qNM_MDDFXlol79L_wSNufRz0y_G_kqglCePAoRJfwgbhvsBBOZ7Duld9lt_mIvKcKGOXc7-42X-1yF47oaIOgI5FG1zYNXIIYq0ITCT4s96l6fTMvZ_SwTJUqjbENGU0FvHNZ6wAnJQ9u1kG8uy-EwCNVWWt1jjN9fggAbB-aDpFpdgjgJz-0NgCYek5p3v12U397lESxpA4mjVBtQM2DRiFSfYY8gkg.jpg" alt="photo"></p>
 <div>paperless-ngx<br>將紙質文件無紙化<br><br>配置好這服務後，它會OCR文件裡的內容<br>之後記憶模糊時只打關鍵字就能搜到<br><br><a href="https://github.com/paperless-ngx/paperless-ngx" target="_blank" rel="noopener noreferrer">https://github.com/paperless-ngx/paperless-ngx</a></div>]]></description>
   </item>
   <item>
@@ -291,7 +291,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1085</link>
     <guid isPermaLink="false">mark014blog-1085</guid>
     <pubDate>Sat, 28 Nov 2026 05:22:08 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/JFqfEFjgEGOflTraotWRk1Z2MujYM8kr5BzdxHUJLxvU5k-TWv8kPU26cGp15Pjp2O4XJtNaMwmAbryUavHyN1iv0yyMewbzEl2gFA01QvHqnbijW49SnzjoKbdV05dy0yupli5_Q9jH5tZ5A0QGtjcoyZ0z04wC_PWpyBtc0tPh3pOPsM3CuY7c4xKYWmgYY6ypWDlYCBlqTrCv8XYc_g2xH4roV0TxVSFkWqDr9mLPbTKqSTV5T1l4vI7RsV43GLvVJgpdU-3RxrNUSMHA8M7bkf9NUPFGJ7FRTkG7ljCHAgY98Ouf1aTkba_rMLUCtv5f8idKLYQVIZWVKy4RiQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/d-R7N1f0TIlYxUVDEKoI_jiT5NBDSDWXKvF4Dr8hGVnAvuJPY4AaZ-MmG1N9Z11UznU9a00n-wuZkOU2t_wuESNmMlS9Tcz8CKVcSoCJ35TgtIVUVkrf2unGMItsGRioOsHxpFtgaUT04F_kNlzORrou9M4GcenAYa46V0YSadz0bsKSTk8oSDxNA5epuNJ7nWNTeXezT8TVAmUMq2q7N0fXnL7gaqkxU7F04Ss2ffhYstDNHstmTvA6AiqZc1LJnaB9Y-jT6TdkHTlArOHkMdg7GbKUph2eKrVJ4C80m-Ecf3HPyaVvZTinJmyLisxFJCgHnH5A54mcrU3-xzccLw.jpg" alt="photo"></p>
 <div>LINE這通訊軟體在下載聊天室裡的檔案後<br>只能點開來看，沒法查看檔案的儲存位置 (實際上可以，但很難找)<br>乾脆 vibe 個 app，能直接把檔案存在能訪問的位置<br>不用進什麼 <a href="http://Android%EF%BC%BCdata%EF%BC%BCjp.naver.line.android/" target="_blank" rel="noopener noreferrer">Android＼data＼jp.naver.line.android</a><br>對要存的檔案點方享，然後選這 app 就行<br><br><a href="https://github.com/marker1111014/LINE-vault" target="_blank" rel="noopener noreferrer">https://github.com/marker1111014/LINE-vault</a></div>]]></description>
   </item>
   <item>
@@ -299,7 +299,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1084</link>
     <guid isPermaLink="false">mark014blog-1084</guid>
     <pubDate>Sat, 28 Nov 2026 04:06:44 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/ZFJzANFDwc-jbNiWIpdhTNMqamB8IMcM-IYR-ofQKXfP3NPTC7zL14dIMsIs8td9pLLMpDXQVPG2ipuQ22ott3yuk51U9E579C4LSOpxcK_E4AN2bELiFISlRKBd4qNMfIfOS1CnKPpyGmzPY5MrmUMsRc550TMxpOfWZHdGwKXeCxIKA6oPeJ8dT3fAWskkA-CQVh5_MEW3e5YA0nGdXg3zUZM8zQ32epXf1KgLbdz40tong4c4kNCyPERSSgK2JfWJCX_0jcAsce2a9FXEhETpl-L2OamTN5TaA6RTleBZ3WufQ3lU7o3nNo373riNFYinbJK9hkDGgltMZAzF-w.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/KRBAti5a5TPrqqKFBwDGOSi6HYpAiSZyNOLVCKaHLW78HD7EhuAIdLeNzeF8-M_l4ucScDauv2bCqZJkb9UntCKD6a2whRGPJ2zWj-FUcszLVIhTYFP3LOw7xnrKSEqQj5ybka8XFNKP1hU0Elzf9FZdrbzEajKuWU0yoQDLE1neVyIBuUTnGt0idpxZaPmolDc9lamhkYUEYwFK-Yg2Lfik2mBi_LE_THmPTKMvBixCtIgRsPWwTAn3pIUwtpRNtYXI3sla8jcpu9oetyqMpL9Sq9w3qxYYkuRIKWrtV-Fs1NE4B4N80soEc2XCZjTT1KBeCPDjXmozs4JA6uBqxA.jpg" alt="photo"></p>
 <div>碰上龜毛又死板的畜生老師真是倒了八輩子的楣<br>畜生有能吃的有能看的<br>這種長得像人的倒是一點用都沒有</div>]]></description>
   </item>
   <item>
@@ -307,7 +307,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1083</link>
     <guid isPermaLink="false">mark014blog-1083</guid>
     <pubDate>Fri, 27 Nov 2026 09:13:12 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/VmLZNpGvyPt1sK4m3uwoAls3wsLSR6JMFgmLhkz4sl_kUgWzkvW6CIpgLozntMIjZS0u2XQnSroSCCqczLskd7wd0GcHuUVOPvx3_9ct9r4vnJxDba1p9nMQYq0TMobqGQ0cqShpkFVYqn-9d279QYhP5JU44njMzMuqbz8MdRju9xkUEh7USnUGV7Cg7g3DIzwvguiaRxmvKAZrP96qJnFFo5l9oN6RiAeQ-JHUIxzntgBPXSNxKKEUXqYq7FmLaxx_hxinCyzWmHU34deHoDfZfRt0ZGx6fJAmuFvBdrQ__kR-YtsjWMs0uIEpPuNHUC1gm-fJCkiVZCZAlei9zA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/d_l3HwYUy_FwfEq_p-u9zmfCRxS5uC2Q6bsbDndtYDiKAg093NxCaT4p734gC2JULNE26dzsTzEGnH5VfcV6dA5jpBAEmyI-eiGJccn2JnDfxnJWGLOaTb7vxQR6aSRyb6I1qVQNJSa6VRZUfOLXt-ASSeOD5hqCphzeMe2cShJxRQEOEsUjNlR1HSof5i_dS8y8mmtuDdjLjEREcjjR6kgQ1iwaVE8f-TsMZrCQ8KZ3nAO0CfmWkT2k2AChF3fYHFgV2xZWNVXf4IiW2IPMbJdq2BM8LigoAy1QG-XK5rc9khF6rupvrHBM3PgScPM9U38KwaQKOtlte4dyEHY6iQ.jpg" alt="photo"></p>
 <div>打算直接讓AI幫我管理伺服器了</div>]]></description>
   </item>
   <item>
@@ -315,8 +315,8 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1081</link>
     <guid isPermaLink="false">mark014blog-1081</guid>
     <pubDate>Fri, 27 Nov 2026 08:30:53 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/OeEDXB1EOBzcOvcFh7xtibfxxYeLHeAQrTImPYYxeWWPw1w672y3qsSRVIXoaMko1cczZ2D96RE_BlZ2p7KHIMyhyht8bFyXRfvUQuHUdnG0tGkcF0Tjvw0_omlW0tDwZ2mmz-w5WZ82OGVFmGQPqov_dawCa_WEasybjpZEDnPe7sZWKsfRufBlmJhDzBMX5LaPgl7-C9bRPlDxm1LUw9hM0CKLvqFAQdczTHYBPbNylZUBclJjbeiI8MQKZtceF9dQ5XUSJsaVBQgGP0UGsV5914mqFcUC5JHXUQAccwBBhNZh4rSbjCh9GnFzWyU44Lm6U2GAcIoTpTgoBwrCmA.jpg" alt="photo"></p>
-<p><img src="https://cdn5.telesco.pe/file/IKtYHTCfwIBGUEYWxx3L0hYnitBingYKkYp0CUvNySoVbcXsdxDoDpdp2HCS-_sgMUsCMGGgN1ttvt678LOtesyoq3_0HwMRmooLD6OItKshUcr1bC83BCT1u3au6_5AaNATY9xlXv2wIqBCyfm8Q8UygCkHOb12Q6zBkP6DnnRWZ8Lxz0dQsXJbStzdPyQWSdS1GOUlTcQhEwm-eg1dsmlIpyDZCjTS4rTo9bAEpNTQbDKAM51-ZoeDOycPzsLFSAFNaCVYiZ_PUzdtHu-zw4qCD6A0cOWx8GM7GbgIYNSZeBLChah2Ru5Fk1kE4IQErMHMrRShx8sGOMfieMuiAQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/jDU49upbGaa8-hne2YeuDE4hfUm3uA5fg9bTqZm7ToaN0_Ts2dZn5PAwtuz_y2NGcneqyE-H8hkiyKLcXNvq90rly0mtwRR8tl7lA6Ak5ropnY0p8VSLF7IIV-ECaKIqoF1UKywcwSSPbXkE0ZaeaBfpW4aXmhFZQWtFuwrHvI0zqIAIpFWn6KgBZfA5G6ukKuklxWddkrtQLMAV2Cq83MKgeXtjN_FcZHPuKvg5lMocwJdnYozkfJD9Xk0tUmoGmluS1R7wWFVDG-jyq6nbu6tdUgEUlTQ2mbW-BCVMNqajdDu5Dl8MXFKTjYNqSN54qKh4TsTfHURIrXX11eVqiQ.jpg" alt="photo"></p>
+<p><img src="https://cdn5.telesco.pe/file/qIcy8dr_OVrmreqzu5c7ZWuni6BajJ_v-fEFZ5yhpiNeE9mdCoLa_OucQ7Yzbjuo8lLKx4zCr1zkft8gfobbHqzJQxjf8HxVl9GMsYKAug6djbKrnVKi7loK91NLoKszIOyLGb0idQ4X0I3krU-rtYyoxYaczn2t3tjRAxbXspxt_xeF8i1ysy6iUpbdHIlcJRd5vWh-wiMVahhH9FbxLT9pfW9pjJ7F28ZRm8ZMzII2B6W1TEoddSwdAPXs8b9JIC_M3dcdZp6Y3sZRdjaexaWWAbUkixrqmEpGMqqTP9Tgz9xr9USCrURlSKT0DfyfIFv5YWlQoWfvbp8GRz1cOg.jpg" alt="photo"></p>
 <div>用海報牆介面索引並播放 Telegram 頻道/群組內的影視資源<br><br>具體的用法是：<br>先建一個頻道/群組，然後將電影檔案存進去<br>在 TMPlayer 裡選擇該頻道/群組<br>這樣就能用精美的UI能選取電影了<br>如果沒自動抓取到該電影的海報也可以手動調整下<br><br>電影資源可以直接進 <a href="https://t.me/+Bu4wTbzf_Zs1ZjM1" target="_blank" rel="noopener noreferrer">btzhi電影發布頻道</a> 裡用機器人轉存<br>隨意搜了一下，大概 2024 年後的熱門電影都有<br><br><a href="https://tmplayer.org/" target="_blank" rel="noopener noreferrer">https://tmplayer.org</a></div>]]></description>
   </item>
   <item>
@@ -324,7 +324,7 @@ ZeroTier尤其適合想從外面網路連到家裡電腦/NAS的用戶。只要�
     <link>https://blog.markfile.dpdns.org/?post=1080</link>
     <guid isPermaLink="false">mark014blog-1080</guid>
     <pubDate>Fri, 27 Nov 2026 08:07:18 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/TKe0qgErP1eW5cCoD1NKxKeMqbx7d0JDvtfC-eEsCFmYiX0EgR9fAqRplZzxlD17qLtyxyBwR5vJ9yos9nRI4Xm133GPlpcbvGTHlLOKhS8A1gaO-ZUDCbq7Xd4QjctXCWlLp6z6_racMRZo6VyuOFe0Z62Pu2nRRvUwiLFeIx69VgI-Gh02TLCokP2zNNsY7mKEfThOY0puCFYhWfz3cnBwMYKmSOLlh2JFUr5tDlUb_zCVtzdJ3j7owI8r6nX-3BZ-M54uX2bYHA60Dna0a1wQIQs6SecPKEm6jM6R2gPv9auPTX8jldj_jL2oyd1V96YSZdSHvT__SO0XWdCI8Q.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/udNt7ASW3GQS8ydf4RicLpMXDroB_Vj8FbwwDLztoBBIeH8pangG7ZN9v-fS1D1X5GngH12VrRD28AIZ9lxauptshjEA7zswZHvaJkWAEBSP6z2Zw6D56WmuKAtlUYVq56wSecoXGTVC-QnRJy8w7uPqVFA2TrFrJbZ28AJALDsXFQ0lEjZ3WUmv56qJoCzgO1dNlZv_V5WX4tWXokglhxqq4yurvbvZ-EEjb_R5bqrE9H9PHWnj-OW0F1oP99bPFSh1Voe2gCR9VFeg45UhcmJtKWfMOg_emsmKbIvOnHOWRuQvl_v7qTO3RHtWnI0iNH6DwBVxi8qnftDbSqsTrg.jpg" alt="photo"></p>
 <div>已經有一大堆主機遊戲被反編譯了 (喜<br><br><a href="https://stage1st.com/2b/thread-2292779-1-1.html" target="_blank" rel="noopener noreferrer">https://stage1st.com/2b/thread-2292779-1-1.html</a></div>]]></description>
   </item>
   <item>
