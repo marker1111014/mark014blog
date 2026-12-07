@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://blog.markfile.dpdns.org/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://blog.markfile.dpdns.org/?post=1121</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://blog.markfile.dpdns.org/?post=1120</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://blog.markfile.dpdns.org/?post=1119</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://blog.markfile.dpdns.org/?post=1118</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://blog.markfile.dpdns.org/?post=1117</loc><lastmod>2026-12-06</lastmod></url>
@@ -199,6 +201,4 @@
   <url><loc>https://blog.markfile.dpdns.org/?post=914</loc><lastmod>2026-09-21</lastmod></url>
   <url><loc>https://blog.markfile.dpdns.org/?post=913</loc><lastmod>2026-09-21</lastmod></url>
   <url><loc>https://blog.markfile.dpdns.org/?post=912</loc><lastmod>2026-09-20</lastmod></url>
-  <url><loc>https://blog.markfile.dpdns.org/?post=911</loc><lastmod>2026-09-20</lastmod></url>
-  <url><loc>https://blog.markfile.dpdns.org/?post=910</loc><lastmod>2026-09-18</lastmod></url>
 </urlset>

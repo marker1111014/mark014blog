@@ -3,7 +3,7 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/VOMLRqHz8I6vJK3b9ya3mi0MzzsgtD46GmbuQTG1BTyhk87mUm39g8dk2ExsbSVZVRdhA1TvQEjrQG5dxkEU9aPyV1wz5ogrZG3-XTv7_WMUzYuByM7gexPoXUQTUkErTCSJQsaORCjA7w1CqMTPs8vHtwHuuibmXnhukzNWseNdS0NbhgN_Ml76ToDwxoY93Mi6bliI2pm-z2hKQiw6_6A1wbmAmapvMqn_DcAkxj31Zkm2U8BC4PEHLQ81tz9-nJaf_-ijdf2PNaJveZrGEEe-FLMFYVva9iSvS0HvGP88Gq8e0cNimnJqpmn4JP4y8ys-vbnxKwOZ21W26rn_gw.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/DWbQdwYxDgh3gti_PrKiDPWk4aB3J5OHbC-csROgpmJgyhWn1X-nK3eZYTu_XxyTbEQA2QRUi8kD93wFwP-YGCu7irzMbFSk6bJMTFQbhJAe_RW2rF_PiubG6pusCBN3nNasMyCYf9UdTI9sqcNDt4BMIecTeyCMXXJAX6sf9WwuIBQA1oj-3KCYKF_pZOJtYZzwFC0U-Fo1MSBQ2KIjKGZdrsFKzK_9lIq14t5Fj_yrO3IR4OA-dSSSeko99pGhVqw8M9gLUecM9GxvAVyBlO9Ql2qV-aeCahWaw4uOiKA_5AbnPdmxYoMfqmvw2eKSoyZvH9T9guI7MKUJl8-nEw.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
@@ -11,23 +11,23 @@
     "photos": "512",
     "videos": "11",
     "files": "4",
-    "links": "727"
+    "links": "729"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-07T09:28:26.811186+08:00",
+  "last_synced_at": "2026-12-07T18:29:39.296578+08:00",
   "stats": {
-    "total_posts": 1000,
+    "total_posts": 1002,
     "total_photos": 504,
     "total_videos": 13,
-    "total_with_links": 655,
-    "total_forwarded": 316,
+    "total_with_links": 657,
+    "total_forwarded": 317,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-12-06"
+    "latest_date": "2026-12-07"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 24
+      "count": 26
     },
     {
       "month": "2026-11",
@@ -144,6 +144,10 @@
       "count": 3
     },
     {
+      "tag": "Windows",
+      "count": 3
+    },
+    {
       "tag": "好",
       "count": 3
     },
@@ -157,10 +161,6 @@
     },
     {
       "tag": "Google",
-      "count": 2
-    },
-    {
-      "tag": "Windows",
       "count": 2
     },
     {
