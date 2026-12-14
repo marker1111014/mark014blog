@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/QPPHjiTWBOJCliIV_UVBLN070vH27NvrZ3jOikZ6V596HGVF2OC7YJpu3B5XWAzQnhL3wtKxc22NSXnuh3WMYRhLG0-AdOKbl0JjVfB68N5dAO6qAlWehv2O1UwEM4E1pVApXxcrASK78Uqeh0IUarhW0w9WjLRpcVQBtzGi4ppn3NHcJAiQdcwKpG_bwDsfJYfmcdIzBI14PwBULdrHlfKVSaeEGW6uWVOBvVAVyRnRlxgi76S1tMHn1nyO6sH9D_OljRyBzhsw70uaidnsgUuGMsz5d0vJjO685UMJ0dp34uxbA0Wr8BL6-YLbr403Nq7hnIfJ9pzHM7ZuLMgO4A.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/QndaLQyCQ6dZzDsqdSQDlo0H1AkSAlThrs5Tyb8avFF_Pi38vs5iRLAwfOfXiMgS1f2kgDdhcmjOuIkj4L7IsxOMtPv-XHjAroP2cqOQ17er3QkOcXNZf3X5514ZFJHkq7GwyUIZ-YQtWDsQOEKQe0BCz0RcSYDYzlkbUj9EsMbLscCdaxuReJAnTSGqhxKaZGwz-Z1-5oxHoObXMebXNiLtyb3gBx8oAT8QlOTWOr6uP_SQAi5CWtejlSDReeqttEn_cYhNfqCWKYGcVch32pBz_4PQ1JzYQ1ti008e4i3jT5IhUNgkYzwwb9_F6Z_mqlKyyQz7pbKZnciGhOekBQ.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "80",
-    "photos": "518",
+    "photos": "519",
     "videos": "11",
     "files": "4",
-    "links": "733"
+    "links": "734"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-14T00:38:16.487019+08:00",
+  "last_synced_at": "2026-12-14T14:49:22.860836+08:00",
   "stats": {
-    "total_posts": 1009,
+    "total_posts": 1010,
     "total_photos": 510,
     "total_videos": 13,
-    "total_with_links": 660,
-    "total_forwarded": 319,
+    "total_with_links": 661,
+    "total_forwarded": 320,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-12-11"
+    "latest_date": "2026-12-14"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 33
+      "count": 34
     },
     {
       "month": "2026-11",
@@ -260,11 +260,11 @@
       "count": 1
     },
     {
-      "tag": "Prompt",
+      "tag": "MS86MYZX",
       "count": 1
     },
     {
-      "tag": "Tampermonkey",
+      "tag": "Prompt",
       "count": 1
     }
   ]
