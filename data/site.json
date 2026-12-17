@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/QuE3Yrqf_1LMq8AoZKvp7SdMtiHabXgKtDTLJZYzhBaQh5G1e1_WNIcDLrf6fGtEvZsLjcQfE8oiUb3GZCO1ha89Ec7cWrFgjcQjxKdve1hIK1c1KFULo2O2FPWMgEl8nvd54A8FC6dvE4McucWVOF-4RahHxevyVzjLWS1EKpZ1TdFYQcYjfBvM3uGCUqq-3gkSYnBDNRXl4Fj0qAL7hozron1yhlMpKM-JBGy2sS8X8mJUD37f3EHPytYbVGEdr7Q4lDRAMjgqiKVIB1LJ00px1nZVnTXZDRjti7b0QC0G1D5gpx_rYRf9_Eg5WYhF9zZb_utZ383xZHQ4A_8Idw.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/FESBZV7V8hFnmDmiUerwSCBWcID9vyil7zmxA6_ykZgXMuXk9vBc-r8G__diyjiwslX6KiNQVvs5vqsMUNzpHN4_L2VVAY2ue8zvTMmUuC9jjq75-MFc1cpzPlYS26fcRN-Yx9g8RTlpIP0m_MAuiVaSMS9N2dobfe-esF1iwJT63aYLWJLzXyEMfVFh_XdKy3FtrxXq15pGWNPRFpyYbKaDkYln1MePv5H84l4etkBGovlOsI_5zSoSfCBwRbbXCZv2ZsH86RNA_QhuwW9Fb3rsYZ84pOBjM4FPA6C6KV2bJYbccHGkmMpHAHFhL_llykelWRFQ9FaT-iZuKSGzag.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "80",
-    "photos": "520",
+    "photos": "521",
     "videos": "11",
     "files": "4",
-    "links": "735"
+    "links": "736"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-17T09:23:45.170096+08:00",
+  "last_synced_at": "2026-12-17T15:44:12.861496+08:00",
   "stats": {
-    "total_posts": 1014,
+    "total_posts": 1015,
     "total_photos": 511,
     "total_videos": 13,
-    "total_with_links": 662,
-    "total_forwarded": 321,
+    "total_with_links": 663,
+    "total_forwarded": 322,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-12-15"
+    "latest_date": "2026-12-17"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 38
+      "count": 39
     },
     {
       "month": "2026-11",
@@ -208,6 +208,10 @@
       "count": 2
     },
     {
+      "tag": "0DJWJHWJ",
+      "count": 1
+    },
+    {
       "tag": "6AG531KW",
       "count": 1
     },
@@ -261,10 +265,6 @@
     },
     {
       "tag": "MS86MYZX",
-      "count": 1
-    },
-    {
-      "tag": "Prompt",
       "count": 1
     }
   ]
