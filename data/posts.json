@@ -7,14 +7,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 3,
-    "views_label": "3",
+    "views": 5,
+    "views_label": "5",
     "text": "帮植物更卖力地“吃掉”二氧化碳：谷歌 Gemini 4 改造细菌固碳酶，最快提速 1.37 倍\n\nIT之家 12 月 16 日消息，谷歌 DeepMind 昨日（12 月 15 日）发布 Gemini 4 的科研应用成果。研究人员通过智能体平台 Google Antigravity 调用 Gemini 4，已在量子物理、蛋白质结构预测、酶设计和开源仿真软件等领域取得进展。\n\n在量子物理方面，斯坦福大学教授 Patrick Hayden 借助 Gemini 完成证明，并用 Lean 4 做了形式化验证。结果首次表明，三维空间中的被动量子存储在数学上可行。该成果目前以预印本形式发布，尚未经过同行评审。\n\niframe (External Player - 哔哩哔哩嵌入式外链播放器)\n\n在蛋白质结构预测方面，Gemini 智能体集群对 15 个 CASP17 靶标做了测试，并配合 AlphaFold 3 使用。平均 TM-score 从 0.66 升至 0.84，接近实验精度的靶标从 5 个增至 10 个。\n\niframe (External Player - 哔哩哔哩嵌入式外链播放器)\n\n在酶设计方面，团队设计并实验测试了 800 多种酶。团队设计了红螺菌（R. rubrum）细菌 Rubisco 的改造版本。约 300 个设计中，大约三分之一转化二氧化碳的速度超过天然酶，最高快 1.37 倍。初步测量显示特异性保持不变。官方强调，这只是早期进展，距离提升作物产量还有很大差距。\n\n在开源仿真软件方面，Gemini 加速了引用量最高的 10 个仿真引擎中的 9 个。目前已有 63 个拉取请求合并到 CP2K、GROMACS、LAMMPS 等项目中。平均运行时间最多缩短 54%，个别案例最多缩短 96%。如果全部工作都被合并并采用，相当于每年多出一台全职运行的中型国家级超算，也就是数十亿 CPU 核时的额外科研算力。\n\n目前已有超过 10,000 名学术和非营利机构的研究人员，通过免费试点使用 Antigravity，覆盖 100 多个国家和地区。申请总量约 50,000 份。",
     "text_html": "<a href=\"https://www.ithome.com/1/042/517.htm\" target=\"_blank\" rel=\"noopener noreferrer\"><b><u>帮植物更卖力地“吃掉”二氧化碳：谷歌 Gemini 4 改造细菌固碳酶，最快提速 1.37 倍</u></b></a><br><br>IT之家 12 月 16 日消息，谷歌 DeepMind 昨日（12 月 15 日）发布 Gemini 4 的科研应用成果。研究人员通过智能体平台 Google Antigravity 调用 Gemini 4，已在量子物理、蛋白质结构预测、酶设计和开源仿真软件等领域取得进展。<br><br>在量子物理方面，斯坦福大学教授 Patrick Hayden 借助 Gemini 完成证明，并用 Lean 4 做了形式化验证。结果首次表明，三维空间中的被动量子存储在数学上可行。该成果目前以预印本形式发布，尚未经过同行评审。<br><br><a href=\"https://player.bilibili.com/player.html?bvid=BV1FrUGzCES5&amp;amp;autoplay=0&amp;amp;page=1\" target=\"_blank\" rel=\"noopener noreferrer\">iframe (External Player - 哔哩哔哩嵌入式外链播放器)</a><br><br>在蛋白质结构预测方面，Gemini 智能体集群对 15 个 CASP17 靶标做了测试，并配合 AlphaFold 3 使用。平均 TM-score 从 0.66 升至 0.84，接近实验精度的靶标从 5 个增至 10 个。<br><br><a href=\"https://player.bilibili.com/player.html?bvid=BV1FrUGzCEMf&amp;amp;autoplay=0&amp;amp;page=1\" target=\"_blank\" rel=\"noopener noreferrer\">iframe (External Player - 哔哩哔哩嵌入式外链播放器)</a><br><br>在酶设计方面，团队设计并实验测试了 800 多种酶。团队设计了红螺菌（R. rubrum）细菌 Rubisco 的改造版本。<b>约 300 个设计中，大约三分之一转化二氧化碳的速度超过天然酶，最高快 1.37 倍。</b>初步测量显示特异性保持不变。官方强调，这只是早期进展，距离提升作物产量还有很大差距。<br><br>在开源仿真软件方面，Gemini 加速了引用量最高的 10 个仿真引擎中的 9 个。目前已有 63 个拉取请求合并到 CP2K、GROMACS、LAMMPS 等项目中。平均运行时间最多缩短 54%，个别案例最多缩短 96%。如果全部工作都被合并并采用，<b>相当于每年多出一台全职运行的中型国家级超算，也就是数十亿 CPU 核时的额外科研算力。</b><br><br>目前已有超过 10,000 名学术和非营利机构的研究人员，通过免费试点使用 Antigravity，覆盖 100 多个国家和地区。申请总量约 50,000 份。",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn4.telesco.pe/file/h69dm67V1Dy-5DdNxXfkJBa2f82p24kTl2H3CdV-MCoT9_03XtVd_i4SCTxWb4ci8Si1j--UUqTVSuR2z4NnApH7_tv4kyguwIl26-EoItV_CoaPnZ943AKfAbbYcNX5HIwTCqmRVMlbBHIvXDmB0otIxE1jA0DPtjDG6_g8X6rGJwrq33OXrK6wFrHgFpcd6jSofG0p3PrTbSHTFUQuueX7Gb6npQHpgu6hnZ-GI7F0dsJnbD4r7Y3YJF5pr_YHj1_vZ-ajLjVf8daEVMmDcf1CIk00wz_HtoEEXDWGav5JBe9BXXtMr-tNitp0eLFOafN7IPzkGCQ_BGaTHJhTkg.jpg",
+        "url": "https://cdn4.telesco.pe/file/A1ca7ZB_U8len0gkaG79GjxMPeS3znltp6exHk9EJ8V54ih_XB5TofyTOQ-uAkB2YK3fKQMZi3ufn784SiVsdvmtWhoyNMPNCqm-N1O0PVi-0VXdKmVXs94touzqczlO9sYs-j2_1Foahf0cyxechydZXTfJ0ZdVYauNcLLTdOcJpHDP7saui6hihlYFIu0B0KBl0PajHnU9B0nwm77CriqC0qd_6XScx_JR9HuARXMkKi1l-ZElX4mEGueaTqH4nYyiKmcWpT4OxSfH2LgwpzEltapFaHUloQelXvByRE9A9yqpuiZojN3RuFxGpGYfXzpDHg2z5F7NI3SRzw4iKA.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1137"
       }
@@ -43,14 +43,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 7,
-    "views_label": "7",
+    "views": 9,
+    "views_label": "9",
     "text": "lnx 要放在分子\n放分母再根據羅必達法則去微分的話會是個無限迴圈\n(lnx)^-1 微分變 -(lnx)^-2 * (lnx)' 再微分又會是一坨 lnx",
     "text_html": "lnx 要放在分子<br>放分母再根據羅必達法則去微分的話會是個無限迴圈<br>(lnx)^-1 微分變 -(lnx)^-2 * (lnx)' 再微分又會是一坨 lnx",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/X5oR9kj4QWhsst0KZ7HOKWKijm0nF527o_MJAYaoJDB3sft68qvRX-44wylBcB3XHNeK9RPxMIrzu6NFWG-jj8ytXEklBjpep5RCXr5zJ1AfbkmOAHg9mD4oVHROviTh3sPhNiGgUHrGiZXTF-oCano9durONpAmTllr-_-mrWfwIw71cgN35fPGc8QmaOpIiOJJnHSNCbvY513MERkdTzZ2ma3w992IqpjCQ21XsoTOO0aL_TO7_W75TXWavjnBUdBkw5KVlPgrhdSNZK9a7szEijUDYcpV-xaXwGUonHLIy74omKT9MR97JvXoSYICHrkCto_fI2fR7duf__Yd3A.jpg",
+        "url": "https://cdn5.telesco.pe/file/AocPLI9Ev2grRjwall-6DFpKd2LonXgON8hbZYKMtV_H9L07R6nLdmzJAzdasguGS4k5FkX4Wes_Wu_t8Vj3xFDjqsbqQiDG9WV1AnV4HPHQcsWYKBE0m4rgGjz5Dv181FZjHWA9W_ipaCYC6KEUELgiG4_T1lHDoQI17pvfvr89RklaaAw2lb0RCyTGZDlKfjGbHHsqBd81WVBLcchER-JckT6Unud3J49pGWd0-m5zDqOAS5uvOXFod1JRyQ0YXETOVXRP-F55diiOzDSRhG-bTeeG1iXYAskVSf19XTtpnlRgXymQfaBz8-iaTctWmCnHZOxn3L7AwFH4U8d3Iw.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1136"
       }
@@ -73,8 +73,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 7,
-    "views_label": "7",
+    "views": 9,
+    "views_label": "9",
     "text": "via: https://x.com/lebe_julien/status/2132884745105379568\n#0DJWJHWJ\nLJ (@lebe_julien)\n\n译文\n随便哪天闲着没事看的电影：0\n\n第二天要期末考试前看的电影：3\n\n原文\nFilms regardés un jour random où je n’ai rien à faire : 0\n\nFilms regardés quand j’ai des examens finaux le lendemain : 3\n点我看全文",
     "text_html": "via: <a href=\"https://x.com/lebe_julien/status/2132884745105379568\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/lebe_julien/status/2132884745105379568</a><br><button type=\"button\" class=\"inline-tag\" data-tag=\"0DJWJHWJ\">#0DJWJHWJ</button><br>LJ (@lebe_julien)<br><br>译文<br>随便哪天闲着没事看的电影：0<br><br>第二天要期末考试前看的电影：3<br><br>原文<br>Films regardés un jour random où je n’ai rien à faire : 0<br><br>Films regardés quand j’ai des examens finaux le lendemain : 3<br>点我看全文",
     "tags": [
@@ -105,8 +105,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 11,
-    "views_label": "11",
+    "views": 12,
+    "views_label": "12",
     "text": "【你其实知道，自己早就不想再玩二游的事实-嗶哩嗶哩】 https://b23.tv/Vd9q3Bk",
     "text_html": "【你其实知道，自己早就不想再玩二游的事实-嗶哩嗶哩】 <a href=\"https://b23.tv/Vd9q3Bk\" target=\"_blank\" rel=\"noopener noreferrer\">https://b23.tv/Vd9q3Bk</a>",
     "tags": [],
@@ -119,7 +119,7 @@
       "site_name": "哔哩哔哩",
       "title": "你其实知道，自己早就不想再玩二游的事实_三国杀_游戏杂谈",
       "description": "简介：bgm：Cut Scene:The Spirit of Li；已有7861名三国杀玩家向您推荐本视频，点击前往哔哩哔哩bilibili一起观看；更多实用攻略教学，爆笑沙雕集锦，你所不知道的游戏知识，热门游戏视频7*24小时持续更新,尽在哔哩哔哩bilibili 视频播放量 256381、弹幕量 1013、点赞数 7861、投硬币枚数 2379、收藏人数 4993、转发人数 1465, 视频作者 丰聪耳神子被抢注了, 作者简介 想做个纯粹的人       商V：FengCongErShenZi平台推…",
-      "image": "https://cdn4.telesco.pe/file/OhbWn8XhBV6Q8cngW59Nncto3rUNV0dEtmpu093F0PLabmaGBOcuLzo_wleU5jiTI_yqUuctdaigCZPMayjHe5qr-_AUv8X4wWsBc7u6Nn_5fDi0U0YnbXBSPtv7ECKfy5zONV0CkAI6_wh8UcejF6z-Ux-xpOgWBAVYIFpdZMlk-m3qgmUXhQ3wAN0gBTzl8m4lr2aK9EIo1K-eLYQ_9IkXaYFIKq3evfx2AbyaIW_Gy6yEVEZ5i5bj9cXsSREf2mNvc41hJyI7syM5dKBjxf4G7oFeg4YLhqprW3iZMuMMmidVvkGMzwakTZzjgmKaAMQtATVqu4uKq7-k97szLg.jpg"
+      "image": "https://cdn4.telesco.pe/file/jOxGPnoJrMdqopT8J6hrj2TUQnpbPMArNW2a2SoeOL8EKOKibaPqgwqcUAZD4_HphiQJN4HQwqYkWvmgGbDqIliNH8quGK1UeKxJg_WBP2671jG0kw73Fvdz_ZxrxqyPnzZccHit0tX_-86ARlOLxYPa277fFtGBndXCcCYgdoKgRtcAhZrdF-aLERhQB6-F5Yu8AuRGiEEfI34mnrxWlV1kP8iqRGhr52MfOUJ7o7WZNntMX4NTRkX4J1mwi1G7eTbDL3tDFgSO7_leIB0A2MEomr1CXoyG4mOi6crv733FNXRIDSarlNi3-kO1Odl47OFKJ8q9Mq8JaegXogwgPQ.jpg"
     },
     "forwarded_from": null,
     "reply_to": null,
@@ -135,14 +135,14 @@
     "month": "2026-12",
     "edited": true,
     "is_service": false,
-    "views": 8,
-    "views_label": "8",
+    "views": 9,
+    "views_label": "9",
     "text": "什麼叫 Line bot 主動傳訊息的額度只有200則\n而且放在群組內的話，額度會根據人數乘以訊息數來扣除\nLine 你贏了，真是貪貪又婪婪啊",
     "text_html": "什麼叫 Line bot 主動傳訊息的額度只有200則<br>而且放在群組內的話，額度會根據人數乘以訊息數來扣除<br>Line 你贏了，真是貪貪又婪婪啊",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/XMYzKRyz0gWTO1tDovsXNPvFBI0arBBthNCMUC-Q8sAQtr5AYUczBbBJVduAbf9CRYlIhas2P2vWKAHGzQIzhgAgeMNXg8n3gaCpDT7_d8yaVaLgn-0tRL4UkcwzuwX8bkgifRkELGaLOCNBV7iwJc7ZgmmWM7LuSFuAoUoasx5XDZNFMzUwc6krfADoMBc4g6HmMKAu7m4--VSfaHCG1o1SutIH_IQRtmGBNlod3VNvaG4EKWf093mgV4O3FytPlnKqtrvM6NJM4qrijQADuyi1JNGBLbrbla96XUc6Mh37gcc34EK3hAoVjD6VTzxd99QeUO5sPb7aJxT8oRe58Q.jpg",
+        "url": "https://cdn5.telesco.pe/file/iK-E45YAjUaFP0Vf1qEkeEMntREmaWaa1ug8zC6iYgaByMhGRknWHIiYe3RiWozd02wA2gVAqgsaioKmOhKhwnqkqiNQ0-F67YoUlZx9zmJSVr1Kgk9xx7LCefsWhJCBV9BOFgpKNlk3dtIU6K4IKzuy7ine5XjKfRy8CAJxpePLmEabhgF_IpHu46RvMtwhvjNNHXfTyHqaF-Pjh80edIbrhd-9K7YGZhivjywKCz8pXPjVILO0As4omUqZUiImbBimgPPhU6z_jAh5sOlxPc-IHQ6pP0v-DeD_Dz6Fy6gUtbloiR4-4gZUDajyBohtfZ8GTSRekSikdK4MMKcNbQ.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1133"
       }
@@ -165,8 +165,8 @@
     "month": "2026-12",
     "edited": true,
     "is_service": false,
-    "views": 14,
-    "views_label": "14",
+    "views": 15,
+    "views_label": "15",
     "text": "一群弱智，什麼時候能合法替人安樂死啊",
     "text_html": "一群弱智，什麼時候能合法替人安樂死啊",
     "tags": [],
@@ -189,8 +189,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 12,
-    "views_label": "12",
+    "views": 13,
+    "views_label": "13",
     "text": "xQc 的行为在一定程度上就是印证了我这个说法。只是人依旧要学一些精准化“表达”，我可以不知道具体原理，但需要知道某个 one 可以解决什么问题。 就像我这里说的“中岛”一样。\n\nAI 能力的提升，已经比我们普通人的学习快的很多了，或许今天 Poteto 的语法依旧有效，但模型能力提升一下，就可能完全覆盖，而个人的想法是做引领和导向作用的。这决定了你的枪口对着哪。",
     "text_html": "xQc 的行为在一定程度上就是印证了我这个说法。只是人依旧要学一些精准化“表达”，我可以不知道具体原理，但需要知道某个 one 可以解决什么问题。 就像我这里说的“中岛”一样。<br><br>AI 能力的提升，已经比我们普通人的学习快的很多了，或许今天 Poteto 的语法依旧有效，但模型能力提升一下，就可能完全覆盖，而个人的想法是做引领和导向作用的。这决定了你的枪口对着哪。",
     "tags": [],
@@ -219,8 +219,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 11,
-    "views_label": "11",
+    "views": 12,
+    "views_label": "12",
     "text": "via: https://x.com/a1pha1nthefog/status/2132145163577197029\n#MS86MYZX\nWhosCalvin (@a1pha1nthefog)\n\n看了好多 Astra 6.3 的演示，我觉得 AI 发展越快越暴露出一个问题——就是绝大多数人真的只适合当消费者，因为他们完全没有创造或者创作的能力以及天赋。\n\n怎么会有这么多空洞无趣的案例，要么是复刻了某某，要么是重制了某某。光是 FPS 就看了不下 10 个，而且都是老模式。\n\n好像是用 AI 创造了些什么，但实际也是消费者——消费名叫“创造”的欲望\n点我看全文",
     "text_html": "via: <a href=\"https://x.com/a1pha1nthefog/status/2132145163577197029\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/a1pha1nthefog/status/2132145163577197029</a><br><button type=\"button\" class=\"inline-tag\" data-tag=\"MS86MYZX\">#MS86MYZX</button><br>WhosCalvin (@a1pha1nthefog)<br><br>看了好多 Astra 6.3 的演示，我觉得 AI 发展越快越暴露出一个问题——就是绝大多数人真的只适合当消费者，因为他们完全没有创造或者创作的能力以及天赋。<br><br>怎么会有这么多空洞无趣的案例，要么是复刻了某某，要么是重制了某某。光是 FPS 就看了不下 10 个，而且都是老模式。<br><br>好像是用 AI 创造了些什么，但实际也是消费者——消费名叫“创造”的欲望<br>点我看全文",
     "tags": [
@@ -251,14 +251,14 @@
     "month": "2026-12",
     "edited": true,
     "is_service": false,
-    "views": 17,
-    "views_label": "17",
+    "views": 18,
+    "views_label": "18",
     "text": "出神入化 （驚天魔盜團）\n\n太好看了，十分推薦\n聽說續集2,3不太行",
     "text_html": "出神入化 （驚天魔盜團）<br><br>太好看了，十分推薦<br>聽說續集2,3不太行",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/PefTIe5hb8GK0xIUvkxQOSGFqubITWfodkCJUClPYss8KXu9htc1AzteS2OzqYYhcCaPpsUPiv6hQ0XOvVT3DnhTgrJ3-kCrGHAgEeQ2MGaC7DHWToDlc7GDK8pt6nca09xnUASw3Gwnfv3magFsdp_BlKTmZ65BEcwdxruMvw3KhxSJNVWjWWInx4wTdLr7NPsarj92yFTZPb5uqeF4khLRw5baquaIhJq1swvff5yRO_k7NaCjZUiwUY2XEQJtWQJwWQVSpDcPOQU5IqcwmG1Sqs7jTejSKfw47CrP8iqFwitC_0c2oTvcXm75T-kLROJH0Nl7i3lDAy5S1Jw7ZQ.jpg",
+        "url": "https://cdn5.telesco.pe/file/qKfdcim1tf79Rd0SVWI8-8lzXSL11W8FWv63_8-2ShkvfvDARv96flqriXJKaXHKDU7YLCpT-4dkujom0J4jUsvf5XhERysNoXtQsS-Ebfeghj1ImIMVb3do84jsp6M9nEWrIMAU3F6XSAGe0fA0VH0iSuGmvZmKwcO5bN6SPhkPyOCfducw2Zc11XO-XyJRM68VL39vDdrpsYycvgJ69Ta8Gfp80Yu_byjS46oDSC7ncwmABz2m2XjZyLtoqzMRFEbrhadd9yLIy1r50l_ZBhdNPS8ABvyr--FUNgKKY852DQ82PYVGWqbaOX4u846eiO95zFW1kKNEwH_sGO8eag.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1128"
       }
@@ -281,14 +281,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 18,
-    "views_label": "18",
+    "views": 19,
+    "views_label": "19",
     "text": "免安裝版的 Mega 雲端空間檔案下載器\n\n能解決在網頁上下載但被卡進度的情況\n\nhttps://github.com/tonikelope/megabasterd",
     "text_html": "免安裝版的 Mega 雲端空間檔案下載器<br><br>能解決在網頁上下載但被卡進度的情況<br><br><a href=\"https://github.com/tonikelope/megabasterd\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/tonikelope/megabasterd</a>",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/JSmqEq-RDua7G6x257blolHYeGY4RMDSclyq_0jCSy_bPqYo0sXnkTHv4yZzZXGqk84t1xBIiXtnSWHE4Lpw6MAxPsvczjvubza_nfrqcGsrRllDz2mD-UUGIn5uQFWcTITqze_RReU2NnODEm__AfuqT4rSgnj927UgO_gFJyzgdhhiGhVXCNlGPK0dQW5ZiheMjRr7-Dn_v5z6HVpKt60t693DFhLQywZW5HVs2ZLPXleWihabyxT7N8aWQi-E_m5xSwFA2bi9XU2NwjdXP-E20P1eaP6yEuL4JZ-a4_bQH8HsiKEf1MQwXf9Pk67avSJOwDwgjoZDvWJgikvVyA.jpg",
+        "url": "https://cdn5.telesco.pe/file/ezpTgY6Z_FtvEwq7PE9eVSJgMtRavKs0gP04Im9fzRAcxyIJl8w54hEIRylXLQiLOcTGeTs7dMS6hFT9KaInPUFZcXOyGPsywctsEEabjHMmK0VsB0pvstR0Lzuh-sxEdKzwZO0-hfDczKgPakkGiV7fySzhZ4oyuzzYAQD6BiZjzQQXh8u9YKPrrtWmeyP2WWxxGBzjq3Odbz_D_cY8jK20djUK0jAvp2lgqBLY6y96vnKTqCF0x8cxIvguzDlkKkbSBjjaKNwN7OIWj296r_kp8-DLTtAXHmlv92jzo1k1L4v3Ql81McqOVhYOwOdfmKypt_XRM7oXFocvrOOqCA.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1127"
       }
@@ -311,8 +311,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 22,
-    "views_label": "22",
+    "views": 23,
+    "views_label": "23",
     "text": "多次说过年轻人不要天天倒腾 Linux 桌面你以为是骗你们的，每天的时间都花在 *** update 上了然后研究各个软件的精细设置然后还很有成就感我真的是服了，每过半年这些东西就全部过时，再过几年没精力倒腾了回头看只是空耗了自己的青春，不是不能用但别走火入魔天天追新",
     "text_html": "<s>多次说过年轻人不要天天倒腾 Linux 桌面你以为是骗你们的，每天的时间都花在 *** update 上了然后研究各个软件的精细设置然后还很有成就感我真的是服了，每过半年这些东西就全部过时，再过几年没精力倒腾了回头看只是空耗了自己的青春，不是不能用但别走火入魔天天追新</s>",
     "tags": [],
@@ -346,14 +346,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 20,
-    "views_label": "20",
+    "views": 21,
+    "views_label": "21",
     "text": "免費的多益刷題網站\n\n題型豐富、聽力跟閱讀都有\n但不知道為何註冊登入後介面是泰文的\n完全找不到切換按鈕，明明介紹頁是有的\n不過，詳解會是英文的，這點不用擔心\n\nhttps://www.eng-test.com/",
     "text_html": "免費的多益刷題網站<br><br>題型豐富、聽力跟閱讀都有<br>但不知道為何註冊登入後介面是泰文的<br>完全找不到切換按鈕，明明介紹頁是有的<br>不過，詳解會是英文的，這點不用擔心<br><br><a href=\"https://www.eng-test.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.eng-test.com/</a>",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/Qxb_Kn26D_DoEdqEadN960i4FwLYisaiDRiUWLzrgTQjHtjjI4r4Hs_hCw6TRz6oN4dk5QoybGGxFEd4LLmCVuYH0jvvUrK9BX6fqTTgCullnIX7L22A1C1080v2FtcIpPNnNhC9ERBsf4Te0PNAmAd4Awo8-juzPSpxkcXNice1RzjMQ6nOh9PqXHzYh0ldmxOFSmwFwjBTrDyVNQNz9AdaspTLlgdFmdJvTT5VumDpYF4ktdyiBCd4JtqAKNkepBaK0JICcysBdkiuPBBhUACn5tlRu9xf1dC8EWjLZOXwoIBzzZz3tQCotkHJbwzva1kCJNPNwa2Ye86Vk7exKw.jpg",
+        "url": "https://cdn5.telesco.pe/file/HEFaF1uDBzkIzfWN67Y1XeF02fYc03ZS2BcrJsozFrp71ImYlLwL6TH-m2D87ttcV0ZLrSyNjdnsjIr53FaZkxBTjO0nbFtLLmKriqqs1C_5_82BwFQN1HY50cNuSQIr97PSnfcRxCLxLSIDyOeYnTCpe0c310amZF3a6iDJBQl_0p4Nony0eMy9OVpoCJHIXGxBVuCFMBDim_P6F_X3p7q2EkMgS_7l3whX1LvP-vB2GPnBRkj_s3-ahluamAe0v06D8UxF7M9BNf81c20TLyYZRcRPWTnWQZrr7OcUL-KwfgzNKCJtw-Lvfg05aUOGP7Fr2uTNmR4IEGCIBUE7Jw.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1125"
       }
@@ -376,14 +376,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 16,
-    "views_label": "16",
+    "views": 17,
+    "views_label": "17",
     "text": "免費的數學 (還有其他學科) 學習網站\n\n有些課程只能在英文版網站找到\n但可以先在 www.khanacademy.org 找到英文版\n再把網址的 www 改成 zh，就能看到中文版了\n以微積分為例：\nhttps://www.khanacademy.org/math/differential-calculus\nhttps://zh.khanacademy.org/math/differential-calculus\n\nhttps://zh.khanacademy.org/",
     "text_html": "免費的數學 (還有其他學科) 學習網站<br><br>有些課程只能在英文版網站找到<br>但可以先在 <a href=\"http://www.khanacademy.org/\" target=\"_blank\" rel=\"noopener noreferrer\">www.khanacademy.org</a> 找到英文版<br>再把網址的 www 改成 zh，就能看到中文版了<br>以微積分為例：<br><a href=\"https://www.khanacademy.org/math/differential-calculus\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.khanacademy.org/math/differential-calculus</a><br><a href=\"https://zh.khanacademy.org/math/differential-calculus\" target=\"_blank\" rel=\"noopener noreferrer\">https://zh.khanacademy.org/math/differential-calculus</a><br><br><a href=\"https://zh.khanacademy.org/\" target=\"_blank\" rel=\"noopener noreferrer\">https://zh.khanacademy.org/</a>",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/X6-B-XCjSzEZs4L0cAGRX2plMDCSyZ73j2UrlgbVCZp12o1M555MrB8D5aDLQjyhpsZOCIG8g60xJRkYz2biS4dzzLs3pBRXiJ2ft6Mmfj6onUq3--pRYKdpuOTseS0eMu6r-vEgSTd6FQcrw-OPmyf0dNi4KXh88liHv9Z-REAxVYeVJwoSdbaJeaUN1as_yHu78wP9Vcvoh7J9FxReO2udZG8nKI-S2jnGaIpuAw8Of5LlGbDay1omn3DWf_hKnqFnA1G0v_ImLAIDy4UHuivlD1r736ybUJJjG_FgSDWB9F48s1zsG9E8MvI54lIEVtOb1VBmClnS3fouVGdEXw.jpg",
+        "url": "https://cdn5.telesco.pe/file/C_SC5REcjaM8AzgIozNH-uI-FJ51Z4oGPnrdCA0QrfvNpG39u7wvsfv3vStqmQ8Ek1uNLGzVpvBN0AS_lhODco_D-0Efmz6K9qw_S218zj5j5_aiLYDaow5ChvxX2NcOZSuW00yWwuicIXwxfOX0N0blSVUn1dsAW88wXHQdnRQr4jo9-7wAMD8luFPnXLdkZ7sqJ7PeVwy2v5U1pvnmlLQCtAL4YlvnMunacRnRcJUoeMigrEeB2utjTmw2yYSTEclguqMeRRiqrDhOSQpSFs3c-OJoA-VjKWbZYAg6XmdU79MaMRb74w1Y2lv_Bsw5mKs76wkUslW3Eo2DKRuTAA.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1124"
       }
@@ -406,14 +406,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 15,
-    "views_label": "15",
+    "views": 16,
+    "views_label": "16",
     "text": "效果不錯",
     "text_html": "效果不錯",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/lhW_p9cAeKnYy7pZ04PGQQTPdv4tQDWu7ooaqIder_oPEx4TICfyuxtOkcxwVbMKPnBxSuKkYNY29LasyaXiogTy-8nhZx0GJxyru1hEoT6BbpuHWteZEuE6a5G8YSYyeXNKjQx70pu7lrO3XjYuE9RdLeqbbaahKa0s5Mt9sPpLfLbDPpLHCO2v_VHNNymHTvPYbRyf6A5Qv5CfVk9VQEi2UVBObgf8FU55t6QlFrJ0BZLCr5tEGFdiYIhybgbwPf_ltvMVmt32ARriE7VoOUOP49BTD25hJFVZtHg_-H8LJmtchGQPJWK85uWDdGQPfbAmVcSqbZxKCjznCvwZcQ.jpg",
+        "url": "https://cdn5.telesco.pe/file/tL0iq0YFx3-MaLXhi110vWKZNRM9kzZ18UVBCv-_YKItDiuHCr0fbZNudZqg0unxTU5Kxsm375Chlq8rcAo4gwmwF1BkMAew4fN_5kC_J74A0k3MJWdBLYqV4sKmf2oP2psvKhU6cki--Pdn2fJTI4Tm7m8UJN3fKUfR9n70eWALdXyHuszgqHxghOzsCzAgAKJXX_LK6UmmoC4FNI6h_oGVk3Uu8sCMyOu0uXNFS7aib-ozRRr5rlrgtaT3hD18A3WKovkxlfPoGMGEPd5wB6ppU0tM9MdKBqBEwpVx-DosSWFAG0VLfsCb_MFubWlwBY7uREqJj7yFgCe8pTfO2w.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1123"
       }
@@ -427,7 +427,7 @@
       "url": "https://t.me/mark014blog/1122",
       "author": "橘橘橘子汁 & 🍊",
       "text": "上架 Chrome 商店啦 Link  上架 Chrome 商店居然要交 5$ 保护费 (╯= w=）╯︵ ┻━┻",
-      "thumb": "https://cdn5.telesco.pe/file/IkgQ_bboD9sYFxhZ0hxujnlvHo3Py-Jw4vRo7MvHIKCnl93BRCdO-2WQz4x581QHO--z76DYiKb977ufs4KQn8Z3HMxaObXOkgHgF_W_Z4iJRNHwFjn4tZYiMCWcU9cm1Ov33rjUTq-krIOoqRDlft3SPO58t4HrBR6k8TRRHz8UMF7y14AgT6wqTxMIlsisKX97qc2z-HGhPPO6M3eQAPbqdvGtZ_DnIUzTfUNb6iBd57HqxMM80lQdp7jeeICj0SsVRD2morDUm1boOq_grpyDNJTpohdIghySxjRuv0-9XObeZjIn_mxMbb5UiEnu8VIarZPyFPQEwSyFMttVWQ.jpg"
+      "thumb": "https://cdn5.telesco.pe/file/rKmnDOqObB0-SWgE5vpU6cYgRu3PKOw1ZjaoCzRxjkGDUI1X_xQjuVqAwzy203joVtH8ocnsJnwTRdp1cCSDnL7wfJ5wZe8isGEETei_LQIQPjeV_JbAYEPvf2mOxdKeNqjcNB9rJsPHGa1GxIzOzwr-duGGSzbFjhNKj0-0MMtPsvKvrJMDukrAgU08JTtOXXBATvtACwP2SvDh3UaApWj0xkADbFFRQ_WViqfXoDtMPYSHvD0w3Z7zgTmZ7XIkG2jJbK6X-9-iYICp3j5hdWrip8VaeUODkhT5V25_vHV6JhtHspxf4g7QugTQtS-2d0lGmFBsmI6AC82m7U6-dA.jpg"
     },
     "reactions": [],
     "has_links": false,
@@ -441,14 +441,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 13,
-    "views_label": "13",
+    "views": 14,
+    "views_label": "14",
     "text": "上架 Chrome 商店啦 Link\n\n上架 Chrome 商店居然要交 5$ 保护费\n(╯= w=）╯︵ ┻━┻",
     "text_html": "上架 Chrome 商店啦 <a href=\"https://chromewebstore.google.com/detail/sponsorskippernet/cecpbeibjcpokpganffkkjbmbbipdieg\" target=\"_blank\" rel=\"noopener noreferrer\">Link</a><br><br>上架 Chrome 商店居然要交 5$ 保护费<br>(╯= w=）╯︵ ┻━┻",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/Hd_G7PkDV0-QslkTt03mjIjcJZJmt2O_a9GMPJE3V0E6VEvhrkyTfqhRdcAswgaLZ7Zds4NQSzRJNX_CpFH6t9NVlgQhuZ4MbP-4jPVBEo7OK8OlEyANpm40ymVmFqac3DDapc-2oXk5h71l4kKdFIDssHXeBHn5DNUZbXw-J0BvgqSgSnRUW-aW9MKjSBFSGfUyW0FuXaJf1iL6CEVljddPX6JAXV8I9NSZ7jLyBHtFeHRZI1874nABXxP4MyYYjHzxI6pf9ARY2FoJJn1Dck-RFxu81HgoLVWY1CBkcnE9vk73HCbqlf2LNUV8peJqwzJu8qrvXVlcHPeEfEKfhA.jpg",
+        "url": "https://cdn5.telesco.pe/file/MbwyhCd7k3J-KCLfXsvo9OqgYwfxKvsNbocVDuZFTIy6Z3Mr7lfYIC9L8WpXuzTHDZP9BSemv-jdsU7qq7bBUFx6fm4kQC4W5N5hTaw0CaENyvQTItN067xUBHVBMuXq9nR9WVosP94bLH4jKNn52er27_Czrma5Hb8hpB_pp0kmSIa8oNCy6TPsADZimacs20Qr4K0cMMY0jRsAYKUsqiU4ZBeZ9xgfBvSSYVnnA7o_xAz_qNM6L6rEwtPMwAtvvulhpFZRoG2SJRnNqDcEbIDWDZKHOSNtQuJrLS6XPfcq9BbLmNMN3x_E1uRz4xQf9jT8iE17dEG-DR5zzFOzcw.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1122"
       }
@@ -477,8 +477,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 16,
-    "views_label": "16",
+    "views": 17,
+    "views_label": "17",
     "text": "如果永远执着于在别人的赛道里赢过别人，这场仗就没有尽头；更要命的是，以此异化自己，追求外界认可的路上但凡碰上阻碍，就会带来毁灭性的痛苦。而只要你一心想比所有人强，就注定有输的那一天。\n\nhttps://x.com/GenAI_is_real/article/2129747980282737127",
     "text_html": "如果永远执着于在别人的赛道里赢过别人，这场仗就没有尽头；更要命的是，以此异化自己，追求外界认可的路上但凡碰上阻碍，就会带来毁灭性的痛苦。而只要你一心想比所有人强，就注定有输的那一天。<br><br><a href=\"https://x.com/GenAI_is_real/article/2129747980282737127\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/GenAI_is_real/article/2129747980282737127</a>",
     "tags": [],
@@ -491,7 +491,7 @@
       "site_name": "X (formerly Twitter)",
       "title": "年末总结·二：我为什么不读 PhD 了？——写给那些纠结或是即将开启 PhD 生涯的朋友",
       "description": "11 月的时候，清华北加州校友会的学长学姐们邀请我去做一次分享，“给在读书的学弟学妹分享一下 PhD 学业与未来 career 规划的一些思考”。\n收到邀请时，我只能苦笑——请一个没读完 PhD 的人来讲 PhD",
-      "image": "https://cdn4.telesco.pe/file/NSGDxsQ7h5a3w6paVr2pE1nuN1Fq15Ii4w44FaJf4cAPHDd3FNNpg9KmZOuT3yGvot0VkxCtkFqUpfUxj1mpNaDg_ue7S0hWQwmmQ_BjVTLy2iDgsMXHRbXjW003Lq2vqaCA981Sn5q_i1pJ88lgcLxfRKxaDnyO7QFW_dmA_ij9TjEqLaqkx1YXmEHrzXtczQAPASTXUhqK07fjzVJjSMRu52UQ6Mq6kfRjDSHTdA8JUOOrPWI3PGM0e9d_U4Xe2cJAAo2jJzO--WCmPm_KmDx4DDsE6J1_txyJANVMhkH8ue6SqZTZ8LOr8zp0_PZCr1F7Yvbd9wnsW7ocoqqCQQ.jpg"
+      "image": "https://cdn4.telesco.pe/file/NFLflFHPNuIXtZk90qVhb3rrvfk_2mheM9t55CnkmrgVcZpSeh089hfyZznuLRo5UjbOvvWV76DuO0T0f37pVro6IigzqzI4O86fxqShwT_j_ZKPWsLaT1gXAbYWoOtpLDEnRohDTI_cF6F6zsNtXYl0AkgVCU5y9gi4mcnulyzFElYKi5XFs0pY6a6C1s8wb0tizUH1UutsBTDuscE1XRf_wJhoMJKaPi4PrBhhxYfc_ey-HQ1Ug5Qqzn8WxLZlOrYqgQsWJtMYhBrzSpTKTxeCR5g1ZGrCTVa9HHxuiWmbjMg6YJWsF4zl01Mhx5TaI9Q0OEqBeNSrWYhWbpbaQg.jpg"
     },
     "forwarded_from": null,
     "reply_to": null,
@@ -507,8 +507,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 16,
-    "views_label": "16",
+    "views": 17,
+    "views_label": "17",
     "text": "Windows XP 默认墙纸摄影师去世，享年 84 岁\n#Windows\n\n史上观看次数最多的照片、Windows XP 默认桌面背景《Bliss》的摄影师 Charles“Chuck”O’Rear 因癌症于 11 月 17 日去世，享年 84 岁。O’Rear 出生于密苏里州堪萨斯城，从小就对摄影感兴趣，小学时就曾以 5 美分的价格为同学拍肖像。他先后担任《堪萨斯城星报》及《洛杉矶时报》的摄影师，1971 年起在《国家地理》工作。1990 年代他在加州 St. Helena 居住期间结识了一名住在 Marin 的女友，每周五下午都会开车去见她。一个下午他在 Sonoma 县 12 号公路停下车，拍下了那张被无数人看过的照片。他将这张照片取名为《Bucolic Green Hills》，上传到了自己经营的图库公司 Westlight。Westlight 后来被比尔盖茨旗下的 Corbis 收购，之后这张照片就成为了 Windows XP 的默认墙纸，被取名为 《Bliss》。 O’Rear 后来接受采访时说，“这张照片或许会成为全世界辨识度最高的照片。即使我离开人世，人们可能依然记得它。甚至在我去世后的讣告中，它也很可能会被提及。”\nhttps://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php",
     "text_html": "<a href=\"https://www.solidot.org/story?sid=86094\" target=\"_blank\" rel=\"noopener noreferrer\"><b><u>Windows XP 默认墙纸摄影师去世，享年 84 岁</u></b></a><br><button type=\"button\" class=\"inline-tag\" data-tag=\"Windows\">#Windows</button><br><br>史上观看次数最多的照片、Windows XP 默认桌面背景《Bliss》的摄影师 Charles“Chuck”O’Rear 因癌症于 11 月 17 日去世，享年 84 岁。O’Rear 出生于密苏里州堪萨斯城，从小就对摄影感兴趣，小学时就曾以 5 美分的价格为同学拍肖像。他先后担任《堪萨斯城星报》及《洛杉矶时报》的摄影师，1971 年起在《国家地理》工作。1990 年代他在加州 St. Helena 居住期间结识了一名住在 Marin 的女友，每周五下午都会开车去见她。一个下午他在 Sonoma 县 12 号公路停下车，拍下了那张被无数人看过的照片。他将这张照片取名为《Bucolic Green Hills》，上传到了自己经营的图库公司 Westlight。Westlight 后来被比尔盖茨旗下的 Corbis 收购，之后这张照片就成为了 Windows XP 的默认墙纸，被取名为 《Bliss》。 O’Rear 后来接受采访时说，“这张照片或许会成为全世界辨识度最高的照片。即使我离开人世，人们可能依然记得它。甚至在我去世后的讣告中，它也很可能会被提及。”<br><a href=\"https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php</a>",
     "tags": [
@@ -539,14 +539,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 14,
-    "views_label": "14",
+    "views": 15,
+    "views_label": "15",
     "text": "# SponsorSkipperNet\n\nSponsorSkipperNet 是一个 Chrome 插件 & 一个基于 SenseVoice Encoder 在数千小时的，中英文混合的社区标注数据上训练的时间片段定位模型\n\n它可以从音频中定位以下五种类型的片段，并在视频时间轴中标记：片头，片尾，口播广告，自我推广，互动提醒\n\n模型目前有两个版本，v1 与 v1-full。其中 v1-full 是原始模型，v1 是从 v1-full 中蒸馏出的轻量级版本\n\nChrome 插件主要面向 Youtube 开发，但是得益于我们使用模型来识别片段，我们只需要有视频的音频就可以正常工作，于是插件并没有绑定某个网站，而是做了一套启发式扫描音频和视频进度条的东西，这样一来，对于大部分使用 <video> <audio> 播放音视频的流媒体网站都能正常使用了～\n\n当然，对于某些较为严格的大陆流媒体网站（例如优酷，BiliBili），即使也许确实碰巧能够正常使用，大家也千万不要去使用，以避免碰到相关法律问题和账号风控问题🥹\n\n出于合规考虑，对于网站开发者，如果确实不想有人在自己的网站上使用此插件，可以声明一个全局变量（具体见项目内相关描述），来让插件拒绝在你的网站上被启用，或在启用前显示风险提示\n\nhttps://github.com/std-microblock/SponsorSkipperNet",
     "text_html": "<b># SponsorSkipperNet</b><br><br>SponsorSkipperNet 是一个 Chrome 插件 &amp; 一个基于 SenseVoice Encoder 在数千小时的，中英文混合的社区标注数据上训练的时间片段定位模型<br><br>它可以从音频中定位以下五种类型的片段，并在视频时间轴中标记：片头，片尾，口播广告，自我推广，互动提醒<br><br>模型目前有两个版本，v1 与 v1-full。其中 v1-full 是原始模型，v1 是从 v1-full 中蒸馏出的轻量级版本<br><br><b>Chrome 插件主要面向 Youtube 开发</b>，但是得益于我们使用模型来识别片段，我们只需要有视频的音频就可以正常工作，于是插件并没有绑定某个网站，而是做了一套启发式扫描音频和视频进度条的东西，这样一来，对于大部分使用 &lt;video&gt; &lt;audio&gt; 播放音视频的流媒体网站都能正常使用了～<br><br><b>当然，对于某些较为严格的大陆流媒体网站（例如优酷，BiliBili），即使也许确实碰巧能够正常使用，大家也千万不要去使用，以避免碰到相关法律问题和账号风控问题🥹</b><br><br>出于合规考虑，对于网站开发者，如果确实不想有人在自己的网站上使用此插件，可以声明一个全局变量（具体见项目内相关描述），来让插件拒绝在你的网站上被启用，或在启用前显示风险提示<br><br><a href=\"https://github.com/std-microblock/SponsorSkipperNet\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/std-microblock/SponsorSkipperNet</a>",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/srFkuGYmRFD8b18CFPSdLxMveXVnGp8RGa7P-caHajVf2_r6yQybX0TcOljDQamf34c8n8Cnfx-umQ1Yo99zX7Yn7G2RSBMEV9EcGRkrZ8y9jBd5G8U7r40UgPFMJlu2qfIjPlN0xfwGoA6m8oduFGifz_saJZiD9YU7I6Sg9UNBOl8IxzxR4wZM_qRFLEiVArFgi3CO3FhLHLPrDVFRiAM0jcuKi46pnlfkKJcANI7ys0mvtmOydjBST-qjduEQmw0trMxqSyviEMsAwTHlgvhz5Xds07GrzyYbcJPByBIhY0U-5PxVHnrKLiAkFgzL7p2u6_D_LzO4uVAyRR9G4g.jpg",
+        "url": "https://cdn5.telesco.pe/file/TnbBm3JmX3ZzK6qzNgpn13jxSrULk2maUm6nnHr68CmkBbagVIM_b1krGoHIvioH-_ZcjU4PkFF3BWX6L375SzAWWVmjnUpH7d0hH_KkHSxcQR0AfyqlGQ4etvjdrsSWRE3vO0dq-V_hUJjxzT6WtFa5XJdRyFebYu4qRrLUfbU8dMaFtcks0Y6vcwJbPqHu8j4US3-gWt4ETVjo3En_6-QgqJHj-u_ge-Ucl8r2SCyh-4BgtQdedd1h0Hep8Ckq4O-tiUTrMCua_Ah_VIaIKnjBC1RUHIm6rtegjKyA6PNRN0_rHjoQg10xj1KIY3Ek56LM7sU-ckzxqc1a4fEexQ.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1119"
       }
@@ -575,14 +575,14 @@
     "month": "2026-12",
     "edited": true,
     "is_service": false,
-    "views": 11,
-    "views_label": "11",
+    "views": 12,
+    "views_label": "12",
     "text": "Florence\n\n還不錯，體感30分鐘內就能玩完\n故事沒什麼非常讓人驚喜的點\n但能明顯感覺到那精心設計過的遊玩方式\n\nhttps://store.steampowered.com/app/1102130/Florence/?l=tchinese",
     "text_html": "Florence<br><br>還不錯，體感30分鐘內就能玩完<br>故事沒什麼非常讓人驚喜的點<br>但能明顯感覺到那精心設計過的遊玩方式<br><br><a href=\"https://store.steampowered.com/app/1102130/Florence/?l=tchinese\" target=\"_blank\" rel=\"noopener noreferrer\">https://store.steampowered.com/app/1102130/Florence/?l=tchinese</a>",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/PUb8SeXX8mJHoN1ZVUq7QdINXnI4HbO-4qQtOIRHZh50sXW0RO1vEeoqMt29dxNHTfDFy8Vl1ZpwrBi09BiPJM1-ZXe6QN1rmH3EqoiEr6_j88mjkTHUBbwfWMqy9l2H-8h216GKCKHl7pju4Xo5HW7VxuX4oyD2EyjrMRubSEmVtMts0bEwFOaWFJs9cxI3-QQukn5WylPiaVbs6ljI8DT1H6tIalOsEJgn_AKbgqg8WsKymx980Mzjvz3sU8y7OKqayyti3cR7LxMxUA2lLl5N-j4UeyenktfUzwTRY0eGErkOedqvWCH_8FMwYcPMtlnk1rS_bTHnz7g9m12nIw.jpg",
+        "url": "https://cdn5.telesco.pe/file/WOoy8cWDO_ZyS1LmWO2XZsOHPU3PorIj2zSGMyOs1u0VI1aNuWbPSL9cb4QngTi2R4OB2E0HJwbMj2c6h-Ppv4XxnKOl4MKxLMlD_XkKZfpczQ7HYTXvEcuj7FPKNYWBltFOs_sqSdWKABvKjHO_h4e88QSbqXjopwi6YnF451gJjgLsdbvLRQ23smlejFJlFCoJojnYmNljnFnAfDBddDMZ3gEX9-0lb5pqPHSG4a5K3hWBdYH848yclPNAcC3lFe7ZQ1FiY0-8qzXLlc6jK8mRhW45xanEiedLn2WBM5SuntTM5bDr1PPoE-OwOuDiU7djwsqbvLMG8vo9gSh6Jg.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1118"
       }
@@ -605,8 +605,8 @@
     "month": "2026-12",
     "edited": true,
     "is_service": false,
-    "views": 14,
-    "views_label": "14",
+    "views": 15,
+    "views_label": "15",
     "text": "將宇宙機器人最佳安利創作者獎項頒給童子軍大王\n\nhttps://www.bilibili.com/video/BV1dEkCzMEJC",
     "text_html": "將宇宙機器人最佳安利創作者獎項頒給童子軍大王<br><br><a href=\"https://www.bilibili.com/video/BV1dEkCzMEJC\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.bilibili.com/video/BV1dEkCzMEJC</a>",
     "tags": [],
@@ -619,7 +619,7 @@
       "site_name": "哔哩哔哩",
       "title": "乱象丛生_哔哩哔哩bilibili_黑神话悟空",
       "description": "更多实用攻略教学，爆笑沙雕集锦，你所不知道的游戏知识，热门游戏视频7*24小时持续更新,尽在哔哩哔哩bilibili 视频播放量 55762、弹幕量 1270、点赞数 4553、投硬币枚数 2559、收藏人数 1518、转发人数 1623, 视频作者 童子军大王, 作者简介 商务劳烦备注一下品牌vx:kingofboyscouts，相关视频：史上最烂的游戏的续作。，为什么所有人都在吹捧这个游戏？，GTA6。，大师。，2026年我最期待的游戏，为什么现在的游戏画质越来越烂了？，【重投】童子军大王前五作品，…",
-      "image": "https://cdn4.telesco.pe/file/dodx1wT8AxHkyrlwKLCiEKMuc-3c8OGoYwqHkpNhelvK9U8zVb6XEmXvUrKTqNBecBwNyL9_8Sed5EwNGH7SAxhZ7nZcgHu2Umlis0XvTi_JBtCIiWEcdv2gwkU2lTg4z3kXxc0B1mGmc5JrMs2WF4v-7XMLgsg8p1U6wV5xb5illyeSKr-E5JZU7Tg1urBGJz6xkTyLKy5k8kFkln9siV5o54Q1dqYerzqbXJWNnQvqSbbYRY_OsF5CtUUcLctZm9dBhf9Ik-Bgb2WBZI0sPh8NKbxPW2Q-vHWKbdD3uLfORKLja2qeNLbZqkeQpviVF5Qb0CZ_zGUl3LYSoaK-ew.jpg"
+      "image": "https://cdn4.telesco.pe/file/cWLaxvOQ3sOUe-NOrP9Ejw63LsMuWaHuYz3zCNu0gABVOcvLe06VgDrcyPXFsw7A9ZKbT_a49eh-xtWBwQs5HTWWatLiZlnj9fhOicNYW9BHVpkT9lhaqKZ62MVlEEJ3rh8iWBIRs7fDGl_QlhP-VCU-PEjTCydkXRdj9P0ydwuQwyss585H1CLrqF0SP5jwgFeAwig-iWnDLQiV7h4mPaAmt2dsfNY1sRTWbC67U5UaiqT5b-M0_uekg_0PFXnxOZUkd8RHFvW0037pyOMskXcTlXJ99SzHN844mRI56rFaCSCWpHH8p0LCU9YKTPfWaP-wR9CBluYpZ2UYs91z3g.jpg"
     },
     "forwarded_from": null,
     "reply_to": null,
@@ -635,8 +635,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 11,
-    "views_label": "11",
+    "views": 12,
+    "views_label": "12",
     "text": "via: https://x.com/Toby_AgwaB/status/2129128166795145643\n#M4QX53FR\n김크립토 (@Toby_AgwaB)\n\n在这个 AI（人工智能）时代，最狂热的“人类”们。\n\n\n看到一篇让人共鸣的文章，我就把它搬过来了。\n\n\n作为计算机工程专业出身、热爱开发的人，自从 AI（人工智能）诞生以来，我一天听了几十遍“开发者都死完了”这种话，心里也特别有共鸣。\n\n\n那些一辈子没认真努力过、没突破过自身极限、也没留下任何真正成就的人，正欢呼着别人毕生积累的成果即将崩塌。\n\n\n他们高兴的不是技术进步，而是自己一辈子都达不到的高度终于要塌了。\n\n\n他们觉得，用一声“按钮咔哒”就能替代几十年的积累，这太爽了，把人类积累下来的技巧、哲学、心血和苦修，都当成过时且低效的东西。可他们连承受这种“低效”的过程的能力、意愿都没有。\n\n\n他们把 AI（人工智能）的智商当成自己的智商，把 AI（人工智能）的潜力当成自己的潜力。明明技术变强了，他们却以为自己也跟着变强了。\n\n\n他们借来的智商去嘲讽他人的智慧，借来的能力去嘲笑他人的熟练度，然后踩着自己都没创造出的创新，假装自己是领先时代的人类。\n\n\n连人类守护哪些价值观、该接受哪些价值观，这种思考，都被他们当成新时代到来后，那些跟不上节奏的失败者发出的低俗呐喊。\n\n\n没有分辨能力，就把全面替代叫作“创新”；没有判断力，就把对技术的盲目信仰包装成“洞见”。\n\n\n他们嘴里总念叨着未来一切都会被 AI（人工智能）替代，就像个洞见文明下一阶段的未来学家一样，吹嘘个不停。说到底，他们是对文明的进步毫无贡献的人。\n\n\n然后他们又沾沾自喜 AI（人工智能）技术的伟大，掩盖自己的渺小。真正的进步，是在人类积累的价值基础上发现新可能；而把价值全部踩碎，再用自己的无能去洗白时代精神，那可不是进步。\n\n\nAI（人工智能）才是伟大的，不是捧 AI（人工智能）的你才变得伟大。别人成就被贬低，就代表你空白的履历被填满了？\n\n\n那些从未留下任何成就的人，正对着所有高峰的崩塌预言，举起酒杯。\n\n\n对他们来说，AI（人工智能）或许不是人类的新可能，而是能证明他们一生无能的神救主。\n\n\n而他们期待的可能，根本不是人类进步，而是自己与他人的差距消失的那一刻。\n原文：\n\"AI 시대를 맞아 가장 신이 난 인간들.\"\n\n\n쓰레드에 공감가는 글이 있어서 가져왔습니다.\n\n\n컴공출신…",
     "text_html": "via: <a href=\"https://x.com/Toby_AgwaB/status/2129128166795145643\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/Toby_AgwaB/status/2129128166795145643</a><br><button type=\"button\" class=\"inline-tag\" data-tag=\"M4QX53FR\">#M4QX53FR</button><br>김크립토 (@Toby_AgwaB)<br><br>在这个 AI（人工智能）时代，最狂热的“人类”们。<br><br><br>看到一篇让人共鸣的文章，我就把它搬过来了。<br><br><br>作为计算机工程专业出身、热爱开发的人，自从 AI（人工智能）诞生以来，我一天听了几十遍“开发者都死完了”这种话，心里也特别有共鸣。<br><br><br>那些一辈子没认真努力过、没突破过自身极限、也没留下任何真正成就的人，正欢呼着别人毕生积累的成果即将崩塌。<br><br><br>他们高兴的不是技术进步，而是自己一辈子都达不到的高度终于要塌了。<br><br><br>他们觉得，用一声“按钮咔哒”就能替代几十年的积累，这太爽了，把人类积累下来的技巧、哲学、心血和苦修，都当成过时且低效的东西。可他们连承受这种“低效”的过程的能力、意愿都没有。<br><br><br>他们把 AI（人工智能）的智商当成自己的智商，把 AI（人工智能）的潜力当成自己的潜力。明明技术变强了，他们却以为自己也跟着变强了。<br><br><br>他们借来的智商去嘲讽他人的智慧，借来的能力去嘲笑他人的熟练度，然后踩着自己都没创造出的创新，假装自己是领先时代的人类。<br><br><br>连人类守护哪些价值观、该接受哪些价值观，这种思考，都被他们当成新时代到来后，那些跟不上节奏的失败者发出的低俗呐喊。<br><br><br>没有分辨能力，就把全面替代叫作“创新”；没有判断力，就把对技术的盲目信仰包装成“洞见”。<br><br><br>他们嘴里总念叨着未来一切都会被 AI（人工智能）替代，就像个洞见文明下一阶段的未来学家一样，吹嘘个不停。说到底，他们是对文明的进步毫无贡献的人。<br><br><br>然后他们又沾沾自喜 AI（人工智能）技术的伟大，掩盖自己的渺小。真正的进步，是在人类积累的价值基础上发现新可能；而把价值全部踩碎，再用自己的无能去洗白时代精神，那可不是进步。<br><br><br>AI（人工智能）才是伟大的，不是捧 AI（人工智能）的你才变得伟大。别人成就被贬低，就代表你空白的履历被填满了？<br><br><br>那些从未留下任何成就的人，正对着所有高峰的崩塌预言，举起酒杯。<br><br><br>对他们来说，AI（人工智能）或许不是人类的新可能，而是能证明他们一生无能的神救主。<br><br><br>而他们期待的可能，根本不是人类进步，而是自己与他人的差距消失的那一刻。<br>原文：<br>\"AI 시대를 맞아 가장 신이 난 인간들.\"<br><br><br>쓰레드에 공감가는 글이 있어서 가져왔습니다.<br><br><br>컴공출신…",
     "tags": [
@@ -667,14 +667,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 12,
-    "views_label": "12",
+    "views": 13,
+    "views_label": "13",
     "text": "用氣炸鍋炸的青椒跟香菇\n這樣就不用到外面買了，又貴量又少\n也沒多少步驟，甚至不需要用到刀\n青椒蒂頭按下去就能拿出來\n用水往裡沖讓種子掉出來\n香菇把菇傘跟菇柄撕分開\n都裹一遍油，放進預熱好的氣炸鍋\n185度C、7分鐘就能吃了",
     "text_html": "用氣炸鍋炸的青椒跟香菇<br>這樣就不用到外面買了，又貴量又少<br>也沒多少步驟，甚至不需要用到刀<br>青椒蒂頭按下去就能拿出來<br>用水往裡沖讓種子掉出來<br>香菇把菇傘跟菇柄撕分開<br>都裹一遍油，放進預熱好的氣炸鍋<br>185度C、7分鐘就能吃了",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/SbvpvwHJAkCQMCLIeX0slD1w7u-FjzHsn2tt_QPnWv7t6-6abUcJb7OcrVq_gAHBfe_7EIDzoEYMCusOQBTa8mR7Bi9EDHXDB9Bk4WWV_-OFMmlM48vpB8pLmydAEBUK3J6X8jWOiPlnK5XDjGPztCix_eMA3oAGXrpYyyImHE9XydPf8DthoO-W9zkOjLHfe16C_HcXjw9jOdRlj7d19lO-IjoaBfIwA2c8x3_fQWBTYLJFn2d4ODVbbwd_8i6sRacrFJz3LNdeKZrNNmhT6maKFX1Pr6Sf1Up8FdcXsgdnwe5kFmQrGE44Ebjk-1Vf3YGoF6_r_N8mO1Q1g5Qzcw.jpg",
+        "url": "https://cdn5.telesco.pe/file/Xi-b4RyHb7vhZaZY2fWqpf9ZZf7SllDB7DwV3C6tKSAC1qw1FnKceHDTb-_wZASB128BAJR_G5F1BfXwR76LAjvffzdfDd0skBrfhc8CWWeZi5NxHUo8V-bHt4R4T6OLkkpE8JFLWCMBpOof6gA0oYmiFx14WQsrCokCejNoJrGNzC8Bu33L51QX_glwhwLw3lkosghFko3bfdX3MhG0qDl4ToTd9ppKUGL6V3e6omNnzrYdzJxfqHKsBObqFmH50FlOsWUgIBivhN0MoAZozrWNF6PAt89MKiITliGMgJhrvNp3znyjAawyZhISv8peYirvzwJ2eYi4b8pk0qLn9A.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1115"
       }
@@ -697,14 +697,14 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 14,
-    "views_label": "14",
+    "views": 15,
+    "views_label": "15",
     "text": "https://x.com/dustinbrett/status/2128633714238455883",
     "text_html": "<a href=\"https://x.com/dustinbrett/status/2128633714238455883\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/dustinbrett/status/2128633714238455883</a>",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/kp2MDwef2qIc4PX6qQOOkXwREVTmoZ_i2AAcSWKRZWj3-3M9CRW5Ef1KlzU2GfMZdsSfdVq-lHUTgKoA6JiCrg9sAbRbXSyj80bWbgitGM6hd2ND27HLEhAB104fuyDUen3s2OL_0whV-MMZTyVaco2F4Y6KEKOWSrJSLOm_cZbdTnAl6bnX82MLBOvHG06Vy5UdvPYV2PHyyXabisFRXciCsKXDAClUu5fEFUUU9Fr9fuv-nXcaqj5GJpAd5wcYD7QU_Rpv9Bg0f0zn4iPIf4WlGkuJwOzUuS-Mvd8EjtIZU-6ivWxdKUdqvOVbMlQFNqIH3bn4vFZdl2_97WpEeg.jpg",
+        "url": "https://cdn5.telesco.pe/file/AP0wcy0dLlZ6e8tAWNgCwyQHVlDBN7N8mA3_hfYlHFntZDVbPkvaO-ojTa78xLer9m-EihLqPKObI8vO3r8vsWrsn-psT5e9BHs5N7PR8nJK29Ymcb6jtixzpE94KHJ-5Nwc8cvIXkzILk4dgjhFTZNRg26efiqSRj7fetvVYSEuHdeNp2dSqj8WJkEg9GNVroxYGUm-e2865VebiBFAO6_BM6Ix0m-ZpFv76ELkIa5mpaPe59eDo6oMxpP_VHxvHLlnLWshp3bu9F_4VpTYlYqglQJAJzVtMPFmBXothqr5Kmf9Ih7zJDNQKZGpeEeVL7EqEDZsAf3Q7ybXNaf3UA.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1114"
       }
@@ -733,8 +733,8 @@
     "month": "2026-12",
     "edited": false,
     "is_service": false,
-    "views": 15,
-    "views_label": "15",
+    "views": 16,
+    "views_label": "16",
     "text": "via: https://x.com/eduibarraok/status/2128852461909635159\n#F1Q8YPG9\nEduardo Ibarra (@eduibarraok)\n\n我有一大堆不知道用在哪的线和充电器，但要是把这些东西都扔了，可能会影响某个可能存在的设备（虽然目前还不知道具体是什么）的运作。\n\n\n我已经在处理这个风险好几年了。\n原文：\nTengo una caja llena de cables y cargadores que no sé para qué sirven pero cuya eliminación podría comprometer, en circunstancias que todavía desconozco, el funcionamiento de algún aparato que puede existir o no.\n\n\nLlevo años gestionando ese riesgo.\n点我看全文",
     "text_html": "via: <a href=\"https://x.com/eduibarraok/status/2128852461909635159\" target=\"_blank\" rel=\"noopener noreferrer\">https://x.com/eduibarraok/status/2128852461909635159</a><br><button type=\"button\" class=\"inline-tag\" data-tag=\"F1Q8YPG9\">#F1Q8YPG9</button><br>Eduardo Ibarra (@eduibarraok)<br><br>我有一大堆不知道用在哪的线和充电器，但要是把这些东西都扔了，可能会影响某个可能存在的设备（虽然目前还不知道具体是什么）的运作。<br><br><br>我已经在处理这个风险好几年了。<br>原文：<br>Tengo una caja llena de cables y cargadores que no sé para qué sirven pero cuya eliminación podría comprometer, en circunstancias que todavía desconozco, el funcionamiento de algún aparato que puede existir o no.<br><br><br>Llevo años gestionando ese riesgo.<br>点我看全文",
     "tags": [
@@ -765,14 +765,14 @@
     "month": "2026-12",
     "edited": true,
     "is_service": false,
-    "views": 15,
-    "views_label": "15",
+    "views": 16,
+    "views_label": "16",
     "text": "額度要逃走了\n\n更：\nClaude模型的額度消耗量也太高\n沒了幾句就0%了",
     "text_html": "額度要逃走了<br><br>更：<br>Claude模型的額度消耗量也太高<br>沒了幾句就0%了",
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/abT66MOG8Mb7vhFd4-AG8BrENDzG81OMPLcplJTwEhtZqWmPRaDelcf3rs8GLiKmBambylwHBW_UbE92B-5XOzmN67Mv4FrerRvGfjzocPA6TkCVSzAzSi3wEARnCeN6-6SzlZfRcvduf6TiygjnloI7SmJfZNIK3vqCT1aYr7hgI_03XGOBp4dG0EyIrR72COXmoCJKFimeqIfhChr2B57Byf2_sJBU1Y_xVRzvkX0E1B5F1adYDtIsLd9eDTyCj7qRgwcywLSxNf6abAnQav2jtowEXyO6p3tbymanz3Un1osS8UC4YyfYduaYr8k2Dw02azdU0Pz1XZRo7otrBA.jpg",
+        "url": "https://cdn5.telesco.pe/file/YM1njjHUhVZDO0LnjxGjNZ9HtCEUde2t5Cs4GrXI2fc73LmZ9ZZYh2-uVMZcywNctgCLiDMZBKHFJ_FX1KlAewDpLOfJ7YXeuXAvgIqbp0QkoDrv2IyWvKC_sHb8fQ3y21wuQbDVLWa36SGQ8kCGcd5-mLkYNPyvFZ8gxqc4OTJEHCqHPVLciDRsRoPrX4XlJFz-uCg4WhrkE_Ydya8DmmP_CqXGgoSUfJFs_MGHGTFApXE_Zh9try5EEBd2SYVVX-QLx_lhNLDAa8HXH3YYiFvLcw2MPyep3oSI66YfXXoOHb-2L8hXWEyw99WBGpqCKuDqnOqTHcUJqcuc7QyDIw.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1112"
       }
@@ -809,7 +809,7 @@
       "site_name": "YouTube",
       "title": "I Turned a ROG Phone Into a Gaming Laptop!",
       "description": "I Turned a ROG Phone Into a Gaming Laptop!\n\nCan you actually turn a smartphone into a fully functional Gaming Laptop? In this video, I'm taking on a crazy DIY challenge: transforming an ASUS ROG Phone 6 into a portable gaming machine!\n\nInstead of buying an…",
-      "image": "https://cdn4.telesco.pe/file/TI4y6FvPqD1uZkE2Jt760ndK0VrgNl8NPC8ePK7BmrIF1T_dls9fLiykDzv3--CS9PiDY1k7ZFCc4YGHcsfSonmkp4_-jUhqNT-mrxMWtKpAHhp-I4PGuLX0e47lXzts3XX9qkchrIfU-hjo16DCWF2xu273m1av5iezhN1BrNacEOXfYIz7GzFuU_SawsbTxz4tIcUJD-nbhN4xcH26IsV1bcfZJy-Lmx0VLZ9lcb4qxSUAQ5thdp7q8LxkG7blAXC97pM4WpJDECkK_-xjL4Ayc0Z8sn4IEBtJ18f8_MjthIgFIRRYfLRXznK5wJK9bIp4d4lqsomflR5I0QaZ6Q.jpg"
+      "image": "https://cdn4.telesco.pe/file/XnMfMEUQ54nXFHi4wOGZM9XPVbu4q1F9CzZh3F7TaGsjznmC08_8PBxXZgquBIyc3S3AwzL8o5J4CSQ7GmP_QWfR0WuUJmELSD86pX2WJR7wZi43VZY6z4SdqA-RV7H3X10L9XZtdaPlccF41Tfv6hbN4-WcMjIef9rHxr0GcHa1NgaKAxykvWCVNfHlrSacOL0NTM0Cf4o3hUSRBOs_fUUpf2H_OcfeWhMG7yKILmFZ1lRvK_XfjozirA49NEmiLFcrH1QHqrgsogzdzG9nDtdYfiJYSWEpujOPizK9Ep-6ZT50BPckpWGgCsY0LLeLhxPG247wrW5rc7v-w-67jg.jpg"
     },
     "forwarded_from": null,
     "reply_to": null,
@@ -832,7 +832,7 @@
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/ORdeBFb5woxyK5Kq0GLxBeYPPXPI4J7CZ6KCjv0EYimtAJcP4rD4guOYVrsE5Pl-iGtYWU4KUzQdLsF4qR3Q2tbdRKzfmqKapmhIQTBztWTrCHIDxc2gLYdIBx3NWI8o3JjBGCSojqc2p1px9D7j_gLlgmN9_k6AlcUXnoXGKxoYXv322ffH_WyD2p8DHuNpJVbWdaRRzQqMuSG1Jqyq6dKlg-wIUXP0im2u9Yz0k_XUEDCVOiKJqWNrG0FzWqep0-JJz4b-R2Ns4zn1VMqeqwUsEHfST3sWvQUck7kH2Mw8HkRsU_FDycWRJGVUSjEBypYSnCvMhI6WsBev0uJbFQ.jpg",
+        "url": "https://cdn5.telesco.pe/file/kiMkUHg7HWj1KdA_s1bwVqpJ_nYjdouCUWTgYgF050umJME036K8c4oRJ9sV9RDg7zEMPfGfvsnjnYqZSQE_CmjnS_JvknzjZVnOtFH-4DffXssE3fT2cLVyXJhhQ-rhzS_pAjPUvfWTZLp3zcLmQuDkkicTmq6gaM-1ckRZNaPzQ0lA9wqY3v3uh_Rzde-2d94l-bzmUVb_Zf-dI-hMKf91YUox8_hWa3I72ZieHqV46qFoQ3LtW6pTFJ2lb1lUU_iNGXmVOLwfOIEoN6shID59iv-Jj6V2AmM42oE0e6idY4y4pyeS0o_MttBNG2dT_XAAeGON-G-R-QGlpR3BIA.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1110"
       }
@@ -957,7 +957,7 @@
     "photos": [],
     "videos": [
       {
-        "url": "https://cdn5.telesco.pe/file/2c37c3ff37.mp4?token=uk4gaxPn5ZMl71UHocgIVy3LL2Sb41VurwuO7gMKWlZbkV_BbqjuMkHX5AAdGyVYhv6YPkl7sgBED4OIutOiMePv0Am3RDPINKPEz7o4hlBt4bm1Hsi8zXSEbxWRrYtmnB0eYDl-1CSdZr0RTqEaUHawi4EqeR6uwvyil-3m4fv-1Yu8w7YRSvKdbbKA5P1wAhBPIPGYz5ozdvmtxhYkl9tTeFxrPi9H65uindfIW-pAs6cRQBRjIlH352LCdwp4Llnn2fMkTCW10N_yeyJNNz6EPjSAqAjzkomkKZ_AyD8ATR8b31ScdUnMB1Wm7Ng2bOmtG9so1Z7Rrw4gbP22q1rcHIUfglH3-U5G-oxFcuiLJD4AZhIpXBjhYM8oo0sPAyE2ArquAruc4T5CxwaVpvZuo4doojemNm2Ze3fbZUkcSFX95ZmWtUrLgA1tP0sO4ijDjv5Azg0fjjLoUJEZfyPzcfybwfxxHj2fYD8LwxJXBLOfCbpyprKHwgiQQX-BxG7VNBTDWHvbhtP7SiBGlJb3GcUyzeh-Q-O5g-hd_VPkOyV-EnnGMP6CEw0WiuqqTK01GRR8-gc1585BwGajKtT6sAoM2nEUfTjurk4Dy70x3hh8AgOBH3bBLWvI4wqvwRaIHwRlhKK1CgceuiwTkLlZ4cVf3u5U1P-T7yvsfIc",
+        "url": "https://cdn5.telesco.pe/file/2c37c3ff37.mp4?token=YD96IfnVONo7PawKlojHjzJ-_w8pgnFV2Be4gCSCefC1x0XsQfu4myzgrkYFlcYs00oj-Yr9ack0BuVssCMe7kxBYQ5o_c4tdryAoBSQzp9bFJN7bQuiKFyDXUf6SdjwYdT6IzcsO0rVnmmuYnjASGdNjqSM8OoumgI5ydSelRfl3U_LZWzt6RqoPzhKVwFnwG7oNA--XEwyxN4fB5xFcqP376iJu_JQ1C5CeD9cnW9zXk6ppFbTjE6IUx7Vz0UqxkCuyCRLtmAPg-cSvkkgh6mjGlApj5hUC9cxtfAvVhC-4pntwb8ZDnze7ZJtOBAglMxCpsZOaANNjbARB4RYuCpaD59EGvy28_z5W7G0Ima9JrfLy8ejcSIjd7idoCvZpMFklpkInKOlOfzrf7uEU6lPnzktpTvl5vuZgS2EWwtrLI3WGW5Zf2glJY1NJUltiEsvhWIgjqgtglNeBq8m5OAsCC5MwC-8bjv7FVC-rrt26M0ap6yKL0xFYLL4_J6lgfEsrk-0CwBknXlP0bUnmHLYpZ64-pziJ-7oxurjRW-_eTCTE8_lE6KY45T1uUUO3hLjAJiEGlbl7r5Vi9tqeb6Mwbd4oIDGoRGWVhSnq_09lTL6IAq5gdpANDp6jb0Cx-wLxUz707zagQQLsndu9gOImvdUBzRNN4k60o6wGFo",
         "thumb": null,
         "duration": "1:17",
         "ratio": 1.7778,
@@ -1088,7 +1088,7 @@
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/XzM0JTLUaB9MREUdKIjdR_eu8JFgeS9-ukQi7O47Nw3JcewAswh5dd-chOEtaEh_iV28-iqBCSLFbpwnN3mLhODXM4BTwOt77bkJMgDL4HUmkMAJY9LKD4DS-PAypcfzSBG-XGe76hUuoBr_JOsL-PoBBHv7MI3nSlXqh-VrWOBPU6sLiZxcjifUC8YfpdDw23X_198_DZ48O0a0__EJMMdzSgYqF8nue7NQrU4tGetPEOnHoTSxNqC85Hhxamlh69GjTgrLGK78Pa_lzTj3E-84YThIPTpHne-Ges23r39Ww8SIxcnIX8VDQjMRSD0hSMSpCofTOTxFXlT4goxIdw.jpg",
+        "url": "https://cdn5.telesco.pe/file/Zcusdhs7B35ES0-A1Ugje95SFTjI4C7m80GYZSz8BbZ692EIjO3fkfRSz9qLjdv_n1EOSbsWbFj2n0fOxoHMXIdgLL-Q-al3_-XYr17BHTLl5fGttqwMHWCsbbk6VRSRedMCg3fS0iO5o7OsWNyMhuNNHlXOByGFD3MuNkNTeHN1s2pHJ-6TxiZE49EJqMR5sQUkXtXGT7TCix6v51IlEn-7VFGFE1Ha5tdTePMkOKN-duHEAjcarbBS0uY50EED0vBbAorWxQ2GHnPr7DUaBagGt1jm8Rkh4qENfR4azv-mg3L-vxJJb7xOp7efrLF2gEFU_sUBdIjRkRCSAkMquQ.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1102"
       }
@@ -1125,7 +1125,7 @@
       "site_name": "YouTube",
       "title": "They are making it impossible to not use AI",
       "description": "Clip from \"I tried Lean and instantly got PhD in Math\"\nhttps://youtu.be/l9hUGoN6BLM\n\nTwitch: https://www.twitch.tv/tsoding\nYouTube: \n@TsodingDaily \n@Tsoding",
-      "image": "https://cdn4.telesco.pe/file/uty2oMHCbQ_HxqfuEYPCqjzniKTkhZY7PgKMnLi2paMafQ-uKcuEOFH4hDLcAaOBCaQETwxmRvADaQjp9JNpe4aA3Oh3RNMX1IBnEx6_HQCVt2vPDEVvrNhBuYYPpsc_6Aj7xq1lHlkAfl8jKt72G6v8xW7qa6Wt-EtFVeX556TavpLVKI1CWDwO5jVeWAX2zZNVhQDC1RoLjt_Db_lkNE-dQ75kweXw6P49Z8IMcmF49cd9gZzXj7uI1rgjKmIExzHbMbjWlJW8BskdZ5hBzlmqXuqv3wetCS1nHwDqg3A9gk48Kx5TplJSIugpte4WIm-9c67MIYQc7R1ds01vtw"
+      "image": "https://cdn4.telesco.pe/file/cu0FcKb7S5yYoQuv4TeZbk8waJAPGCh4BsSPncvVEUSyi3fw5SdABOR04y257RVZvF1TNXyY_Pg3R-UVWYg57qgLMkJbusqKcjrJ3jwDlN6NY_6f8KU6fM5N5wxsRYiQ8nncD04_e7HSP1pElBHGYfQYQpzCHNY0MxN_7ppDIFjLcQ53lnzAv-gPOGB6XmdU6xU2vj8MlbE7h3graprA1c1BdP8qxK0fcYwiz529d17ANAmnxvAIFCx2xwJV77jjo_qAkoH-U3_8Fm3fOVSsEsSc4H49YxJSIU6WsMgtEZfZu0UNwawvy9BmwCEjs7ZtWAwiCatCiDLE52X9yVL8aQ"
     },
     "forwarded_from": null,
     "reply_to": null,
@@ -1155,7 +1155,7 @@
       "site_name": "YouTube",
       "title": "I Learned Chinese Faster the Day I Quit Anki",
       "description": "After 5+ years of studying Chinese, quitting Anki was the best decision I ever made for my progress. Here’s why flashcards, HSK frequency decks, and even sentence mining held me back!\n\nChapters:\n0:00 Using Anki is always bad\n0:52 Frequency Lists\n3:00 Sentence…",
-      "image": "https://cdn4.telesco.pe/file/cUTiXMg8DKPrmYjBN-S3mXf1EIvogw7dmAv1nizuwK6K0PS57uxCstPk6rS-na2pymMlnb_Nnp0YMavi34g21LWaY3Ls9HSzViKhejAofgG1CVZRkw6m1oqR3SFellvtTCv7nvibGwundM1EhTJyue_Qp_YYSlPUDupA7DmUiGjv2HNclO7Em0Vxvm_toTiO9n78ShXxCX6O1nk3ecPEoQbYzUd1LQTLs2wT_7MdSSzevjYeStqJv_4-G4uyB-CJDtNU2-id8Cz--YNJ9Ec5HiU1HoMjbel7NjQCt09liChRkqHjyIHOvMNu80l2gky2w1KGQ4gct-ma9idc2HNl3g.jpg"
+      "image": "https://cdn4.telesco.pe/file/TZITH1t0LK4sJgEvd_vKr1z8jGAhPLgv2WzEoKtTaO-Ra8XCMmshE5Jgw3lawXO0LXnNmezkJ1rUxbggE0Q9v6R7yMLlkl613JQIJ9tmZNxUols5dxRJULJ-vMyCK2tJkaujuPhXQ6Ca7CW0frIzGR1dSksdKDonl127Gcunseo07aNIeeffdxD1OTPjQyuRsy51s0jqj8BrWvJJT9jsbuMdrNmjJ0c7oW2bFJbCuJSjFgbreuzKrKlBIV9VpaNntBrYc-q-0s2nj2Jlscq4Ou28m344ycDjNSe62XjbDWZO6lRTSQBpKEMBoEnp4b_RINju5PjAhpmdTcl5MhuiiA.jpg"
     },
     "forwarded_from": null,
     "reply_to": null,
@@ -1250,7 +1250,7 @@
     "tags": [],
     "photos": [
       {
-        "url": "https://cdn5.telesco.pe/file/Gu9Sgd_4icnU-TXQTiUMy22uuNrQcd7nhdO-WeDa3OduS8LpM14njupT-yDdLqhaMT8EbBgjDoaskSKYH4XbY-pdp5Oujs-liGyPP6mgYBjNdq7Zo34Yh16NgTW3LVpoq5JpZhejPhIBWWVkEr1mDhACB9FD_SgEVlaNqtkwAO20_RP_xeJUTpLt_VZ8T05Ibv9dg1Im_-Vb9DH9zyg7WEgF5bLWmTgzE8QYimVkDRR6sQppz-rWat2S_QzrQECM8b2-Lwtzv2FtdHwgUpFbOyTQVRpiI3pbzD2ejPRwmEAeRIaCPUUy4ufWjj5yph0TIaAKoTk7vAUg5OuRP_j5_g.jpg",
+        "url": "https://cdn5.telesco.pe/file/W5u7INTxOAsmt1e1dMfeCT0LO8wGQQv5Mp_t_AFmwaflE2MHLDVBHHbIFpNEc8K0lbDjEn7-eXqWg3PweGSfd61EMr_owkpiS27JJy8j2AlRMVDJ9oGMlkKTf2yHwotD74GH-kR3yq-8cdz4oWnsjfAVDxS4hAi-M4ryAWmNaF6jTlIACzblPbJGxl9Jaq2AyEb6vilgDvncclZ4XmPwwCh73RQ1EZvgyazpP7HzrUSXErT9cbtHL9713ScvcYxtaPEMX-Ypb1lLNvVBjZRhqVNHylIn49Ef8G2sM4exCXWqVkG-OchI27vFbDKTeM-ZSSvYBUJl8SeYNcQTTCSXFA.jpg",
         "ratio": null,
         "post_url": "https://t.me/mark014blog/1097"
       }

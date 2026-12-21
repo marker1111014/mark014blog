@@ -7,14 +7,14 @@
 可能是網路上的免費資源
 也可能只是單純的感悟、發牢騷</description>
   <language>zh-Hant</language>
-  <lastBuildDate>Mon, 21 Dec 2026 02:37:07 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:40:50 +0000</lastBuildDate>
   <atom:link href="https://blog.markfile.dpdns.org/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>帮植物更卖力地“吃掉”二氧化碳：谷歌 Gemini 4 改造细菌固碳酶，最快提速 1.37 倍</title>
     <link>https://blog.markfile.dpdns.org/?post=1137</link>
     <guid isPermaLink="false">mark014blog-1137</guid>
     <pubDate>Fri, 18 Dec 2026 07:14:23 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn4.telesco.pe/file/h69dm67V1Dy-5DdNxXfkJBa2f82p24kTl2H3CdV-MCoT9_03XtVd_i4SCTxWb4ci8Si1j--UUqTVSuR2z4NnApH7_tv4kyguwIl26-EoItV_CoaPnZ943AKfAbbYcNX5HIwTCqmRVMlbBHIvXDmB0otIxE1jA0DPtjDG6_g8X6rGJwrq33OXrK6wFrHgFpcd6jSofG0p3PrTbSHTFUQuueX7Gb6npQHpgu6hnZ-GI7F0dsJnbD4r7Y3YJF5pr_YHj1_vZ-ajLjVf8daEVMmDcf1CIk00wz_HtoEEXDWGav5JBe9BXXtMr-tNitp0eLFOafN7IPzkGCQ_BGaTHJhTkg.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn4.telesco.pe/file/A1ca7ZB_U8len0gkaG79GjxMPeS3znltp6exHk9EJ8V54ih_XB5TofyTOQ-uAkB2YK3fKQMZi3ufn784SiVsdvmtWhoyNMPNCqm-N1O0PVi-0VXdKmVXs94touzqczlO9sYs-j2_1Foahf0cyxechydZXTfJ0ZdVYauNcLLTdOcJpHDP7saui6hihlYFIu0B0KBl0PajHnU9B0nwm77CriqC0qd_6XScx_JR9HuARXMkKi1l-ZElX4mEGueaTqH4nYyiKmcWpT4OxSfH2LgwpzEltapFaHUloQelXvByRE9A9yqpuiZojN3RuFxGpGYfXzpDHg2z5F7NI3SRzw4iKA.jpg" alt="photo"></p>
 <div><a href="https://www.ithome.com/1/042/517.htm" target="_blank" rel="noopener noreferrer"><b><u>帮植物更卖力地“吃掉”二氧化碳：谷歌 Gemini 4 改造细菌固碳酶，最快提速 1.37 倍</u></b></a><br><br>IT之家 12 月 16 日消息，谷歌 DeepMind 昨日（12 月 15 日）发布 Gemini 4 的科研应用成果。研究人员通过智能体平台 Google Antigravity 调用 Gemini 4，已在量子物理、蛋白质结构预测、酶设计和开源仿真软件等领域取得进展。<br><br>在量子物理方面，斯坦福大学教授 Patrick Hayden 借助 Gemini 完成证明，并用 Lean 4 做了形式化验证。结果首次表明，三维空间中的被动量子存储在数学上可行。该成果目前以预印本形式发布，尚未经过同行评审。<br><br><a href="https://player.bilibili.com/player.html?bvid=BV1FrUGzCES5&amp;amp;autoplay=0&amp;amp;page=1" target="_blank" rel="noopener noreferrer">iframe (External Player - 哔哩哔哩嵌入式外链播放器)</a><br><br>在蛋白质结构预测方面，Gemini 智能体集群对 15 个 CASP17 靶标做了测试，并配合 AlphaFold 3 使用。平均 TM-score 从 0.66 升至 0.84，接近实验精度的靶标从 5 个增至 10 个。<br><br><a href="https://player.bilibili.com/player.html?bvid=BV1FrUGzCEMf&amp;amp;autoplay=0&amp;amp;page=1" target="_blank" rel="noopener noreferrer">iframe (External Player - 哔哩哔哩嵌入式外链播放器)</a><br><br>在酶设计方面，团队设计并实验测试了 800 多种酶。团队设计了红螺菌（R. rubrum）细菌 Rubisco 的改造版本。<b>约 300 个设计中，大约三分之一转化二氧化碳的速度超过天然酶，最高快 1.37 倍。</b>初步测量显示特异性保持不变。官方强调，这只是早期进展，距离提升作物产量还有很大差距。<br><br>在开源仿真软件方面，Gemini 加速了引用量最高的 10 个仿真引擎中的 9 个。目前已有 63 个拉取请求合并到 CP2K、GROMACS、LAMMPS 等项目中。平均运行时间最多缩短 54%，个别案例最多缩短 96%。如果全部工作都被合并并采用，<b>相当于每年多出一台全职运行的中型国家级超算，也就是数十亿 CPU 核时的额外科研算力。</b><br><br>目前已有超过 10,000 名学术和非营利机构的研究人员，通过免费试点使用 Antigravity，覆盖 100 多个国家和地区。申请总量约 50,000 份。</div>]]></description>
   </item>
   <item>
@@ -22,7 +22,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1136</link>
     <guid isPermaLink="false">mark014blog-1136</guid>
     <pubDate>Thu, 17 Dec 2026 10:12:00 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/X5oR9kj4QWhsst0KZ7HOKWKijm0nF527o_MJAYaoJDB3sft68qvRX-44wylBcB3XHNeK9RPxMIrzu6NFWG-jj8ytXEklBjpep5RCXr5zJ1AfbkmOAHg9mD4oVHROviTh3sPhNiGgUHrGiZXTF-oCano9durONpAmTllr-_-mrWfwIw71cgN35fPGc8QmaOpIiOJJnHSNCbvY513MERkdTzZ2ma3w992IqpjCQ21XsoTOO0aL_TO7_W75TXWavjnBUdBkw5KVlPgrhdSNZK9a7szEijUDYcpV-xaXwGUonHLIy74omKT9MR97JvXoSYICHrkCto_fI2fR7duf__Yd3A.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/AocPLI9Ev2grRjwall-6DFpKd2LonXgON8hbZYKMtV_H9L07R6nLdmzJAzdasguGS4k5FkX4Wes_Wu_t8Vj3xFDjqsbqQiDG9WV1AnV4HPHQcsWYKBE0m4rgGjz5Dv181FZjHWA9W_ipaCYC6KEUELgiG4_T1lHDoQI17pvfvr89RklaaAw2lb0RCyTGZDlKfjGbHHsqBd81WVBLcchER-JckT6Unud3J49pGWd0-m5zDqOAS5uvOXFod1JRyQ0YXETOVXRP-F55diiOzDSRhG-bTeeG1iXYAskVSf19XTtpnlRgXymQfaBz8-iaTctWmCnHZOxn3L7AwFH4U8d3Iw.jpg" alt="photo"></p>
 <div>lnx 要放在分子<br>放分母再根據羅必達法則去微分的話會是個無限迴圈<br>(lnx)^-1 微分變 -(lnx)^-2 * (lnx)' 再微分又會是一坨 lnx</div>]]></description>
   </item>
   <item>
@@ -45,7 +45,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1133</link>
     <guid isPermaLink="false">mark014blog-1133</guid>
     <pubDate>Tue, 15 Dec 2026 10:21:32 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/XMYzKRyz0gWTO1tDovsXNPvFBI0arBBthNCMUC-Q8sAQtr5AYUczBbBJVduAbf9CRYlIhas2P2vWKAHGzQIzhgAgeMNXg8n3gaCpDT7_d8yaVaLgn-0tRL4UkcwzuwX8bkgifRkELGaLOCNBV7iwJc7ZgmmWM7LuSFuAoUoasx5XDZNFMzUwc6krfADoMBc4g6HmMKAu7m4--VSfaHCG1o1SutIH_IQRtmGBNlod3VNvaG4EKWf093mgV4O3FytPlnKqtrvM6NJM4qrijQADuyi1JNGBLbrbla96XUc6Mh37gcc34EK3hAoVjD6VTzxd99QeUO5sPb7aJxT8oRe58Q.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/iK-E45YAjUaFP0Vf1qEkeEMntREmaWaa1ug8zC6iYgaByMhGRknWHIiYe3RiWozd02wA2gVAqgsaioKmOhKhwnqkqiNQ0-F67YoUlZx9zmJSVr1Kgk9xx7LCefsWhJCBV9BOFgpKNlk3dtIU6K4IKzuy7ine5XjKfRy8CAJxpePLmEabhgF_IpHu46RvMtwhvjNNHXfTyHqaF-Pjh80edIbrhd-9K7YGZhivjywKCz8pXPjVILO0As4omUqZUiImbBimgPPhU6z_jAh5sOlxPc-IHQ6pP0v-DeD_Dz6Fy6gUtbloiR4-4gZUDajyBohtfZ8GTSRekSikdK4MMKcNbQ.jpg" alt="photo"></p>
 <div>什麼叫 Line bot 主動傳訊息的額度只有200則<br>而且放在群組內的話，額度會根據人數乘以訊息數來扣除<br>Line 你贏了，真是貪貪又婪婪啊</div>]]></description>
   </item>
   <item>
@@ -74,7 +74,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1128</link>
     <guid isPermaLink="false">mark014blog-1128</guid>
     <pubDate>Fri, 11 Dec 2026 14:34:46 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/PefTIe5hb8GK0xIUvkxQOSGFqubITWfodkCJUClPYss8KXu9htc1AzteS2OzqYYhcCaPpsUPiv6hQ0XOvVT3DnhTgrJ3-kCrGHAgEeQ2MGaC7DHWToDlc7GDK8pt6nca09xnUASw3Gwnfv3magFsdp_BlKTmZ65BEcwdxruMvw3KhxSJNVWjWWInx4wTdLr7NPsarj92yFTZPb5uqeF4khLRw5baquaIhJq1swvff5yRO_k7NaCjZUiwUY2XEQJtWQJwWQVSpDcPOQU5IqcwmG1Sqs7jTejSKfw47CrP8iqFwitC_0c2oTvcXm75T-kLROJH0Nl7i3lDAy5S1Jw7ZQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/qKfdcim1tf79Rd0SVWI8-8lzXSL11W8FWv63_8-2ShkvfvDARv96flqriXJKaXHKDU7YLCpT-4dkujom0J4jUsvf5XhERysNoXtQsS-Ebfeghj1ImIMVb3do84jsp6M9nEWrIMAU3F6XSAGe0fA0VH0iSuGmvZmKwcO5bN6SPhkPyOCfducw2Zc11XO-XyJRM68VL39vDdrpsYycvgJ69Ta8Gfp80Yu_byjS46oDSC7ncwmABz2m2XjZyLtoqzMRFEbrhadd9yLIy1r50l_ZBhdNPS8ABvyr--FUNgKKY852DQ82PYVGWqbaOX4u846eiO95zFW1kKNEwH_sGO8eag.jpg" alt="photo"></p>
 <div>出神入化 （驚天魔盜團）<br><br>太好看了，十分推薦<br>聽說續集2,3不太行</div>]]></description>
   </item>
   <item>
@@ -82,7 +82,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1127</link>
     <guid isPermaLink="false">mark014blog-1127</guid>
     <pubDate>Fri, 11 Dec 2026 02:12:18 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/JSmqEq-RDua7G6x257blolHYeGY4RMDSclyq_0jCSy_bPqYo0sXnkTHv4yZzZXGqk84t1xBIiXtnSWHE4Lpw6MAxPsvczjvubza_nfrqcGsrRllDz2mD-UUGIn5uQFWcTITqze_RReU2NnODEm__AfuqT4rSgnj927UgO_gFJyzgdhhiGhVXCNlGPK0dQW5ZiheMjRr7-Dn_v5z6HVpKt60t693DFhLQywZW5HVs2ZLPXleWihabyxT7N8aWQi-E_m5xSwFA2bi9XU2NwjdXP-E20P1eaP6yEuL4JZ-a4_bQH8HsiKEf1MQwXf9Pk67avSJOwDwgjoZDvWJgikvVyA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/ezpTgY6Z_FtvEwq7PE9eVSJgMtRavKs0gP04Im9fzRAcxyIJl8w54hEIRylXLQiLOcTGeTs7dMS6hFT9KaInPUFZcXOyGPsywctsEEabjHMmK0VsB0pvstR0Lzuh-sxEdKzwZO0-hfDczKgPakkGiV7fySzhZ4oyuzzYAQD6BiZjzQQXh8u9YKPrrtWmeyP2WWxxGBzjq3Odbz_D_cY8jK20djUK0jAvp2lgqBLY6y96vnKTqCF0x8cxIvguzDlkKkbSBjjaKNwN7OIWj296r_kp8-DLTtAXHmlv92jzo1k1L4v3Ql81McqOVhYOwOdfmKypt_XRM7oXFocvrOOqCA.jpg" alt="photo"></p>
 <div>免安裝版的 Mega 雲端空間檔案下載器<br><br>能解決在網頁上下載但被卡進度的情況<br><br><a href="https://github.com/tonikelope/megabasterd" target="_blank" rel="noopener noreferrer">https://github.com/tonikelope/megabasterd</a></div>]]></description>
   </item>
   <item>
@@ -97,7 +97,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1125</link>
     <guid isPermaLink="false">mark014blog-1125</guid>
     <pubDate>Wed, 09 Dec 2026 13:56:26 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Qxb_Kn26D_DoEdqEadN960i4FwLYisaiDRiUWLzrgTQjHtjjI4r4Hs_hCw6TRz6oN4dk5QoybGGxFEd4LLmCVuYH0jvvUrK9BX6fqTTgCullnIX7L22A1C1080v2FtcIpPNnNhC9ERBsf4Te0PNAmAd4Awo8-juzPSpxkcXNice1RzjMQ6nOh9PqXHzYh0ldmxOFSmwFwjBTrDyVNQNz9AdaspTLlgdFmdJvTT5VumDpYF4ktdyiBCd4JtqAKNkepBaK0JICcysBdkiuPBBhUACn5tlRu9xf1dC8EWjLZOXwoIBzzZz3tQCotkHJbwzva1kCJNPNwa2Ye86Vk7exKw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/HEFaF1uDBzkIzfWN67Y1XeF02fYc03ZS2BcrJsozFrp71ImYlLwL6TH-m2D87ttcV0ZLrSyNjdnsjIr53FaZkxBTjO0nbFtLLmKriqqs1C_5_82BwFQN1HY50cNuSQIr97PSnfcRxCLxLSIDyOeYnTCpe0c310amZF3a6iDJBQl_0p4Nony0eMy9OVpoCJHIXGxBVuCFMBDim_P6F_X3p7q2EkMgS_7l3whX1LvP-vB2GPnBRkj_s3-ahluamAe0v06D8UxF7M9BNf81c20TLyYZRcRPWTnWQZrr7OcUL-KwfgzNKCJtw-Lvfg05aUOGP7Fr2uTNmR4IEGCIBUE7Jw.jpg" alt="photo"></p>
 <div>免費的多益刷題網站<br><br>題型豐富、聽力跟閱讀都有<br>但不知道為何註冊登入後介面是泰文的<br>完全找不到切換按鈕，明明介紹頁是有的<br>不過，詳解會是英文的，這點不用擔心<br><br><a href="https://www.eng-test.com/" target="_blank" rel="noopener noreferrer">https://www.eng-test.com/</a></div>]]></description>
   </item>
   <item>
@@ -105,7 +105,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1124</link>
     <guid isPermaLink="false">mark014blog-1124</guid>
     <pubDate>Wed, 09 Dec 2026 13:38:25 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/X6-B-XCjSzEZs4L0cAGRX2plMDCSyZ73j2UrlgbVCZp12o1M555MrB8D5aDLQjyhpsZOCIG8g60xJRkYz2biS4dzzLs3pBRXiJ2ft6Mmfj6onUq3--pRYKdpuOTseS0eMu6r-vEgSTd6FQcrw-OPmyf0dNi4KXh88liHv9Z-REAxVYeVJwoSdbaJeaUN1as_yHu78wP9Vcvoh7J9FxReO2udZG8nKI-S2jnGaIpuAw8Of5LlGbDay1omn3DWf_hKnqFnA1G0v_ImLAIDy4UHuivlD1r736ybUJJjG_FgSDWB9F48s1zsG9E8MvI54lIEVtOb1VBmClnS3fouVGdEXw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/C_SC5REcjaM8AzgIozNH-uI-FJ51Z4oGPnrdCA0QrfvNpG39u7wvsfv3vStqmQ8Ek1uNLGzVpvBN0AS_lhODco_D-0Efmz6K9qw_S218zj5j5_aiLYDaow5ChvxX2NcOZSuW00yWwuicIXwxfOX0N0blSVUn1dsAW88wXHQdnRQr4jo9-7wAMD8luFPnXLdkZ7sqJ7PeVwy2v5U1pvnmlLQCtAL4YlvnMunacRnRcJUoeMigrEeB2utjTmw2yYSTEclguqMeRRiqrDhOSQpSFs3c-OJoA-VjKWbZYAg6XmdU79MaMRb74w1Y2lv_Bsw5mKs76wkUslW3Eo2DKRuTAA.jpg" alt="photo"></p>
 <div>免費的數學 (還有其他學科) 學習網站<br><br>有些課程只能在英文版網站找到<br>但可以先在 <a href="http://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">www.khanacademy.org</a> 找到英文版<br>再把網址的 www 改成 zh，就能看到中文版了<br>以微積分為例：<br><a href="https://www.khanacademy.org/math/differential-calculus" target="_blank" rel="noopener noreferrer">https://www.khanacademy.org/math/differential-calculus</a><br><a href="https://zh.khanacademy.org/math/differential-calculus" target="_blank" rel="noopener noreferrer">https://zh.khanacademy.org/math/differential-calculus</a><br><br><a href="https://zh.khanacademy.org/" target="_blank" rel="noopener noreferrer">https://zh.khanacademy.org/</a></div>]]></description>
   </item>
   <item>
@@ -113,7 +113,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1123</link>
     <guid isPermaLink="false">mark014blog-1123</guid>
     <pubDate>Tue, 08 Dec 2026 10:49:24 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/lhW_p9cAeKnYy7pZ04PGQQTPdv4tQDWu7ooaqIder_oPEx4TICfyuxtOkcxwVbMKPnBxSuKkYNY29LasyaXiogTy-8nhZx0GJxyru1hEoT6BbpuHWteZEuE6a5G8YSYyeXNKjQx70pu7lrO3XjYuE9RdLeqbbaahKa0s5Mt9sPpLfLbDPpLHCO2v_VHNNymHTvPYbRyf6A5Qv5CfVk9VQEi2UVBObgf8FU55t6QlFrJ0BZLCr5tEGFdiYIhybgbwPf_ltvMVmt32ARriE7VoOUOP49BTD25hJFVZtHg_-H8LJmtchGQPJWK85uWDdGQPfbAmVcSqbZxKCjznCvwZcQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/tL0iq0YFx3-MaLXhi110vWKZNRM9kzZ18UVBCv-_YKItDiuHCr0fbZNudZqg0unxTU5Kxsm375Chlq8rcAo4gwmwF1BkMAew4fN_5kC_J74A0k3MJWdBLYqV4sKmf2oP2psvKhU6cki--Pdn2fJTI4Tm7m8UJN3fKUfR9n70eWALdXyHuszgqHxghOzsCzAgAKJXX_LK6UmmoC4FNI6h_oGVk3Uu8sCMyOu0uXNFS7aib-ozRRr5rlrgtaT3hD18A3WKovkxlfPoGMGEPd5wB6ppU0tM9MdKBqBEwpVx-DosSWFAG0VLfsCb_MFubWlwBY7uREqJj7yFgCe8pTfO2w.jpg" alt="photo"></p>
 <div>效果不錯</div>]]></description>
   </item>
   <item>
@@ -121,7 +121,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1122</link>
     <guid isPermaLink="false">mark014blog-1122</guid>
     <pubDate>Tue, 08 Dec 2026 10:49:00 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Hd_G7PkDV0-QslkTt03mjIjcJZJmt2O_a9GMPJE3V0E6VEvhrkyTfqhRdcAswgaLZ7Zds4NQSzRJNX_CpFH6t9NVlgQhuZ4MbP-4jPVBEo7OK8OlEyANpm40ymVmFqac3DDapc-2oXk5h71l4kKdFIDssHXeBHn5DNUZbXw-J0BvgqSgSnRUW-aW9MKjSBFSGfUyW0FuXaJf1iL6CEVljddPX6JAXV8I9NSZ7jLyBHtFeHRZI1874nABXxP4MyYYjHzxI6pf9ARY2FoJJn1Dck-RFxu81HgoLVWY1CBkcnE9vk73HCbqlf2LNUV8peJqwzJu8qrvXVlcHPeEfEKfhA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/MbwyhCd7k3J-KCLfXsvo9OqgYwfxKvsNbocVDuZFTIy6Z3Mr7lfYIC9L8WpXuzTHDZP9BSemv-jdsU7qq7bBUFx6fm4kQC4W5N5hTaw0CaENyvQTItN067xUBHVBMuXq9nR9WVosP94bLH4jKNn52er27_Czrma5Hb8hpB_pp0kmSIa8oNCy6TPsADZimacs20Qr4K0cMMY0jRsAYKUsqiU4ZBeZ9xgfBvSSYVnnA7o_xAz_qNM6L6rEwtPMwAtvvulhpFZRoG2SJRnNqDcEbIDWDZKHOSNtQuJrLS6XPfcq9BbLmNMN3x_E1uRz4xQf9jT8iE17dEG-DR5zzFOzcw.jpg" alt="photo"></p>
 <div>上架 Chrome 商店啦 <a href="https://chromewebstore.google.com/detail/sponsorskippernet/cecpbeibjcpokpganffkkjbmbbipdieg" target="_blank" rel="noopener noreferrer">Link</a><br><br>上架 Chrome 商店居然要交 5$ 保护费<br>(╯= w=）╯︵ ┻━┻</div>]]></description>
   </item>
   <item>
@@ -145,7 +145,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1119</link>
     <guid isPermaLink="false">mark014blog-1119</guid>
     <pubDate>Sun, 06 Dec 2026 15:05:22 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/srFkuGYmRFD8b18CFPSdLxMveXVnGp8RGa7P-caHajVf2_r6yQybX0TcOljDQamf34c8n8Cnfx-umQ1Yo99zX7Yn7G2RSBMEV9EcGRkrZ8y9jBd5G8U7r40UgPFMJlu2qfIjPlN0xfwGoA6m8oduFGifz_saJZiD9YU7I6Sg9UNBOl8IxzxR4wZM_qRFLEiVArFgi3CO3FhLHLPrDVFRiAM0jcuKi46pnlfkKJcANI7ys0mvtmOydjBST-qjduEQmw0trMxqSyviEMsAwTHlgvhz5Xds07GrzyYbcJPByBIhY0U-5PxVHnrKLiAkFgzL7p2u6_D_LzO4uVAyRR9G4g.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/TnbBm3JmX3ZzK6qzNgpn13jxSrULk2maUm6nnHr68CmkBbagVIM_b1krGoHIvioH-_ZcjU4PkFF3BWX6L375SzAWWVmjnUpH7d0hH_KkHSxcQR0AfyqlGQ4etvjdrsSWRE3vO0dq-V_hUJjxzT6WtFa5XJdRyFebYu4qRrLUfbU8dMaFtcks0Y6vcwJbPqHu8j4US3-gWt4ETVjo3En_6-QgqJHj-u_ge-Ucl8r2SCyh-4BgtQdedd1h0Hep8Ckq4O-tiUTrMCua_Ah_VIaIKnjBC1RUHIm6rtegjKyA6PNRN0_rHjoQg10xj1KIY3Ek56LM7sU-ckzxqc1a4fEexQ.jpg" alt="photo"></p>
 <div><b># SponsorSkipperNet</b><br><br>SponsorSkipperNet 是一个 Chrome 插件 &amp; 一个基于 SenseVoice Encoder 在数千小时的，中英文混合的社区标注数据上训练的时间片段定位模型<br><br>它可以从音频中定位以下五种类型的片段，并在视频时间轴中标记：片头，片尾，口播广告，自我推广，互动提醒<br><br>模型目前有两个版本，v1 与 v1-full。其中 v1-full 是原始模型，v1 是从 v1-full 中蒸馏出的轻量级版本<br><br><b>Chrome 插件主要面向 Youtube 开发</b>，但是得益于我们使用模型来识别片段，我们只需要有视频的音频就可以正常工作，于是插件并没有绑定某个网站，而是做了一套启发式扫描音频和视频进度条的东西，这样一来，对于大部分使用 &lt;video&gt; &lt;audio&gt; 播放音视频的流媒体网站都能正常使用了～<br><br><b>当然，对于某些较为严格的大陆流媒体网站（例如优酷，BiliBili），即使也许确实碰巧能够正常使用，大家也千万不要去使用，以避免碰到相关法律问题和账号风控问题🥹</b><br><br>出于合规考虑，对于网站开发者，如果确实不想有人在自己的网站上使用此插件，可以声明一个全局变量（具体见项目内相关描述），来让插件拒绝在你的网站上被启用，或在启用前显示风险提示<br><br><a href="https://github.com/std-microblock/SponsorSkipperNet" target="_blank" rel="noopener noreferrer">https://github.com/std-microblock/SponsorSkipperNet</a></div>]]></description>
   </item>
   <item>
@@ -153,7 +153,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1118</link>
     <guid isPermaLink="false">mark014blog-1118</guid>
     <pubDate>Sun, 06 Dec 2026 14:23:37 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/PUb8SeXX8mJHoN1ZVUq7QdINXnI4HbO-4qQtOIRHZh50sXW0RO1vEeoqMt29dxNHTfDFy8Vl1ZpwrBi09BiPJM1-ZXe6QN1rmH3EqoiEr6_j88mjkTHUBbwfWMqy9l2H-8h216GKCKHl7pju4Xo5HW7VxuX4oyD2EyjrMRubSEmVtMts0bEwFOaWFJs9cxI3-QQukn5WylPiaVbs6ljI8DT1H6tIalOsEJgn_AKbgqg8WsKymx980Mzjvz3sU8y7OKqayyti3cR7LxMxUA2lLl5N-j4UeyenktfUzwTRY0eGErkOedqvWCH_8FMwYcPMtlnk1rS_bTHnz7g9m12nIw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/WOoy8cWDO_ZyS1LmWO2XZsOHPU3PorIj2zSGMyOs1u0VI1aNuWbPSL9cb4QngTi2R4OB2E0HJwbMj2c6h-Ppv4XxnKOl4MKxLMlD_XkKZfpczQ7HYTXvEcuj7FPKNYWBltFOs_sqSdWKABvKjHO_h4e88QSbqXjopwi6YnF451gJjgLsdbvLRQ23smlejFJlFCoJojnYmNljnFnAfDBddDMZ3gEX9-0lb5pqPHSG4a5K3hWBdYH848yclPNAcC3lFe7ZQ1FiY0-8qzXLlc6jK8mRhW45xanEiedLn2WBM5SuntTM5bDr1PPoE-OwOuDiU7djwsqbvLMG8vo9gSh6Jg.jpg" alt="photo"></p>
 <div>Florence<br><br>還不錯，體感30分鐘內就能玩完<br>故事沒什麼非常讓人驚喜的點<br>但能明顯感覺到那精心設計過的遊玩方式<br><br><a href="https://store.steampowered.com/app/1102130/Florence/?l=tchinese" target="_blank" rel="noopener noreferrer">https://store.steampowered.com/app/1102130/Florence/?l=tchinese</a></div>]]></description>
   </item>
   <item>
@@ -176,7 +176,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1115</link>
     <guid isPermaLink="false">mark014blog-1115</guid>
     <pubDate>Sun, 06 Dec 2026 03:26:20 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/SbvpvwHJAkCQMCLIeX0slD1w7u-FjzHsn2tt_QPnWv7t6-6abUcJb7OcrVq_gAHBfe_7EIDzoEYMCusOQBTa8mR7Bi9EDHXDB9Bk4WWV_-OFMmlM48vpB8pLmydAEBUK3J6X8jWOiPlnK5XDjGPztCix_eMA3oAGXrpYyyImHE9XydPf8DthoO-W9zkOjLHfe16C_HcXjw9jOdRlj7d19lO-IjoaBfIwA2c8x3_fQWBTYLJFn2d4ODVbbwd_8i6sRacrFJz3LNdeKZrNNmhT6maKFX1Pr6Sf1Up8FdcXsgdnwe5kFmQrGE44Ebjk-1Vf3YGoF6_r_N8mO1Q1g5Qzcw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Xi-b4RyHb7vhZaZY2fWqpf9ZZf7SllDB7DwV3C6tKSAC1qw1FnKceHDTb-_wZASB128BAJR_G5F1BfXwR76LAjvffzdfDd0skBrfhc8CWWeZi5NxHUo8V-bHt4R4T6OLkkpE8JFLWCMBpOof6gA0oYmiFx14WQsrCokCejNoJrGNzC8Bu33L51QX_glwhwLw3lkosghFko3bfdX3MhG0qDl4ToTd9ppKUGL6V3e6omNnzrYdzJxfqHKsBObqFmH50FlOsWUgIBivhN0MoAZozrWNF6PAt89MKiITliGMgJhrvNp3znyjAawyZhISv8peYirvzwJ2eYi4b8pk0qLn9A.jpg" alt="photo"></p>
 <div>用氣炸鍋炸的青椒跟香菇<br>這樣就不用到外面買了，又貴量又少<br>也沒多少步驟，甚至不需要用到刀<br>青椒蒂頭按下去就能拿出來<br>用水往裡沖讓種子掉出來<br>香菇把菇傘跟菇柄撕分開<br>都裹一遍油，放進預熱好的氣炸鍋<br>185度C、7分鐘就能吃了</div>]]></description>
   </item>
   <item>
@@ -184,7 +184,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1114</link>
     <guid isPermaLink="false">mark014blog-1114</guid>
     <pubDate>Sat, 05 Dec 2026 14:01:09 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/kp2MDwef2qIc4PX6qQOOkXwREVTmoZ_i2AAcSWKRZWj3-3M9CRW5Ef1KlzU2GfMZdsSfdVq-lHUTgKoA6JiCrg9sAbRbXSyj80bWbgitGM6hd2ND27HLEhAB104fuyDUen3s2OL_0whV-MMZTyVaco2F4Y6KEKOWSrJSLOm_cZbdTnAl6bnX82MLBOvHG06Vy5UdvPYV2PHyyXabisFRXciCsKXDAClUu5fEFUUU9Fr9fuv-nXcaqj5GJpAd5wcYD7QU_Rpv9Bg0f0zn4iPIf4WlGkuJwOzUuS-Mvd8EjtIZU-6ivWxdKUdqvOVbMlQFNqIH3bn4vFZdl2_97WpEeg.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/AP0wcy0dLlZ6e8tAWNgCwyQHVlDBN7N8mA3_hfYlHFntZDVbPkvaO-ojTa78xLer9m-EihLqPKObI8vO3r8vsWrsn-psT5e9BHs5N7PR8nJK29Ymcb6jtixzpE94KHJ-5Nwc8cvIXkzILk4dgjhFTZNRg26efiqSRj7fetvVYSEuHdeNp2dSqj8WJkEg9GNVroxYGUm-e2865VebiBFAO6_BM6Ix0m-ZpFv76ELkIa5mpaPe59eDo6oMxpP_VHxvHLlnLWshp3bu9F_4VpTYlYqglQJAJzVtMPFmBXothqr5Kmf9Ih7zJDNQKZGpeEeVL7EqEDZsAf3Q7ybXNaf3UA.jpg" alt="photo"></p>
 <div><a href="https://x.com/dustinbrett/status/2128633714238455883" target="_blank" rel="noopener noreferrer">https://x.com/dustinbrett/status/2128633714238455883</a></div>]]></description>
   </item>
   <item>
@@ -199,7 +199,7 @@
     <link>https://blog.markfile.dpdns.org/?post=1112</link>
     <guid isPermaLink="false">mark014blog-1112</guid>
     <pubDate>Sat, 05 Dec 2026 01:33:55 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/abT66MOG8Mb7vhFd4-AG8BrENDzG81OMPLcplJTwEhtZqWmPRaDelcf3rs8GLiKmBambylwHBW_UbE92B-5XOzmN67Mv4FrerRvGfjzocPA6TkCVSzAzSi3wEARnCeN6-6SzlZfRcvduf6TiygjnloI7SmJfZNIK3vqCT1aYr7hgI_03XGOBp4dG0EyIrR72COXmoCJKFimeqIfhChr2B57Byf2_sJBU1Y_xVRzvkX0E1B5F1adYDtIsLd9eDTyCj7qRgwcywLSxNf6abAnQav2jtowEXyO6p3tbymanz3Un1osS8UC4YyfYduaYr8k2Dw02azdU0Pz1XZRo7otrBA.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/YM1njjHUhVZDO0LnjxGjNZ9HtCEUde2t5Cs4GrXI2fc73LmZ9ZZYh2-uVMZcywNctgCLiDMZBKHFJ_FX1KlAewDpLOfJ7YXeuXAvgIqbp0QkoDrv2IyWvKC_sHb8fQ3y21wuQbDVLWa36SGQ8kCGcd5-mLkYNPyvFZ8gxqc4OTJEHCqHPVLciDRsRoPrX4XlJFz-uCg4WhrkE_Ydya8DmmP_CqXGgoSUfJFs_MGHGTFApXE_Zh9try5EEBd2SYVVX-QLx_lhNLDAa8HXH3YYiFvLcw2MPyep3oSI66YfXXoOHb-2L8hXWEyw99WBGpqCKuDqnOqTHcUJqcuc7QyDIw.jpg" alt="photo"></p>
 <div>額度要逃走了<br><br>更：<br>Claude模型的額度消耗量也太高<br>沒了幾句就0%了</div>]]></description>
   </item>
   <item>
@@ -219,7 +219,7 @@ Instead of buying an…</blockquote>]]></description>
     <link>https://blog.markfile.dpdns.org/?post=1110</link>
     <guid isPermaLink="false">mark014blog-1110</guid>
     <pubDate>Fri, 04 Dec 2026 23:48:43 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/ORdeBFb5woxyK5Kq0GLxBeYPPXPI4J7CZ6KCjv0EYimtAJcP4rD4guOYVrsE5Pl-iGtYWU4KUzQdLsF4qR3Q2tbdRKzfmqKapmhIQTBztWTrCHIDxc2gLYdIBx3NWI8o3JjBGCSojqc2p1px9D7j_gLlgmN9_k6AlcUXnoXGKxoYXv322ffH_WyD2p8DHuNpJVbWdaRRzQqMuSG1Jqyq6dKlg-wIUXP0im2u9Yz0k_XUEDCVOiKJqWNrG0FzWqep0-JJz4b-R2Ns4zn1VMqeqwUsEHfST3sWvQUck7kH2Mw8HkRsU_FDycWRJGVUSjEBypYSnCvMhI6WsBev0uJbFQ.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/kiMkUHg7HWj1KdA_s1bwVqpJ_nYjdouCUWTgYgF050umJME036K8c4oRJ9sV9RDg7zEMPfGfvsnjnYqZSQE_CmjnS_JvknzjZVnOtFH-4DffXssE3fT2cLVyXJhhQ-rhzS_pAjPUvfWTZLp3zcLmQuDkkicTmq6gaM-1ckRZNaPzQ0lA9wqY3v3uh_Rzde-2d94l-bzmUVb_Zf-dI-hMKf91YUox8_hWa3I72ZieHqV46qFoQ3LtW6pTFJ2lb1lUU_iNGXmVOLwfOIEoN6shID59iv-Jj6V2AmM42oE0e6idY4y4pyeS0o_MttBNG2dT_XAAeGON-G-R-QGlpR3BIA.jpg" alt="photo"></p>
 <div>B站廣告自動跳過插件項目宣布停止維護<br><br><a href="https://github.com/hanydd/BilibiliSponsorBlock" target="_blank" rel="noopener noreferrer">https://github.com/hanydd/BilibiliSponsorBlock</a></div>]]></description>
   </item>
   <item>
@@ -276,7 +276,7 @@ Instead of buying an…</blockquote>]]></description>
     <link>https://blog.markfile.dpdns.org/?post=1102</link>
     <guid isPermaLink="false">mark014blog-1102</guid>
     <pubDate>Tue, 01 Dec 2026 16:25:19 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/XzM0JTLUaB9MREUdKIjdR_eu8JFgeS9-ukQi7O47Nw3JcewAswh5dd-chOEtaEh_iV28-iqBCSLFbpwnN3mLhODXM4BTwOt77bkJMgDL4HUmkMAJY9LKD4DS-PAypcfzSBG-XGe76hUuoBr_JOsL-PoBBHv7MI3nSlXqh-VrWOBPU6sLiZxcjifUC8YfpdDw23X_198_DZ48O0a0__EJMMdzSgYqF8nue7NQrU4tGetPEOnHoTSxNqC85Hhxamlh69GjTgrLGK78Pa_lzTj3E-84YThIPTpHne-Ges23r39Ww8SIxcnIX8VDQjMRSD0hSMSpCofTOTxFXlT4goxIdw.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Zcusdhs7B35ES0-A1Ugje95SFTjI4C7m80GYZSz8BbZ692EIjO3fkfRSz9qLjdv_n1EOSbsWbFj2n0fOxoHMXIdgLL-Q-al3_-XYr17BHTLl5fGttqwMHWCsbbk6VRSRedMCg3fS0iO5o7OsWNyMhuNNHlXOByGFD3MuNkNTeHN1s2pHJ-6TxiZE49EJqMR5sQUkXtXGT7TCix6v51IlEn-7VFGFE1Ha5tdTePMkOKN-duHEAjcarbBS0uY50EED0vBbAorWxQ2GHnPr7DUaBagGt1jm8Rkh4qENfR4azv-mg3L-vxJJb7xOp7efrLF2gEFU_sUBdIjRkRCSAkMquQ.jpg" alt="photo"></p>
 <div>Groq 免費方案調降了 API 的速率限制<br>RPM : 30 &gt; 10<br>RPD : 1000 &gt; 100<br><br>縮水程度挺嚴重的<br>我影片字幕跟課程內容總結目前都是靠這家<br>不知道到還有沒有其他比較良心的</div>]]></description>
   </item>
   <item>
@@ -327,7 +327,7 @@ Chapters:
     <link>https://blog.markfile.dpdns.org/?post=1097</link>
     <guid isPermaLink="false">mark014blog-1097</guid>
     <pubDate>Tue, 01 Dec 2026 03:29:29 +0000</pubDate>
-    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/Gu9Sgd_4icnU-TXQTiUMy22uuNrQcd7nhdO-WeDa3OduS8LpM14njupT-yDdLqhaMT8EbBgjDoaskSKYH4XbY-pdp5Oujs-liGyPP6mgYBjNdq7Zo34Yh16NgTW3LVpoq5JpZhejPhIBWWVkEr1mDhACB9FD_SgEVlaNqtkwAO20_RP_xeJUTpLt_VZ8T05Ibv9dg1Im_-Vb9DH9zyg7WEgF5bLWmTgzE8QYimVkDRR6sQppz-rWat2S_QzrQECM8b2-Lwtzv2FtdHwgUpFbOyTQVRpiI3pbzD2ejPRwmEAeRIaCPUUy4ufWjj5yph0TIaAKoTk7vAUg5OuRP_j5_g.jpg" alt="photo"></p>
+    <description><![CDATA[<p><img src="https://cdn5.telesco.pe/file/W5u7INTxOAsmt1e1dMfeCT0LO8wGQQv5Mp_t_AFmwaflE2MHLDVBHHbIFpNEc8K0lbDjEn7-eXqWg3PweGSfd61EMr_owkpiS27JJy8j2AlRMVDJ9oGMlkKTf2yHwotD74GH-kR3yq-8cdz4oWnsjfAVDxS4hAi-M4ryAWmNaF6jTlIACzblPbJGxl9Jaq2AyEb6vilgDvncclZ4XmPwwCh73RQ1EZvgyazpP7HzrUSXErT9cbtHL9713ScvcYxtaPEMX-Ypb1lLNvVBjZRhqVNHylIn49Ef8G2sM4exCXWqVkG-OchI27vFbDKTeM-ZSSvYBUJl8SeYNcQTTCSXFA.jpg" alt="photo"></p>
 <div>Linux 上的現代化 email 客戶端<br><br>有點像我在 Windows 上一直在用的 twobird<br><br><a href="https://aerion.3df.io/" target="_blank" rel="noopener noreferrer">https://aerion.3df.io/</a></div>]]></description>
   </item>
 </channel>
