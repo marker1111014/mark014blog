@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/Ph_k35vMDoowWP-PuLzRl5DItvJupFam26rjjLE1IldJtdAf8n5l8EX0YLTPTwTP2RmBz5RVicERpgd8c1LG31s_KOknatOVh5VDj2jA7sdK3NCnmRkjtiRldaMjuqSLC-Qxfeu2LpNZYGKrvBI8IysKhsspU_VE9OIeCB_M2_GdhEbwanUQdOIMi-KDFTRZoh4AA3bZpq-x9Ezl6TisjNZM9EbFNWj9kb6CSO2mh5G5z0A88oH3zhvPgPhlF1UF3MihvRdRf5LOkRUYfxyrEiwQ2MtGDJPut9blDadPuz7Q0AtJqZ39gTAj_HCvt-PZ_aCYpRPLzJXzQergNpxdsw.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/F857CPQLJWOJYtNl7-5A4O9YMyyDaqCn5qMx_kSvA_0xwN8qyCXCBJfSkNNdYL4Ph4TgddTeM2aERgIZtMIEDgcm9q1wXr2MDpeAfmRKnMg1RuxjX3ENuOI0jJf4Xybzhomg5V7PIuPxGt1BJHGxhuSQ4QC-Y_lZNqUJ4gZv8cm7iM3YrFiRv4bFFy5aME3VNibQXt4zgUEaaGhTNvo8Afu6zpG86OEKYGQHax0kxu5b_m2zWYJdjdthShRrWfIpMgWNzzwswgoqYwHagjaBa39Eov4k3fiObcfIT308qax3oNc6SnD99_HG4xBAUE8mly15ODMd8lJGC8ozDnfPlA.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "80",
-    "photos": "542",
+    "photos": "544",
     "videos": "11",
     "files": "4",
-    "links": "746"
+    "links": "747"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-31T11:51:47.569997+08:00",
+  "last_synced_at": "2026-12-31T19:50:35.102761+08:00",
   "stats": {
-    "total_posts": 1031,
-    "total_photos": 531,
+    "total_posts": 1034,
+    "total_photos": 532,
     "total_videos": 13,
-    "total_with_links": 672,
-    "total_forwarded": 326,
+    "total_with_links": 673,
+    "total_forwarded": 327,
     "earliest_date": "2025-05-03",
-    "latest_date": "2026-12-30"
+    "latest_date": "2026-12-31"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 55
+      "count": 58
     },
     {
       "month": "2026-11",
@@ -212,6 +212,10 @@
       "count": 1
     },
     {
+      "tag": "2069CTXV",
+      "count": 1
+    },
+    {
       "tag": "6AG531KW",
       "count": 1
     },
@@ -261,10 +265,6 @@
     },
     {
       "tag": "Idle",
-      "count": 1
-    },
-    {
-      "tag": "M4QX53FR",
       "count": 1
     }
   ]
