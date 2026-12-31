@@ -3,31 +3,31 @@
   "title": "Mark's Blog",
   "username": "@mark014blog",
   "url": "https://t.me/mark014blog",
-  "avatar_url": "https://cdn5.telesco.pe/file/F857CPQLJWOJYtNl7-5A4O9YMyyDaqCn5qMx_kSvA_0xwN8qyCXCBJfSkNNdYL4Ph4TgddTeM2aERgIZtMIEDgcm9q1wXr2MDpeAfmRKnMg1RuxjX3ENuOI0jJf4Xybzhomg5V7PIuPxGt1BJHGxhuSQ4QC-Y_lZNqUJ4gZv8cm7iM3YrFiRv4bFFy5aME3VNibQXt4zgUEaaGhTNvo8Afu6zpG86OEKYGQHax0kxu5b_m2zWYJdjdthShRrWfIpMgWNzzwswgoqYwHagjaBa39Eov4k3fiObcfIT308qax3oNc6SnD99_HG4xBAUE8mly15ODMd8lJGC8ozDnfPlA.jpg",
+  "avatar_url": "https://cdn5.telesco.pe/file/BgmOOSkIUajAuxQqfWwA2gU5XRpBOgVXup1XLWVCw3cytfyM1FAjBOk1z3STxtY12b7IR0aF8ngbW91m3WQi3y0xVs-Kv9eT6HUzjC-6fWd8ezywfJcco7_M0XrQzC1bydBVZuqnLquIecl_gdNEvrdgM3RoNrRCIsdvLLIoIfEHsQUX5Jy6_G-vpJbUGmWIt3ERtFTFGyS4WYNNHxTN9ZjC0MJqEq-BQIANSW523lwiGwqPYIegKqSkcZ4kX-wftBPiDcQxix6V6mP7ay6PLIoA6_GuaPDR1pf2WEaPrHbK3u2_CL2jb0bG_40IbqEqMkVhUXBjD38Ig_h2Oa6GIw.jpg",
   "description_html": "想到什麼說什麼<br>可能是網路上的免費資源<br>也可能只是單純的感悟、發牢騷",
   "description_text": "想到什麼說什麼\n可能是網路上的免費資源\n也可能只是單純的感悟、發牢騷",
   "counters": {
     "subscribers": "80",
-    "photos": "544",
+    "photos": "545",
     "videos": "11",
     "files": "4",
-    "links": "747"
+    "links": "748"
   },
   "avatar_local": "media/avatar.jpg",
-  "last_synced_at": "2026-12-31T19:50:35.102761+08:00",
+  "last_synced_at": "2027-01-01T03:14:54.944796+08:00",
   "stats": {
-    "total_posts": 1034,
+    "total_posts": 1035,
     "total_photos": 532,
     "total_videos": 13,
-    "total_with_links": 673,
-    "total_forwarded": 327,
+    "total_with_links": 674,
+    "total_forwarded": 328,
     "earliest_date": "2025-05-03",
     "latest_date": "2026-12-31"
   },
   "months": [
     {
       "month": "2026-12",
-      "count": 58
+      "count": 59
     },
     {
       "month": "2026-11",
@@ -216,6 +216,10 @@
       "count": 1
     },
     {
+      "tag": "29MC5QBC",
+      "count": 1
+    },
+    {
       "tag": "6AG531KW",
       "count": 1
     },
@@ -261,10 +265,6 @@
     },
     {
       "tag": "IT",
-      "count": 1
-    },
-    {
-      "tag": "Idle",
       "count": 1
     }
   ]
